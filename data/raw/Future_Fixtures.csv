@@ -1,19 +1,38 @@
-Gameweek,Div,Date,Time,HomeTeam,AwayTeam,Round,Stage,Leg,Neutral,MatchId,HomeLeague,AwayLeague
-,CL,08/12/2026,17:45,Viking,Feyenoord,MD6,LEAGUE_PHASE,,0,6106419,X:NOR,N1
-,CL,08/12/2026,17:45,Villarreal,Sabah FK,MD6,LEAGUE_PHASE,,0,6106329,SP1,X:AZE
-,CL,08/12/2026,20:00,AEK Athens,Galatasaray,MD6,LEAGUE_PHASE,,0,6106403,X:GRE,X:TUR
-,CL,08/12/2026,20:00,Aston Villa,Paris Saint-Germain,MD6,LEAGUE_PHASE,,0,6106282,E0,F1
-,CL,08/12/2026,20:00,Barcelona,Manchester City,MD6,LEAGUE_PHASE,,0,6106262,SP1,E0
-,CL,08/12/2026,20:00,Bayern München,Slavia Prague,MD6,LEAGUE_PHASE,,0,6106241,D1,X:CZE
-,CL,08/12/2026,20:00,Manchester United,RB Leipzig,MD6,LEAGUE_PHASE,,0,6106292,E0,D1
-,CL,08/12/2026,20:00,Napoli,Club Brugge,MD6,LEAGUE_PHASE,,0,6106319,I1,X:BEL
-,CL,08/12/2026,20:00,Roma,Sporting CP,MD6,LEAGUE_PHASE,,0,6106275,I1,P1
-,CL,09/12/2026,17:45,Real Betis,Como,MD6,LEAGUE_PHASE,,0,6106301,SP1,I1
-,CL,09/12/2026,17:45,Slovan Bratislava,Shakhtar Donetsk,MD6,LEAGUE_PHASE,,0,6106395,X:SVK,X:UKR
-,CL,09/12/2026,20:00,Arsenal,Real Madrid,MD6,LEAGUE_PHASE,,0,6106258,E0,SP1
-,CL,09/12/2026,20:00,Borussia Dortmund,Inter,MD6,LEAGUE_PHASE,,0,6106270,D1,I1
-,CL,09/12/2026,20:00,LASK,Fenerbahçe,MD6,LEAGUE_PHASE,,0,6106407,X:AUT,X:TUR
-,CL,09/12/2026,20:00,Lens,Bodø/Glimt,MD6,LEAGUE_PHASE,,0,6106415,F1,X:NOR
-,CL,09/12/2026,20:00,Liverpool,FC Porto,MD6,LEAGUE_PHASE,,0,6106247,E0,P1
-,CL,09/12/2026,20:00,PSV Eindhoven,Atlético Madrid,MD6,LEAGUE_PHASE,,0,6106302,N1,SP1
-,CL,09/12/2026,20:00,VfB Stuttgart,Lille,MD6,LEAGUE_PHASE,,0,6106399,D1,F1
+Gameweek,Div,Date,Time,HomeTeam,AwayTeam
+13,E0,01/12/2026,20:00,Coventry,Ipswich
+13,E0,02/12/2026,19:30,Chelsea,Crystal Palace
+13,E0,02/12/2026,19:30,Hull City,Nottingham Forest
+13,E0,02/12/2026,19:30,Liverpool,Sunderland
+13,E0,02/12/2026,19:30,Manchester City,Leeds United
+13,E0,02/12/2026,20:15,Aston Villa,Everton
+13,E0,02/12/2026,20:15,Bournemouth,Brighton and Hove Albion
+13,E0,02/12/2026,20:15,Brentford,Arsenal
+13,E0,02/12/2026,20:15,Newcastle United,Manchester United
+13,E0,03/12/2026,20:00,Tottenham Hotspur,Fulham
+15,N1,04/12/2026,19:00,Telstar,FC Groningen
+12,D1,04/12/2026,19:30,Bayern München,Paderborn
+13,F1,04/12/2026,19:45,Toulouse,Paris Saint-Germain
+12,D1,05/12/2026,14:30,Augsburg,1. FC Köln
+12,D1,05/12/2026,14:30,Bayer Leverkusen,Borussia Mönchengladbach
+12,D1,05/12/2026,14:30,Freiburg,Hoffenheim
+12,D1,05/12/2026,14:30,RB Leipzig,Mainz 05
+12,D1,05/12/2026,14:30,Union Berlin,Hamburger SV
+15,N1,05/12/2026,15:30,Willem II,Feyenoord
+13,F1,05/12/2026,16:15,Lille,Auxerre
+12,D1,05/12/2026,17:30,Eintracht Frankfurt,Werder Bremen
+15,N1,05/12/2026,17:45,Sparta Rotterdam,NEC Nijmegen
+15,N1,05/12/2026,19:00,AZ Alkmaar,PSV Eindhoven
+13,F1,05/12/2026,19:45,Lens,Le Havre
+13,F1,05/12/2026,19:45,Monaco,Angers
+13,F1,05/12/2026,19:45,Paris FC,Le Mans
+13,F1,05/12/2026,19:45,Strasbourg,Lorient
+15,N1,05/12/2026,20:00,Fortuna Sittard,PEC Zwolle
+15,N1,06/12/2026,11:15,SC Heerenveen,Cambuur
+15,N1,06/12/2026,13:30,Ajax,FC Utrecht
+15,N1,06/12/2026,13:30,Go Ahead Eagles,FC Twente
+13,F1,06/12/2026,14:00,Troyes,Lyon
+12,D1,06/12/2026,14:30,Schalke 04,Borussia Dortmund
+15,N1,06/12/2026,15:45,ADO Den Haag,Excelsior
+13,F1,06/12/2026,16:15,Rennes,Brest
+12,D1,06/12/2026,16:30,Elversberg,VfB Stuttgart
+13,F1,06/12/2026,19:45,Marseille,Nice

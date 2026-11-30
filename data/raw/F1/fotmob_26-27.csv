@@ -104,4 +104,6 @@ MatchId,Date,HomeTeam,AwayTeam,HomeXG,AwayXG
 5803004,2026-11-28,Le Mans,Lille,0.93,1.17
 5803006,2026-11-28,Nice,Troyes,2.83,0.9
 5803007,2026-11-28,Paris Saint-Germain,Lorient,2.79,1.28
-5803001,2026-11-29,Auxerre,Marseille,0.92,1.93
+5803001,2026-11-29,Auxerre,Marseille,0.94,2.59
+5803008,2026-11-29,Toulouse,Rennes,2.38,1.83
+5803005,2026-11-29,Lyon,Monaco,0.93,2.17
