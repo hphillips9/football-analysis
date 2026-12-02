@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T20:38:18+00:00",
+  "generated": "2026-12-02T05:09:05+00:00",
   "teams": [
     {
       "div": "E0",
@@ -268,8 +268,8 @@
     {
       "div": "SP1",
       "team": "Espanyol",
-      "elo": 1463,
-      "rating": 1376,
+      "elo": 1455,
+      "rating": 1367,
       "country": "ESP",
       "modelled": true
     },
@@ -308,8 +308,8 @@
     {
       "div": "SP1",
       "team": "Getafe",
-      "elo": 1398,
-      "rating": 1310,
+      "elo": 1407,
+      "rating": 1319,
       "country": "ESP",
       "modelled": true
     },
@@ -499,17 +499,17 @@
     },
     {
       "div": "I1",
-      "team": "Juventus",
-      "elo": 1666,
-      "rating": 1580,
+      "team": "Milan",
+      "elo": 1678,
+      "rating": 1592,
       "country": "ITA",
       "modelled": true
     },
     {
       "div": "I1",
-      "team": "Milan",
-      "elo": 1662,
-      "rating": 1575,
+      "team": "Juventus",
+      "elo": 1666,
+      "rating": 1580,
       "country": "ITA",
       "modelled": true
     },
@@ -532,16 +532,8 @@
     {
       "div": "I1",
       "team": "Atalanta",
-      "elo": 1544,
-      "rating": 1457,
-      "country": "ITA",
-      "modelled": true
-    },
-    {
-      "div": "I1",
-      "team": "Cagliari",
-      "elo": 1508,
-      "rating": 1422,
+      "elo": 1561,
+      "rating": 1475,
       "country": "ITA",
       "modelled": true
     },
@@ -558,6 +550,14 @@
       "team": "Genoa",
       "elo": 1498,
       "rating": 1412,
+      "country": "ITA",
+      "modelled": true
+    },
+    {
+      "div": "I1",
+      "team": "Cagliari",
+      "elo": 1492,
+      "rating": 1405,
       "country": "ITA",
       "modelled": true
     },
@@ -595,17 +595,17 @@
     },
     {
       "div": "I1",
-      "team": "Lecce",
-      "elo": 1422,
-      "rating": 1335,
+      "team": "Sassuolo",
+      "elo": 1419,
+      "rating": 1333,
       "country": "ITA",
       "modelled": true
     },
     {
       "div": "I1",
-      "team": "Sassuolo",
-      "elo": 1419,
-      "rating": 1333,
+      "team": "Lecce",
+      "elo": 1404,
+      "rating": 1318,
       "country": "ITA",
       "modelled": true
     },
@@ -771,17 +771,17 @@
     },
     {
       "div": "P1",
-      "team": "FC Porto",
+      "team": "Benfica",
       "elo": 1833,
-      "rating": 1659,
+      "rating": 1658,
       "country": "POR",
       "modelled": true
     },
     {
       "div": "P1",
-      "team": "Benfica",
-      "elo": 1829,
-      "rating": 1655,
+      "team": "FC Porto",
+      "elo": 1833,
+      "rating": 1659,
       "country": "POR",
       "modelled": true
     },
@@ -796,8 +796,8 @@
     {
       "div": "P1",
       "team": "Braga",
-      "elo": 1615,
-      "rating": 1441,
+      "elo": 1612,
+      "rating": 1437,
       "country": "POR",
       "modelled": true
     },
@@ -812,8 +812,8 @@
     {
       "div": "P1",
       "team": "Famalic\u00e3o",
-      "elo": 1569,
-      "rating": 1395,
+      "elo": 1566,
+      "rating": 1391,
       "country": "POR",
       "modelled": true
     },
@@ -876,8 +876,8 @@
     {
       "div": "P1",
       "team": "Casa Pia AC",
-      "elo": 1411,
-      "rating": 1236,
+      "elo": 1415,
+      "rating": 1240,
       "country": "POR",
       "modelled": true
     },

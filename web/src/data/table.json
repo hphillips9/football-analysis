@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T20:38:18+00:00",
+  "generated": "2026-12-02T05:09:05+00:00",
   "byCompetition": {
     "E0": {
       "name": "Premier League",
@@ -756,8 +756,8 @@
     "SP1": {
       "name": "La Liga",
       "season": "26-27",
-      "playedFixtures": 138,
-      "remainingFixtures": 242,
+      "playedFixtures": 139,
+      "remainingFixtures": 241,
       "current": [
         {
           "team": "Barcelona",
@@ -880,6 +880,18 @@
           "gd": 2
         },
         {
+          "team": "Espanyol",
+          "played": 14,
+          "won": 4,
+          "drawn": 4,
+          "lost": 6,
+          "gf": 14,
+          "ga": 14,
+          "points": 16,
+          "position": 11,
+          "gd": 0
+        },
+        {
           "team": "Osasuna",
           "played": 14,
           "won": 4,
@@ -888,20 +900,8 @@
           "gf": 14,
           "ga": 24,
           "points": 16,
-          "position": 11,
-          "gd": -10
-        },
-        {
-          "team": "Espanyol",
-          "played": 13,
-          "won": 4,
-          "drawn": 3,
-          "lost": 6,
-          "gf": 14,
-          "ga": 14,
-          "points": 15,
           "position": 12,
-          "gd": 0
+          "gd": -10
         },
         {
           "team": "Deportivo A Coru\u00f1a",
@@ -952,6 +952,18 @@
           "gd": -11
         },
         {
+          "team": "Getafe",
+          "played": 14,
+          "won": 3,
+          "drawn": 4,
+          "lost": 7,
+          "gf": 8,
+          "ga": 21,
+          "points": 13,
+          "position": 17,
+          "gd": -13
+        },
+        {
           "team": "Levante",
           "played": 14,
           "won": 2,
@@ -960,20 +972,8 @@
           "gf": 18,
           "ga": 25,
           "points": 12,
-          "position": 17,
-          "gd": -7
-        },
-        {
-          "team": "Getafe",
-          "played": 13,
-          "won": 3,
-          "drawn": 3,
-          "lost": 7,
-          "gf": 8,
-          "ga": 21,
-          "points": 12,
           "position": 18,
-          "gd": -13
+          "gd": -7
         },
         {
           "team": "Elche",
@@ -1097,8 +1097,8 @@
           "lost": 8,
           "points": 18,
           "position": 9,
-          "currentPosition": 11,
-          "movement": 2
+          "currentPosition": 12,
+          "movement": 3
         },
         {
           "team": "Deportivo A Coru\u00f1a",
@@ -1167,7 +1167,7 @@
           "movement": 1
         },
         {
-          "team": "Levante",
+          "team": "Getafe",
           "played": 14,
           "won": 5,
           "drawn": 0,
@@ -1178,11 +1178,11 @@
           "movement": 1
         },
         {
-          "team": "Getafe",
-          "played": 13,
+          "team": "Levante",
+          "played": 14,
           "won": 5,
           "drawn": 0,
-          "lost": 8,
+          "lost": 9,
           "points": 15,
           "position": 17,
           "currentPosition": 18,
@@ -1190,14 +1190,14 @@
         },
         {
           "team": "Espanyol",
-          "played": 13,
-          "won": 3,
+          "played": 14,
+          "won": 4,
           "drawn": 0,
           "lost": 10,
-          "points": 9,
+          "points": 12,
           "position": 18,
-          "currentPosition": 12,
-          "movement": -6
+          "currentPosition": 11,
+          "movement": -7
         },
         {
           "team": "Elche",
@@ -1243,7 +1243,7 @@
           "won": 27,
           "drawn": 6,
           "lost": 5,
-          "gf": 86.9,
+          "gf": 86.8,
           "ga": 34.2,
           "points": 87,
           "position": 2,
@@ -1273,7 +1273,7 @@
           "lost": 9,
           "gf": 58.7,
           "ga": 47.9,
-          "points": 68,
+          "points": 67,
           "position": 4,
           "gd": 10.8,
           "currentPosition": 4,
@@ -1287,7 +1287,7 @@
           "lost": 12,
           "gf": 55.9,
           "ga": 58.7,
-          "points": 58,
+          "points": 57,
           "position": 5,
           "gd": -2.9,
           "currentPosition": 5,
@@ -1314,7 +1314,7 @@
           "drawn": 10,
           "lost": 13,
           "gf": 53.4,
-          "ga": 47.1,
+          "ga": 47.2,
           "points": 54,
           "position": 7,
           "gd": 6.3,
@@ -1338,14 +1338,14 @@
         {
           "team": "Racing Santander",
           "played": 38,
-          "won": 15,
+          "won": 14,
           "drawn": 8,
           "lost": 15,
-          "gf": 62.1,
+          "gf": 62.2,
           "ga": 90.3,
           "points": 52,
           "position": 9,
-          "gd": -28.2,
+          "gd": -28.1,
           "currentPosition": 7,
           "movement": -2
         },
@@ -1356,7 +1356,7 @@
           "drawn": 10,
           "lost": 14,
           "gf": 49.4,
-          "ga": 51.8,
+          "ga": 51.7,
           "points": 51,
           "position": 10,
           "gd": -2.3,
@@ -1373,7 +1373,7 @@
           "ga": 54.3,
           "points": 48,
           "position": 11,
-          "gd": -10.0,
+          "gd": -9.9,
           "currentPosition": 14,
           "movement": 3
         },
@@ -1381,15 +1381,15 @@
           "team": "Espanyol",
           "played": 38,
           "won": 11,
-          "drawn": 9,
+          "drawn": 10,
           "lost": 17,
-          "gf": 42.0,
-          "ga": 48.7,
-          "points": 43,
+          "gf": 40.4,
+          "ga": 47.6,
+          "points": 42,
           "position": 12,
-          "gd": -6.7,
-          "currentPosition": 12,
-          "movement": 0
+          "gd": -7.2,
+          "currentPosition": 11,
+          "movement": -1
         },
         {
           "team": "Deportivo A Coru\u00f1a",
@@ -1430,8 +1430,8 @@
           "points": 40,
           "position": 15,
           "gd": -20.8,
-          "currentPosition": 11,
-          "movement": -4
+          "currentPosition": 12,
+          "movement": -3
         },
         {
           "team": "Elche",
@@ -1439,9 +1439,9 @@
           "won": 9,
           "drawn": 11,
           "lost": 17,
-          "gf": 48.5,
+          "gf": 48.4,
           "ga": 60.3,
-          "points": 40,
+          "points": 39,
           "position": 16,
           "gd": -11.9,
           "currentPosition": 19,
@@ -1454,10 +1454,10 @@
           "drawn": 13,
           "lost": 16,
           "gf": 42.3,
-          "ga": 47.2,
+          "ga": 47.3,
           "points": 39,
           "position": 17,
-          "gd": -4.9,
+          "gd": -5.0,
           "currentPosition": 15,
           "movement": -2
         },
@@ -1472,22 +1472,22 @@
           "points": 38,
           "position": 18,
           "gd": -16.8,
-          "currentPosition": 17,
-          "movement": -1
+          "currentPosition": 18,
+          "movement": 0
         },
         {
           "team": "Getafe",
           "played": 38,
           "won": 8,
-          "drawn": 9,
-          "lost": 21,
-          "gf": 29.2,
-          "ga": 51.2,
-          "points": 33,
+          "drawn": 10,
+          "lost": 20,
+          "gf": 28.2,
+          "ga": 49.7,
+          "points": 34,
           "position": 19,
-          "gd": -22.0,
-          "currentPosition": 18,
-          "movement": -1
+          "gd": -21.5,
+          "currentPosition": 17,
+          "movement": -2
         },
         {
           "team": "M\u00e1laga",
@@ -1496,7 +1496,7 @@
           "drawn": 11,
           "lost": 22,
           "gf": 32.3,
-          "ga": 77.6,
+          "ga": 77.5,
           "points": 25,
           "position": 20,
           "gd": -45.3,
@@ -2186,8 +2186,8 @@
     "I1": {
       "name": "Serie A",
       "season": "26-27",
-      "playedFixtures": 128,
-      "remainingFixtures": 252,
+      "playedFixtures": 130,
+      "remainingFixtures": 250,
       "current": [
         {
           "team": "Lazio",
@@ -2226,6 +2226,18 @@
           "gd": 19
         },
         {
+          "team": "Milan",
+          "played": 13,
+          "won": 9,
+          "drawn": 3,
+          "lost": 1,
+          "gf": 29,
+          "ga": 14,
+          "points": 30,
+          "position": 4,
+          "gd": 15
+        },
+        {
           "team": "Como",
           "played": 13,
           "won": 9,
@@ -2234,20 +2246,8 @@
           "gf": 23,
           "ga": 10,
           "points": 29,
-          "position": 4,
-          "gd": 13
-        },
-        {
-          "team": "Milan",
-          "played": 12,
-          "won": 8,
-          "drawn": 3,
-          "lost": 1,
-          "gf": 28,
-          "ga": 14,
-          "points": 27,
           "position": 5,
-          "gd": 14
+          "gd": 13
         },
         {
           "team": "Frosinone",
@@ -2298,6 +2298,18 @@
           "gd": 2
         },
         {
+          "team": "Atalanta",
+          "played": 13,
+          "won": 5,
+          "drawn": 3,
+          "lost": 5,
+          "gf": 23,
+          "ga": 25,
+          "points": 18,
+          "position": 10,
+          "gd": -2
+        },
+        {
           "team": "Genoa",
           "played": 13,
           "won": 5,
@@ -2306,32 +2318,20 @@
           "gf": 13,
           "ga": 20,
           "points": 16,
-          "position": 10,
-          "gd": -7
-        },
-        {
-          "team": "Cagliari",
-          "played": 12,
-          "won": 5,
-          "drawn": 1,
-          "lost": 6,
-          "gf": 10,
-          "ga": 17,
-          "points": 16,
           "position": 11,
           "gd": -7
         },
         {
-          "team": "Atalanta",
-          "played": 12,
-          "won": 4,
-          "drawn": 3,
-          "lost": 5,
-          "gf": 21,
-          "ga": 24,
-          "points": 15,
+          "team": "Cagliari",
+          "played": 13,
+          "won": 5,
+          "drawn": 1,
+          "lost": 7,
+          "gf": 10,
+          "ga": 18,
+          "points": 16,
           "position": 12,
-          "gd": -3
+          "gd": -8
         },
         {
           "team": "Torino",
@@ -2359,15 +2359,15 @@
         },
         {
           "team": "Lecce",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "drawn": 1,
-          "lost": 8,
-          "gf": 12,
-          "ga": 25,
+          "lost": 9,
+          "gf": 13,
+          "ga": 27,
           "points": 10,
           "position": 15,
-          "gd": -13
+          "gd": -14
         },
         {
           "team": "Fiorentina",
@@ -2476,7 +2476,7 @@
           "movement": 3
         },
         {
-          "team": "Como",
+          "team": "Milan",
           "played": 13,
           "won": 10,
           "drawn": 0,
@@ -2487,26 +2487,37 @@
           "movement": -1
         },
         {
-          "team": "Napoli",
+          "team": "Como",
           "played": 13,
           "won": 10,
           "drawn": 0,
           "lost": 3,
           "points": 30,
           "position": 6,
-          "currentPosition": 8,
-          "movement": 2
+          "currentPosition": 5,
+          "movement": -1
         },
         {
-          "team": "Milan",
-          "played": 12,
-          "won": 9,
+          "team": "Napoli",
+          "played": 13,
+          "won": 10,
           "drawn": 0,
           "lost": 3,
-          "points": 27,
+          "points": 30,
           "position": 7,
-          "currentPosition": 5,
-          "movement": -2
+          "currentPosition": 8,
+          "movement": 1
+        },
+        {
+          "team": "Atalanta",
+          "played": 13,
+          "won": 9,
+          "drawn": 0,
+          "lost": 4,
+          "points": 27,
+          "position": 8,
+          "currentPosition": 10,
+          "movement": 2
         },
         {
           "team": "Bologna",
@@ -2515,20 +2526,9 @@
           "drawn": 0,
           "lost": 5,
           "points": 24,
-          "position": 8,
-          "currentPosition": 9,
-          "movement": 1
-        },
-        {
-          "team": "Atalanta",
-          "played": 12,
-          "won": 8,
-          "drawn": 0,
-          "lost": 4,
-          "points": 24,
           "position": 9,
-          "currentPosition": 12,
-          "movement": 3
+          "currentPosition": 9,
+          "movement": 0
         },
         {
           "team": "Frosinone",
@@ -2587,21 +2587,21 @@
         },
         {
           "team": "Cagliari",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "drawn": 0,
-          "lost": 9,
+          "lost": 10,
           "points": 9,
           "position": 15,
-          "currentPosition": 11,
-          "movement": -4
+          "currentPosition": 12,
+          "movement": -3
         },
         {
           "team": "Lecce",
-          "played": 12,
+          "played": 13,
           "won": 3,
           "drawn": 0,
-          "lost": 9,
+          "lost": 10,
           "points": 9,
           "position": 16,
           "currentPosition": 15,
@@ -2626,8 +2626,8 @@
           "lost": 11,
           "points": 6,
           "position": 18,
-          "currentPosition": 10,
-          "movement": -8
+          "currentPosition": 11,
+          "movement": -7
         },
         {
           "team": "Venezia",
@@ -2687,9 +2687,9 @@
           "won": 24,
           "drawn": 8,
           "lost": 6,
-          "gf": 66.8,
+          "gf": 66.9,
           "ga": 39.9,
-          "points": 80,
+          "points": 81,
           "position": 3,
           "gd": 26.9,
           "currentPosition": 1,
@@ -2701,27 +2701,27 @@
           "won": 23,
           "drawn": 8,
           "lost": 7,
-          "gf": 64.3,
+          "gf": 64.2,
           "ga": 33.2,
           "points": 77,
           "position": 4,
           "gd": 31.0,
-          "currentPosition": 4,
-          "movement": 0
+          "currentPosition": 5,
+          "movement": 1
         },
         {
           "team": "Milan",
           "played": 38,
           "won": 21,
-          "drawn": 10,
+          "drawn": 9,
           "lost": 7,
-          "gf": 71.6,
-          "ga": 43.3,
-          "points": 73,
+          "gf": 70.6,
+          "ga": 42.0,
+          "points": 74,
           "position": 5,
-          "gd": 28.3,
-          "currentPosition": 5,
-          "movement": 0
+          "gd": 28.6,
+          "currentPosition": 4,
+          "movement": -1
         },
         {
           "team": "Juventus",
@@ -2757,9 +2757,9 @@
           "won": 16,
           "drawn": 8,
           "lost": 13,
-          "gf": 71.9,
-          "ga": 65.0,
-          "points": 57,
+          "gf": 72.0,
+          "ga": 65.1,
+          "points": 58,
           "position": 8,
           "gd": 6.9,
           "currentPosition": 6,
@@ -2782,29 +2782,15 @@
         {
           "team": "Atalanta",
           "played": 38,
-          "won": 14,
-          "drawn": 10,
+          "won": 15,
+          "drawn": 9,
           "lost": 14,
-          "gf": 62.6,
-          "ga": 56.2,
-          "points": 53,
+          "gf": 63.0,
+          "ga": 56.5,
+          "points": 54,
           "position": 10,
-          "gd": 6.4,
-          "currentPosition": 12,
-          "movement": 2
-        },
-        {
-          "team": "Cagliari",
-          "played": 38,
-          "won": 13,
-          "drawn": 8,
-          "lost": 17,
-          "gf": 36.9,
-          "ga": 55.1,
-          "points": 48,
-          "position": 11,
-          "gd": -18.2,
-          "currentPosition": 11,
+          "gd": 6.5,
+          "currentPosition": 10,
           "movement": 0
         },
         {
@@ -2816,10 +2802,24 @@
           "gf": 39.9,
           "ga": 53.8,
           "points": 47,
-          "position": 12,
+          "position": 11,
           "gd": -13.9,
-          "currentPosition": 10,
-          "movement": -2
+          "currentPosition": 11,
+          "movement": 0
+        },
+        {
+          "team": "Cagliari",
+          "played": 38,
+          "won": 13,
+          "drawn": 7,
+          "lost": 18,
+          "gf": 35.5,
+          "ga": 54.0,
+          "points": 46,
+          "position": 12,
+          "gd": -18.5,
+          "currentPosition": 12,
+          "movement": 0
         },
         {
           "team": "Torino",
@@ -2867,13 +2867,13 @@
           "team": "Lecce",
           "played": 38,
           "won": 9,
-          "drawn": 8,
-          "lost": 21,
-          "gf": 32.7,
-          "ga": 67.1,
-          "points": 35,
+          "drawn": 7,
+          "lost": 22,
+          "gf": 33.0,
+          "ga": 67.5,
+          "points": 33,
           "position": 16,
-          "gd": -34.3,
+          "gd": -34.4,
           "currentPosition": 15,
           "movement": -1
         },
@@ -2899,7 +2899,7 @@
           "lost": 22,
           "gf": 31.7,
           "ga": 61.3,
-          "points": 30,
+          "points": 31,
           "position": 18,
           "gd": -29.6,
           "currentPosition": 19,
@@ -3616,8 +3616,8 @@
     "P1": {
       "name": "Primeira Liga",
       "season": "26-27",
-      "playedFixtures": 105,
-      "remainingFixtures": 201,
+      "playedFixtures": 107,
+      "remainingFixtures": 199,
       "current": [
         {
           "team": "FC Porto",
@@ -3633,15 +3633,15 @@
         },
         {
           "team": "Benfica",
-          "played": 11,
-          "won": 9,
+          "played": 12,
+          "won": 10,
           "drawn": 1,
           "lost": 1,
-          "gf": 30,
+          "gf": 34,
           "ga": 10,
-          "points": 28,
+          "points": 31,
           "position": 2,
-          "gd": 20
+          "gd": 24
         },
         {
           "team": "Sporting CP",
@@ -3705,13 +3705,13 @@
         },
         {
           "team": "Braga",
-          "played": 11,
+          "played": 12,
           "won": 5,
-          "drawn": 2,
+          "drawn": 3,
           "lost": 4,
-          "gf": 13,
-          "ga": 11,
-          "points": 17,
+          "gf": 14,
+          "ga": 12,
+          "points": 18,
           "position": 8,
           "gd": 2
         },
@@ -3741,15 +3741,15 @@
         },
         {
           "team": "Famalic\u00e3o",
-          "played": 11,
+          "played": 12,
           "won": 3,
           "drawn": 4,
-          "lost": 4,
+          "lost": 5,
           "gf": 15,
-          "ga": 14,
+          "ga": 18,
           "points": 13,
           "position": 11,
-          "gd": 1
+          "gd": -3
         },
         {
           "team": "Nacional",
@@ -3788,6 +3788,18 @@
           "gd": -1
         },
         {
+          "team": "Casa Pia AC",
+          "played": 12,
+          "won": 2,
+          "drawn": 3,
+          "lost": 7,
+          "gf": 7,
+          "ga": 21,
+          "points": 9,
+          "position": 15,
+          "gd": -14
+        },
+        {
           "team": "Mar\u00edtimo",
           "played": 11,
           "won": 2,
@@ -3796,20 +3808,8 @@
           "gf": 10,
           "ga": 23,
           "points": 8,
-          "position": 15,
-          "gd": -13
-        },
-        {
-          "team": "Casa Pia AC",
-          "played": 11,
-          "won": 2,
-          "drawn": 2,
-          "lost": 7,
-          "gf": 6,
-          "ga": 20,
-          "points": 8,
           "position": 16,
-          "gd": -14
+          "gd": -13
         },
         {
           "team": "Rio Ave",
@@ -3849,26 +3849,26 @@
           "movement": 0
         },
         {
-          "team": "Sporting CP",
+          "team": "Benfica",
           "played": 12,
           "won": 11,
           "drawn": 0,
           "lost": 1,
           "points": 33,
           "position": 2,
-          "currentPosition": 3,
-          "movement": 1
+          "currentPosition": 2,
+          "movement": 0
         },
         {
-          "team": "Benfica",
-          "played": 11,
-          "won": 10,
+          "team": "Sporting CP",
+          "played": 12,
+          "won": 11,
           "drawn": 0,
           "lost": 1,
-          "points": 30,
+          "points": 33,
           "position": 3,
-          "currentPosition": 2,
-          "movement": -1
+          "currentPosition": 3,
+          "movement": 0
         },
         {
           "team": "Santa Clara",
@@ -3882,33 +3882,33 @@
           "movement": 0
         },
         {
+          "team": "Braga",
+          "played": 12,
+          "won": 10,
+          "drawn": 0,
+          "lost": 2,
+          "points": 30,
+          "position": 5,
+          "currentPosition": 8,
+          "movement": 3
+        },
+        {
           "team": "Arouca",
           "played": 12,
           "won": 9,
           "drawn": 0,
           "lost": 3,
           "points": 27,
-          "position": 5,
-          "currentPosition": 6,
-          "movement": 1
-        },
-        {
-          "team": "Braga",
-          "played": 11,
-          "won": 9,
-          "drawn": 0,
-          "lost": 2,
-          "points": 27,
           "position": 6,
-          "currentPosition": 8,
-          "movement": 2
+          "currentPosition": 6,
+          "movement": 0
         },
         {
           "team": "Famalic\u00e3o",
-          "played": 11,
+          "played": 12,
           "won": 7,
           "drawn": 0,
-          "lost": 4,
+          "lost": 5,
           "points": 21,
           "position": 7,
           "currentPosition": 11,
@@ -3999,8 +3999,8 @@
           "lost": 8,
           "points": 9,
           "position": 15,
-          "currentPosition": 15,
-          "movement": 0
+          "currentPosition": 16,
+          "movement": 1
         },
         {
           "team": "Estoril",
@@ -4015,14 +4015,14 @@
         },
         {
           "team": "Casa Pia AC",
-          "played": 11,
+          "played": 12,
           "won": 1,
           "drawn": 0,
-          "lost": 10,
+          "lost": 11,
           "points": 3,
           "position": 17,
-          "currentPosition": 16,
-          "movement": -1
+          "currentPosition": 15,
+          "movement": -2
         },
         {
           "team": "Rio Ave",
@@ -4043,25 +4043,25 @@
           "won": 27,
           "drawn": 5,
           "lost": 2,
-          "gf": 72.3,
+          "gf": 72.4,
           "ga": 19.6,
           "points": 85,
           "position": 1,
-          "gd": 52.7,
+          "gd": 52.9,
           "currentPosition": 1,
           "movement": 0
         },
         {
           "team": "Benfica",
           "played": 34,
-          "won": 24,
+          "won": 25,
           "drawn": 6,
-          "lost": 4,
-          "gf": 83.1,
-          "ga": 29.8,
-          "points": 78,
+          "lost": 3,
+          "gf": 85.8,
+          "ga": 28.7,
+          "points": 80,
           "position": 2,
-          "gd": 53.3,
+          "gd": 57.1,
           "currentPosition": 2,
           "movement": 0
         },
@@ -4072,26 +4072,12 @@
           "drawn": 8,
           "lost": 5,
           "gf": 77.0,
-          "ga": 32.4,
+          "ga": 32.5,
           "points": 69,
           "position": 3,
           "gd": 44.6,
           "currentPosition": 3,
           "movement": 0
-        },
-        {
-          "team": "Braga",
-          "played": 34,
-          "won": 16,
-          "drawn": 8,
-          "lost": 10,
-          "gf": 51.3,
-          "ga": 36.6,
-          "points": 56,
-          "position": 4,
-          "gd": 14.7,
-          "currentPosition": 8,
-          "movement": 4
         },
         {
           "team": "Santa Clara",
@@ -4102,10 +4088,24 @@
           "gf": 41.8,
           "ga": 33.3,
           "points": 56,
-          "position": 5,
-          "gd": 8.5,
+          "position": 4,
+          "gd": 8.4,
           "currentPosition": 4,
-          "movement": -1
+          "movement": 0
+        },
+        {
+          "team": "Braga",
+          "played": 34,
+          "won": 16,
+          "drawn": 8,
+          "lost": 10,
+          "gf": 50.2,
+          "ga": 36.9,
+          "points": 55,
+          "position": 5,
+          "gd": 13.2,
+          "currentPosition": 8,
+          "movement": 3
         },
         {
           "team": "Gil Vicente",
@@ -4113,7 +4113,7 @@
           "won": 15,
           "drawn": 9,
           "lost": 11,
-          "gf": 39.9,
+          "gf": 39.8,
           "ga": 35.6,
           "points": 52,
           "position": 6,
@@ -4124,14 +4124,14 @@
         {
           "team": "Arouca",
           "played": 34,
-          "won": 14,
+          "won": 15,
           "drawn": 9,
           "lost": 11,
           "gf": 38.8,
           "ga": 40.1,
           "points": 52,
           "position": 7,
-          "gd": -1.2,
+          "gd": -1.3,
           "currentPosition": 6,
           "movement": -1
         },
@@ -4140,12 +4140,12 @@
           "played": 34,
           "won": 14,
           "drawn": 8,
-          "lost": 13,
-          "gf": 45.2,
-          "ga": 40.8,
+          "lost": 12,
+          "gf": 45.3,
+          "ga": 40.6,
           "points": 49,
           "position": 8,
-          "gd": 4.4,
+          "gd": 4.6,
           "currentPosition": 7,
           "movement": -1
         },
@@ -4166,14 +4166,14 @@
         {
           "team": "Famalic\u00e3o",
           "played": 34,
-          "won": 12,
+          "won": 11,
           "drawn": 10,
-          "lost": 12,
-          "gf": 42.6,
-          "ga": 40.7,
-          "points": 45,
+          "lost": 13,
+          "gf": 41.4,
+          "ga": 43.4,
+          "points": 43,
           "position": 10,
-          "gd": 1.9,
+          "gd": -2.0,
           "currentPosition": 11,
           "movement": 1
         },
@@ -4185,7 +4185,7 @@
           "lost": 15,
           "gf": 36.7,
           "ga": 51.2,
-          "points": 40,
+          "points": 41,
           "position": 11,
           "gd": -14.5,
           "currentPosition": 10,
@@ -4199,7 +4199,7 @@
           "lost": 15,
           "gf": 42.0,
           "ga": 60.5,
-          "points": 36,
+          "points": 37,
           "position": 12,
           "gd": -18.5,
           "currentPosition": 13,
@@ -4212,10 +4212,10 @@
           "drawn": 6,
           "lost": 18,
           "gf": 34.9,
-          "ga": 53.5,
+          "ga": 53.6,
           "points": 35,
           "position": 13,
-          "gd": -18.6,
+          "gd": -18.7,
           "currentPosition": 12,
           "movement": -1
         },
@@ -4227,7 +4227,7 @@
           "lost": 16,
           "gf": 38.1,
           "ga": 40.2,
-          "points": 34,
+          "points": 35,
           "position": 14,
           "gd": -2.1,
           "currentPosition": 14,
@@ -4236,28 +4236,28 @@
         {
           "team": "Casa Pia AC",
           "played": 34,
-          "won": 8,
-          "drawn": 8,
+          "won": 7,
+          "drawn": 9,
           "lost": 18,
-          "gf": 27.0,
-          "ga": 56.0,
-          "points": 32,
+          "gf": 27.3,
+          "ga": 54.8,
+          "points": 31,
           "position": 15,
-          "gd": -29.0,
-          "currentPosition": 16,
-          "movement": 1
+          "gd": -27.5,
+          "currentPosition": 15,
+          "movement": 0
         },
         {
           "team": "Rio Ave",
           "played": 34,
           "won": 8,
-          "drawn": 7,
+          "drawn": 8,
           "lost": 19,
-          "gf": 31.4,
-          "ga": 61.3,
+          "gf": 31.3,
+          "ga": 61.4,
           "points": 30,
           "position": 16,
-          "gd": -29.9,
+          "gd": -30.1,
           "currentPosition": 17,
           "movement": 1
         },
@@ -4267,13 +4267,13 @@
           "won": 7,
           "drawn": 8,
           "lost": 19,
-          "gf": 32.4,
-          "ga": 72.0,
-          "points": 28,
+          "gf": 32.5,
+          "ga": 72.1,
+          "points": 29,
           "position": 17,
           "gd": -39.5,
-          "currentPosition": 15,
-          "movement": -2
+          "currentPosition": 16,
+          "movement": -1
         },
         {
           "team": "Estoril",
@@ -4281,7 +4281,7 @@
           "won": 5,
           "drawn": 8,
           "lost": 22,
-          "gf": 35.5,
+          "gf": 35.4,
           "ga": 62.6,
           "points": 22,
           "position": 18,
@@ -4914,7 +4914,7 @@
         {
           "team": "Sparta Rotterdam",
           "played": 34,
-          "won": 9,
+          "won": 8,
           "drawn": 9,
           "lost": 17,
           "gf": 51.3,

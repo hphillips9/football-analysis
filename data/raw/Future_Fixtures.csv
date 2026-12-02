@@ -1,38 +1,30 @@
 Gameweek,Div,Date,Time,HomeTeam,AwayTeam
-13,E0,01/12/2026,20:00,Coventry,Ipswich
-13,E0,02/12/2026,19:30,Chelsea,Crystal Palace
-13,E0,02/12/2026,19:30,Hull City,Nottingham Forest
-13,E0,02/12/2026,19:30,Liverpool,Sunderland
-13,E0,02/12/2026,19:30,Manchester City,Leeds United
-13,E0,02/12/2026,20:15,Aston Villa,Everton
-13,E0,02/12/2026,20:15,Bournemouth,Brighton and Hove Albion
-13,E0,02/12/2026,20:15,Brentford,Arsenal
-13,E0,02/12/2026,20:15,Newcastle United,Manchester United
-13,E0,03/12/2026,20:00,Tottenham Hotspur,Fulham
-15,N1,04/12/2026,19:00,Telstar,FC Groningen
-12,D1,04/12/2026,19:30,Bayern München,Paderborn
-13,F1,04/12/2026,19:45,Toulouse,Paris Saint-Germain
-12,D1,05/12/2026,14:30,Augsburg,1. FC Köln
-12,D1,05/12/2026,14:30,Bayer Leverkusen,Borussia Mönchengladbach
-12,D1,05/12/2026,14:30,Freiburg,Hoffenheim
-12,D1,05/12/2026,14:30,RB Leipzig,Mainz 05
-12,D1,05/12/2026,14:30,Union Berlin,Hamburger SV
-15,N1,05/12/2026,15:30,Willem II,Feyenoord
-13,F1,05/12/2026,16:15,Lille,Auxerre
-12,D1,05/12/2026,17:30,Eintracht Frankfurt,Werder Bremen
-15,N1,05/12/2026,17:45,Sparta Rotterdam,NEC Nijmegen
-15,N1,05/12/2026,19:00,AZ Alkmaar,PSV Eindhoven
-13,F1,05/12/2026,19:45,Lens,Le Havre
-13,F1,05/12/2026,19:45,Monaco,Angers
-13,F1,05/12/2026,19:45,Paris FC,Le Mans
-13,F1,05/12/2026,19:45,Strasbourg,Lorient
-15,N1,05/12/2026,20:00,Fortuna Sittard,PEC Zwolle
-15,N1,06/12/2026,11:15,SC Heerenveen,Cambuur
-15,N1,06/12/2026,13:30,Ajax,FC Utrecht
-15,N1,06/12/2026,13:30,Go Ahead Eagles,FC Twente
-13,F1,06/12/2026,14:00,Troyes,Lyon
-12,D1,06/12/2026,14:30,Schalke 04,Borussia Dortmund
-15,N1,06/12/2026,15:45,ADO Den Haag,Excelsior
-13,F1,06/12/2026,16:15,Rennes,Brest
-12,D1,06/12/2026,16:30,Elversberg,VfB Stuttgart
-13,F1,06/12/2026,19:45,Marseille,Nice
+14,I1,04/12/2026,19:45,Bologna,Roma
+15,SP1,04/12/2026,20:00,Deportivo Alavés,Espanyol
+13,P1,04/12/2026,20:15,Sporting CP,Marítimo
+15,SP1,05/12/2026,13:00,Racing Santander,Deportivo A Coruña
+14,I1,05/12/2026,14:00,Monza,Como
+15,SP1,05/12/2026,15:15,Rayo Vallecano,Levante
+13,P1,05/12/2026,15:30,Nacional,Benfica
+14,I1,05/12/2026,17:00,Frosinone,Inter
+15,SP1,05/12/2026,17:30,Villarreal,Real Sociedad
+13,P1,05/12/2026,18:00,Santa Clara,FC Porto
+14,I1,05/12/2026,19:45,Napoli,Lecce
+15,SP1,05/12/2026,20:00,Barcelona,Celta Vigo
+13,P1,05/12/2026,20:30,Braga,Arouca
+14,I1,06/12/2026,11:30,Genoa,Torino
+15,SP1,06/12/2026,13:00,Osasuna,Elche
+14,I1,06/12/2026,14:00,Lazio,Atalanta
+15,SP1,06/12/2026,15:15,Athletic Club,Real Madrid
+13,P1,06/12/2026,15:30,Estrela da Amadora,Gil Vicente
+13,P1,06/12/2026,15:30,Rio Ave,Casa Pia AC
+14,I1,06/12/2026,17:00,Juventus,Udinese
+15,SP1,06/12/2026,17:30,Getafe,Valencia
+13,P1,06/12/2026,18:00,Estoril,Vitória de Guimarães
+14,I1,06/12/2026,19:45,Milan,Parma
+15,SP1,06/12/2026,20:00,Atlético Madrid,Real Betis
+13,P1,06/12/2026,20:30,Famalicão,Académico Viseu
+14,I1,07/12/2026,17:30,Venezia,Sassuolo
+14,I1,07/12/2026,19:45,Fiorentina,Cagliari
+15,SP1,07/12/2026,20:00,Sevilla,Málaga
+13,P1,07/12/2026,20:15,Alverca,Moreirense

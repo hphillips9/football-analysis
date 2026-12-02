@@ -2,61 +2,61 @@
   "E0": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 10,
+    "predicted": 0,
     "error": null
   },
   "SP1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 0,
+    "predicted": 10,
     "error": null
   },
   "D1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "I1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 0,
+    "predicted": 10,
     "error": null
   },
   "F1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "P1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 0,
+    "predicted": 9,
     "error": null
   },
   "N1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "CL": {
-    "results": "ok",
+    "results": "stale",
     "xg": "partial",
     "predicted": 0,
-    "error": null
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027"
   },
   "EL": {
-    "results": "ok",
+    "results": "stale",
     "xg": "partial",
     "predicted": 0,
-    "error": null
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027"
   },
   "ECL": {
-    "results": "ok",
+    "results": "stale",
     "xg": "partial",
     "predicted": 0,
-    "error": null
+    "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027"
   }
 }
