@@ -430,7 +430,15 @@ def build_stats(bets):
         .iterrows()
     ]
 
-    backfilled = bets[bets["Backfilled"] == 1]
+    # The site's note is about joining mid-season: the backfill before the
+    # first live prediction. A one-off later backfill (a game the live run
+    # missed) carries its own chip in the results instead.
+    # Per competition, as the overall stats mix them.
+    first_live = bets[bets["Backfilled"] != 1].groupby("Div")["Gameweek"].min()
+    cutoff = bets["Div"].map(first_live)
+    backfilled = bets[
+        (bets["Backfilled"] == 1) & (cutoff.isna() | (bets["Gameweek"] < cutoff))
+    ]
 
     return {
         "asOf": settled["Kickoff"].max().date().isoformat(),

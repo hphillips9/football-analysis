@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:34:42+00:00",
+  "generated": "2026-12-03T18:20:08+00:00",
   "competitions": {
     "E0": {
       "results": "ok",
@@ -10,7 +10,7 @@
     "SP1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 0,
+      "predicted": 10,
       "error": null
     },
     "D1": {
@@ -44,22 +44,22 @@
       "error": null
     },
     "CL": {
-      "results": "stale",
+      "results": "ok",
       "xg": "partial",
       "predicted": 0,
-      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=42&season=2026%2F2027"
+      "error": null
     },
     "EL": {
-      "results": "stale",
+      "results": "ok",
       "xg": "partial",
       "predicted": 0,
-      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=73&season=2026%2F2027"
+      "error": null
     },
     "ECL": {
-      "results": "stale",
+      "results": "ok",
       "xg": "partial",
       "predicted": 0,
-      "error": "HTTPError: 401 Client Error: Unauthorized for url: https://www.fotmob.com/api/data/leagues?id=10216&season=2026%2F2027"
+      "error": null
     }
   }
 }

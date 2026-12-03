@@ -197,6 +197,36 @@ def test_stats_log_loss_and_unpriced_bets():
     assert stats["hitRate"] == 50.0
 
 
+def test_backfilled_span_is_the_mid_season_join_only():
+
+    # GW1-2 backfilled on joining, GW3 live, then one game the live run
+    # missed backfilled in GW3: the note covers GW1-2 only
+    bets = pd.DataFrame({
+        "Div": "SP1", "Gameweek": [1, 2, 3, 3],
+        "Kickoff": pd.to_datetime(["2026-08-15", "2026-08-22", "2026-08-29", "2026-08-27"]),
+        "HomeTeam": ["A", "C", "E", "G"], "AwayTeam": ["B", "D", "F", "H"],
+        "Date": "15/08/2026",
+        "PredictedResult": "H", "ActualResult": "H",
+        "HomeProb": 50.0, "DrawProb": 30.0, "AwayProb": 20.0,
+        "Bet": 1, "Profit": 1.0, "OddsH": 2.0, "Backfilled": [1, 1, np.nan, 1],
+    })
+    bets["Won"] = bets["PredictedResult"] == bets["ActualResult"]
+    bets["PickProb"] = bets[["HomeProb", "DrawProb", "AwayProb"]].max(axis=1)
+
+    stats = build_stats(bets)
+
+    assert stats["backfilledBets"] == 2
+    assert stats["backfilledGameweeks"] == [1, 2]
+
+    # Overall stats mix competitions: another one live from GW1 doesn't
+    # hide this one's mid-season backfill
+    e0 = bets.iloc[[2]].assign(Div="E0", Gameweek=1, HomeTeam="X")
+    stats = build_stats(pd.concat([bets, e0], ignore_index=True))
+
+    assert stats["backfilledBets"] == 2
+    assert stats["backfilledGameweeks"] == [1, 2]
+
+
 if __name__ == "__main__":
     for name, test in list(globals().items()):
         if name.startswith("test_"):
