@@ -165,7 +165,9 @@ def load_bets(div=None):
     if div is not None and is_cup(div) and len(bets):
         bets["Gameweek"] = cup_rounds(bets)
 
-    return bets.sort_values("Kickoff").reset_index(drop=True)
+    # Games kicking off together in a fixed order (an unstable sort on
+    # Kickoff alone shuffled them run to run, moving the bankroll's path)
+    return bets.sort_values(KICKOFF_ORDER, kind="stable").reset_index(drop=True)
 
 
 def current_elos(matches, div=None, ratings=None):
@@ -195,6 +197,9 @@ def current_elos(matches, div=None, ratings=None):
 # ============================================================
 # PREDICTIONS
 # ============================================================
+
+KICKOFF_ORDER = ["Kickoff", "Div", "HomeTeam", "AwayTeam"]
+
 
 def build_predictions(bets, elos, home_advantage=HOME_ADVANTAGE):
     """One competition's fixtures for the gameweek to feature: the latest
@@ -341,7 +346,7 @@ def build_stats(bets):
     # Cumulative profit, one point per settled bet in kickoff order
     running = 0.0
     bankroll = []
-    for _, row in priced.sort_values("Kickoff").iterrows():
+    for _, row in priced.sort_values(KICKOFF_ORDER, kind="stable").iterrows():
         running += float(row["Profit"])
         bankroll.append({
             "div": row["Div"],
