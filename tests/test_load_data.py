@@ -72,8 +72,7 @@ class _Response:
         if self.status_code >= 400:
             raise RuntimeError(self.status_code)
 
-    def json(self):
-        return {"ok": True}
+    text = '<script id="__NEXT_DATA__" type="application/json">{"props": {"pageProps": {"ok": true}}}</script>'
 
 
 class _Session:
@@ -93,13 +92,13 @@ def test_fotmob_backs_off_on_429_then_gives_up():
 
     try:
         session = _Session([429, 429, 200])
-        assert load_data._fotmob_get(session, "leagues", {}) == {"ok": True}
+        assert load_data._fotmob_get(session, "leagues", {"id": 47}) == {"ok": True}
         assert waits == [load_data.FOTMOB_BACKOFF, load_data.FOTMOB_BACKOFF * 2]
 
         waits.clear()
         session = _Session([429] * (load_data.FOTMOB_MAX_RETRIES + 1))
         try:
-            load_data._fotmob_get(session, "leagues", {})
+            load_data._fotmob_get(session, "leagues", {"id": 47})
             raise AssertionError("expected the final 429 to raise")
         except RuntimeError:
             pass

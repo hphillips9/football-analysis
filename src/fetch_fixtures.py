@@ -209,8 +209,14 @@ def reschedule_bets(fixtures, bets_path=BETS_PATH):
 def select_next_round(upcoming, min_round_size=MIN_ROUND_SIZE):
     """
     The earliest matchday with a full-ish round still to predict, plus
-    any rearranged stragglers from earlier matchdays that kick off before
-    that round finishes. Each keeps its own matchday as its Gameweek.
+    any rearranged games that kick off before that round finishes.
+    Stragglers from earlier matchdays keep their own matchday as their
+    Gameweek. Games brought forward from a later matchday (La Liga's
+    Supercopa clubs, say, playing a January fixture in December) take
+    this round's Gameweek: the site and the one-round-at-a-time check
+    both go by the highest gameweek bet on, so a lone "GW23" would hijack
+    both. Only a handful from any later matchday count as brought
+    forward; a full round in the window is the next round, not early.
     """
 
     sizes = upcoming["Gameweek"].value_counts()
@@ -221,11 +227,20 @@ def select_next_round(upcoming, min_round_size=MIN_ROUND_SIZE):
 
     next_round = rounds[0]
     round_end = upcoming.loc[upcoming["Gameweek"] == next_round, "Kickoff"].max()
+    in_window = upcoming["Kickoff"] <= round_end
 
-    return upcoming[
+    later = upcoming[(upcoming["Gameweek"] > next_round) & in_window]
+    early_counts = later["Gameweek"].value_counts()
+    brought_forward = upcoming["Gameweek"].isin(early_counts[early_counts < min_round_size].index) & in_window
+
+    selected = upcoming[
         (upcoming["Gameweek"] == next_round)
-        | ((upcoming["Gameweek"] < next_round) & (upcoming["Kickoff"] <= round_end))
-    ]
+        | ((upcoming["Gameweek"] < next_round) & in_window)
+        | brought_forward
+    ].copy()
+    selected.loc[brought_forward[selected.index], "Gameweek"] = next_round
+
+    return selected
 
 
 def next_round(fixtures, bets_path=BETS_PATH, on_file=None, source=None,

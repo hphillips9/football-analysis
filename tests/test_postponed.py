@@ -115,6 +115,44 @@ def test_unfinished_latest_round_still_blocks():
     assert upcoming is None
 
 
+def test_game_brought_forward_from_a_later_round_is_predicted_with_this_one():
+
+    # La Liga, Dec 2026: two GW23 games moved to the midweek before GW15
+    fixtures = pd.DataFrame(
+        [_fixture(14, "FINISHED", "2026-11-29 15:00", f"H{i}", f"A{i}") for i in range(5)]
+        + [_fixture(23, "TIMED", "2026-12-02 20:00", "Real Sociedad", "Real Madrid"),
+           _fixture(23, "TIMED", "2026-12-02 21:30", "Barcelona", "Atletico")]
+        + [_fixture(15, "TIMED", "2026-12-05 15:00", f"A{i}", f"H{i}") for i in range(5)]
+        + [_fixture(23, "TIMED", "2027-01-24 15:00", f"X{i}", f"Y{i}") for i in range(5)]
+    )
+    bets = [_bet(14, "2026-11-29 15:00", f"H{i}", f"A{i}", result="H") for i in range(5)]
+
+    upcoming, _ = _with_bets(bets, lambda p: fetch_fixtures.next_round(fixtures, p, on_file=99))
+
+    assert upcoming is not None
+    assert len(upcoming) == 7
+    assert set(upcoming["Gameweek"]) == {15}
+    assert {"Real Sociedad", "Barcelona"} <= set(upcoming["HomeTeam"])
+    # The rest of GW23 waits for its own turn
+    assert not upcoming["HomeTeam"].str.startswith("X").any()
+
+
+def test_a_full_later_round_in_the_window_is_not_brought_forward():
+
+    # GW15 has a game rearranged into late December; GW16 is a whole round
+    # before that, so it waits rather than being swept into GW15
+    fixtures = pd.DataFrame(
+        [_fixture(15, "TIMED", "2026-12-05 15:00", f"A{i}", f"H{i}") for i in range(5)]
+        + [_fixture(15, "TIMED", "2026-12-30 20:00", "Late", "Game")]
+        + [_fixture(16, "TIMED", "2026-12-12 15:00", f"H{i}", f"A{i}") for i in range(5)]
+    )
+
+    upcoming = fetch_fixtures.select_next_round(fixtures)
+
+    assert set(upcoming["Gameweek"]) == {15}
+    assert len(upcoming) == 6
+
+
 def _site_bets(rows):
     bets = pd.DataFrame(rows)
     bets["Kickoff"] = pd.to_datetime(bets["Date"] + " " + bets["Time"], dayfirst=True)

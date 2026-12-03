@@ -41,7 +41,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import competitions  # noqa: E402
 from fetch_fixtures import api_key  # noqa: E402
-from load_data import FOTMOB_API, FOTMOB_HEADERS, competition_dir  # noqa: E402
+from load_data import FOTMOB_HEADERS, _fotmob_get, competition_dir  # noqa: E402
 from team_names import ALIAS_COLUMNS, ID_COLUMNS, REFERENCE_COLUMNS  # noqa: E402
 
 REFERENCE_PATH = ROOT / "data" / "reference" / "team_names.csv"
@@ -89,14 +89,12 @@ def fotmob_fixtures(div, season, refresh=False):
         return pd.read_csv(path, dtype={"home_id": "Int64", "away_id": "Int64"})
 
     def fetch():
-        response = requests.get(
-            f"{FOTMOB_API}/leagues",
-            params={"id": competitions.get(div)["fotmob"],
-                    "season": f"20{season[:2]}/20{season[3:]}"},
-            headers=FOTMOB_HEADERS, timeout=30,
-        )
-        response.raise_for_status()
-        return response.json()
+        session = requests.Session()
+        session.headers.update(FOTMOB_HEADERS)
+        return _fotmob_get(session, "leagues", {
+            "id": competitions.get(div)["fotmob"],
+            "season": f"20{season[:2]}/20{season[3:]}",
+        })
 
     league = _get(fetch, f"FotMob {div} {season}")
     time.sleep(FOTMOB_GAP)

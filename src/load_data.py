@@ -1,5 +1,6 @@
 import os
 import re
+import json
 import glob
 import time
 import argparse
@@ -33,7 +34,21 @@ OUTPUT_PATH = ROOT / "data" / "processed" / "all_matches.csv"
 
 # FotMob's xG is Opta's - the same numbers BBC and Sky show. League ids
 # and Understat names come from competitions.py.
-FOTMOB_API = "https://www.fotmob.com/api/data"
+#
+# FotMob's JSON API (/api/data/...) has answered 401 since Dec 2026 and its
+# robots.txt bars /api/* to crawlers, so we read the public web pages
+# instead: each embeds the same data the API returned, as Next.js page
+# props. The slug in a page URL is cosmetic ("x" works).
+FOTMOB_SITE = "https://www.fotmob.com"
+FOTMOB_PAGES = {
+    "leagues": lambda p: (
+        f"/leagues/{p['id']}/fixtures/x"
+        + (f"?season={p['season']}" if p.get("season") else "")
+    ),
+    "matchDetails": lambda p: f"/match/{p['matchId']}",
+    "teams": lambda p: f"/teams/{p['id']}/overview/x",
+}
+NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 FOTMOB_HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -329,14 +344,33 @@ def _load_xg_seasons(
 # FOTMOB (OPTA) XG - PRIMARY SOURCE
 # ============================================================
 
+def parse_page_props(html, endpoint, params):
+    """
+    The data a FotMob page embeds, shaped as the old API's response for
+    ``endpoint``. A team page nests it under fallback["team-<id>"].
+    """
+
+    match = NEXT_DATA_RE.search(html)
+    if match is None:
+        raise ValueError(f"FotMob {endpoint} page has no __NEXT_DATA__ - layout changed?")
+
+    props = json.loads(match.group(1))["props"]["pageProps"]
+
+    if endpoint == "teams":
+        props = props["fallback"][f"team-{params['id']}"]
+
+    return props
+
+
 def _fotmob_get(session, endpoint, params):
-    """GET one FotMob endpoint, backing off exponentially on HTTP 429."""
+    """One FotMob page's data (see FOTMOB_PAGES), backing off
+    exponentially on HTTP 429."""
+
+    url = FOTMOB_SITE + FOTMOB_PAGES[endpoint](params)
 
     for attempt in range(FOTMOB_MAX_RETRIES + 1):
 
-        response = session.get(
-            f"{FOTMOB_API}/{endpoint}", params=params, timeout=30
-        )
+        response = session.get(url, timeout=30)
 
         if response.status_code != 429 or attempt == FOTMOB_MAX_RETRIES:
             break
@@ -347,7 +381,7 @@ def _fotmob_get(session, endpoint, params):
 
     response.raise_for_status()
 
-    return response.json()
+    return parse_page_props(response.text, endpoint, params)
 
 
 def _fotmob_match_xg(session, match_id):
