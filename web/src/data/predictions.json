@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:34:42+00:00",
+  "generated": "2026-12-03T18:10:19+00:00",
   "fixtures": [
     {
       "div": "E0",
@@ -13,11 +13,11 @@
       "homeProb": 55.3,
       "drawProb": 21.8,
       "awayProb": 22.9,
-      "homeElo": 1482,
-      "awayElo": 1404,
-      "eloGap": 208,
-      "result": null,
-      "settled": false
+      "homeElo": 1490,
+      "awayElo": 1396,
+      "eloGap": 224,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -31,11 +31,11 @@
       "homeProb": 53.1,
       "drawProb": 26.0,
       "awayProb": 20.9,
-      "homeElo": 1558,
-      "awayElo": 1469,
-      "eloGap": 219,
-      "result": null,
-      "settled": false
+      "homeElo": 1565,
+      "awayElo": 1461,
+      "eloGap": 234,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -49,11 +49,11 @@
       "homeProb": 39.6,
       "drawProb": 27.3,
       "awayProb": 33.1,
-      "homeElo": 1555,
-      "awayElo": 1576,
-      "eloGap": 109,
-      "result": null,
-      "settled": false
+      "homeElo": 1549,
+      "awayElo": 1581,
+      "eloGap": 98,
+      "result": "D",
+      "settled": true
     },
     {
       "div": "E0",
@@ -67,11 +67,11 @@
       "homeProb": 62.6,
       "drawProb": 24.3,
       "awayProb": 13.0,
-      "homeElo": 1704,
-      "awayElo": 1514,
-      "eloGap": 320,
-      "result": null,
-      "settled": false
+      "homeElo": 1708,
+      "awayElo": 1509,
+      "eloGap": 329,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -85,11 +85,11 @@
       "homeProb": 51.7,
       "drawProb": 27.7,
       "awayProb": 20.6,
-      "homeElo": 1748,
-      "awayElo": 1623,
-      "eloGap": 255,
-      "result": null,
-      "settled": false
+      "homeElo": 1755,
+      "awayElo": 1616,
+      "eloGap": 269,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -103,11 +103,11 @@
       "homeProb": 22.9,
       "drawProb": 26.3,
       "awayProb": 50.8,
-      "homeElo": 1648,
-      "awayElo": 1875,
-      "eloGap": -97,
-      "result": null,
-      "settled": false
+      "homeElo": 1653,
+      "awayElo": 1870,
+      "eloGap": -87,
+      "result": "D",
+      "settled": true
     },
     {
       "div": "E0",
@@ -121,11 +121,11 @@
       "homeProb": 51.4,
       "drawProb": 22.7,
       "awayProb": 25.9,
-      "homeElo": 1609,
-      "awayElo": 1602,
-      "eloGap": 137,
-      "result": null,
-      "settled": false
+      "homeElo": 1620,
+      "awayElo": 1591,
+      "eloGap": 159,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -139,11 +139,11 @@
       "homeProb": 56.0,
       "drawProb": 23.1,
       "awayProb": 20.9,
-      "homeElo": 1662,
-      "awayElo": 1584,
-      "eloGap": 208,
-      "result": null,
-      "settled": false
+      "homeElo": 1670,
+      "awayElo": 1575,
+      "eloGap": 225,
+      "result": "H",
+      "settled": true
     },
     {
       "div": "E0",
@@ -157,11 +157,11 @@
       "homeProb": 54.0,
       "drawProb": 22.0,
       "awayProb": 23.9,
-      "homeElo": 1737,
-      "awayElo": 1654,
-      "eloGap": 213,
-      "result": null,
-      "settled": false
+      "homeElo": 1727,
+      "awayElo": 1664,
+      "eloGap": 193,
+      "result": "D",
+      "settled": true
     },
     {
       "div": "E0",
@@ -248,8 +248,8 @@
       "drawProb": 26.2,
       "awayProb": 21.6,
       "homeElo": 1577,
-      "awayElo": 1497,
-      "eloGap": 210,
+      "awayElo": 1488,
+      "eloGap": 219,
       "result": null,
       "settled": false
     },
@@ -265,9 +265,9 @@
       "homeProb": 74.7,
       "drawProb": 22.8,
       "awayProb": 2.5,
-      "homeElo": 1869,
+      "homeElo": 1875,
       "awayElo": 1445,
-      "eloGap": 554,
+      "eloGap": 560,
       "result": null,
       "settled": false
     },
@@ -302,8 +302,8 @@
       "drawProb": 24.3,
       "awayProb": 59.8,
       "homeElo": 1500,
-      "awayElo": 1821,
-      "eloGap": -191,
+      "awayElo": 1829,
+      "eloGap": -199,
       "result": null,
       "settled": false
     },
@@ -337,9 +337,9 @@
       "homeProb": 56.7,
       "drawProb": 25.4,
       "awayProb": 17.9,
-      "homeElo": 1709,
+      "homeElo": 1703,
       "awayElo": 1656,
-      "eloGap": 183,
+      "eloGap": 177,
       "result": null,
       "settled": false
     },
@@ -1237,9 +1237,9 @@
       "homeProb": 30.7,
       "drawProb": 19.6,
       "awayProb": 49.8,
-      "homeElo": 1588,
+      "homeElo": 1596,
       "awayElo": 1791,
-      "eloGap": -123,
+      "eloGap": -115,
       "result": null,
       "settled": false
     },
@@ -1255,9 +1255,9 @@
       "homeProb": 60.4,
       "drawProb": 20.0,
       "awayProb": 19.6,
-      "homeElo": 1781,
-      "awayElo": 1674,
-      "eloGap": 187,
+      "homeElo": 1787,
+      "awayElo": 1681,
+      "eloGap": 186,
       "result": null,
       "settled": false
     },
@@ -1345,9 +1345,9 @@
       "homeProb": 53.3,
       "drawProb": 20.4,
       "awayProb": 26.4,
-      "homeElo": 1528,
+      "homeElo": 1517,
       "awayElo": 1576,
-      "eloGap": 32,
+      "eloGap": 21,
       "result": null,
       "settled": false
     },
@@ -1399,9 +1399,9 @@
       "homeProb": 54.9,
       "drawProb": 21.0,
       "awayProb": 24.1,
-      "homeElo": 1630,
+      "homeElo": 1635,
       "awayElo": 1659,
-      "eloGap": 51,
+      "eloGap": 56,
       "result": null,
       "settled": false
     },
@@ -1418,8 +1418,8 @@
       "drawProb": 20.4,
       "awayProb": 36.4,
       "homeElo": 1555,
-      "awayElo": 1621,
-      "eloGap": 14,
+      "awayElo": 1615,
+      "eloGap": 20,
       "result": null,
       "settled": false
     },
@@ -1435,9 +1435,9 @@
       "homeProb": 51.1,
       "drawProb": 19.5,
       "awayProb": 29.4,
-      "homeElo": 1801,
-      "awayElo": 1733,
-      "eloGap": 148,
+      "homeElo": 1796,
+      "awayElo": 1741,
+      "eloGap": 135,
       "result": null,
       "settled": false
     },

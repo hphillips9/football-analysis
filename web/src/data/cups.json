@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:34:42+00:00",
+  "generated": "2026-12-03T18:10:19+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -503,7 +503,7 @@
             "won": 6,
             "drawn": 2,
             "lost": 1,
-            "points": 19,
+            "points": 18,
             "position": 2,
             "currentPosition": 2,
             "movement": 0
@@ -725,18 +725,6 @@
             "movement": -1
           },
           {
-            "team": "Roma",
-            "league": "I1",
-            "played": 8,
-            "won": 3,
-            "drawn": 3,
-            "lost": 3,
-            "points": 11,
-            "position": 21,
-            "currentPosition": 25,
-            "movement": 4
-          },
-          {
             "team": "Villarreal",
             "league": "SP1",
             "played": 8,
@@ -744,9 +732,21 @@
             "drawn": 1,
             "lost": 4,
             "points": 11,
-            "position": 22,
+            "position": 21,
             "currentPosition": 24,
-            "movement": 2
+            "movement": 3
+          },
+          {
+            "team": "Roma",
+            "league": "I1",
+            "played": 8,
+            "won": 3,
+            "drawn": 3,
+            "lost": 3,
+            "points": 11,
+            "position": 22,
+            "currentPosition": 25,
+            "movement": 3
           },
           {
             "team": "RB Leipzig",

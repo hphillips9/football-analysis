@@ -1,91 +1,91 @@
 {
-  "generated": "2026-12-03T09:34:42+00:00",
+  "generated": "2026-12-03T18:10:19+00:00",
   "teams": [
     {
       "div": "E0",
       "team": "Arsenal",
-      "elo": 1875,
-      "rating": 1801,
+      "elo": 1870,
+      "rating": 1796,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Manchester City",
-      "elo": 1748,
-      "rating": 1674,
+      "elo": 1755,
+      "rating": 1681,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Bournemouth",
-      "elo": 1737,
-      "rating": 1663,
+      "elo": 1727,
+      "rating": 1654,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Liverpool",
-      "elo": 1704,
-      "rating": 1630,
+      "elo": 1708,
+      "rating": 1635,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Aston Villa",
-      "elo": 1662,
-      "rating": 1588,
+      "elo": 1670,
+      "rating": 1596,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Brighton and Hove Albion",
-      "elo": 1654,
-      "rating": 1581,
+      "elo": 1664,
+      "rating": 1590,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Brentford",
-      "elo": 1648,
-      "rating": 1574,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Leeds United",
-      "elo": 1623,
-      "rating": 1549,
+      "elo": 1653,
+      "rating": 1579,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Newcastle United",
-      "elo": 1609,
-      "rating": 1536,
+      "elo": 1620,
+      "rating": 1547,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Leeds United",
+      "elo": 1616,
+      "rating": 1543,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Manchester United",
-      "elo": 1602,
-      "rating": 1528,
+      "elo": 1591,
+      "rating": 1517,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
-      "team": "Everton",
-      "elo": 1584,
-      "rating": 1510,
+      "team": "Nottingham Forest",
+      "elo": 1581,
+      "rating": 1507,
       "country": "ENG",
       "modelled": true
     },
@@ -99,8 +99,8 @@
     },
     {
       "div": "E0",
-      "team": "Nottingham Forest",
-      "elo": 1576,
+      "team": "Everton",
+      "elo": 1575,
       "rating": 1502,
       "country": "ENG",
       "modelled": true
@@ -108,16 +108,8 @@
     {
       "div": "E0",
       "team": "Chelsea",
-      "elo": 1558,
-      "rating": 1484,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Hull City",
-      "elo": 1555,
-      "rating": 1481,
+      "elo": 1565,
+      "rating": 1492,
       "country": "ENG",
       "modelled": true
     },
@@ -131,57 +123,65 @@
     },
     {
       "div": "E0",
+      "team": "Hull City",
+      "elo": 1549,
+      "rating": 1476,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
       "team": "Sunderland",
-      "elo": 1514,
-      "rating": 1440,
+      "elo": 1509,
+      "rating": 1435,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Coventry",
-      "elo": 1482,
-      "rating": 1408,
+      "elo": 1490,
+      "rating": 1416,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Crystal Palace",
-      "elo": 1469,
-      "rating": 1395,
+      "elo": 1461,
+      "rating": 1388,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Ipswich",
-      "elo": 1404,
-      "rating": 1330,
+      "elo": 1396,
+      "rating": 1322,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Barcelona",
-      "elo": 1869,
-      "rating": 1781,
+      "elo": 1875,
+      "rating": 1787,
       "country": "ESP",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Real Madrid",
-      "elo": 1821,
-      "rating": 1733,
+      "elo": 1829,
+      "rating": 1741,
       "country": "ESP",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Atl\u00e9tico Madrid",
-      "elo": 1709,
-      "rating": 1621,
+      "elo": 1703,
+      "rating": 1615,
       "country": "ESP",
       "modelled": true
     },
@@ -252,8 +252,8 @@
     {
       "div": "SP1",
       "team": "Real Sociedad",
-      "elo": 1497,
-      "rating": 1409,
+      "elo": 1488,
+      "rating": 1400,
       "country": "ESP",
       "modelled": true
     },

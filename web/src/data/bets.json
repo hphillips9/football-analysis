@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:34:42+00:00",
+  "generated": "2026-12-03T18:10:19+00:00",
   "bets": [
     {
       "div": "E0",
@@ -2173,10 +2173,10 @@
       "homeProb": 55.3,
       "drawProb": 21.8,
       "awayProb": 22.9,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 1.38,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2191,10 +2191,10 @@
       "homeProb": 53.1,
       "drawProb": 26.0,
       "awayProb": 20.9,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 0.55,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2209,10 +2209,10 @@
       "homeProb": 39.6,
       "drawProb": 27.3,
       "awayProb": 33.1,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "D",
+      "profit": -1.0,
+      "won": false,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2227,10 +2227,10 @@
       "homeProb": 62.6,
       "drawProb": 24.3,
       "awayProb": 13.0,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 0.29,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2245,10 +2245,10 @@
       "homeProb": 51.7,
       "drawProb": 27.7,
       "awayProb": 20.6,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 0.6,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2263,10 +2263,10 @@
       "homeProb": 22.9,
       "drawProb": 26.3,
       "awayProb": 50.8,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "D",
+      "profit": -1.0,
+      "won": false,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2281,10 +2281,10 @@
       "homeProb": 51.4,
       "drawProb": 22.7,
       "awayProb": 25.9,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 1.25,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2299,10 +2299,10 @@
       "homeProb": 56.0,
       "drawProb": 23.1,
       "awayProb": 20.9,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "H",
+      "profit": 0.95,
+      "won": true,
+      "settled": true,
       "backfilled": false
     },
     {
@@ -2317,10 +2317,10 @@
       "homeProb": 54.0,
       "drawProb": 22.0,
       "awayProb": 23.9,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
+      "result": "D",
+      "profit": -1.0,
+      "won": false,
+      "settled": true,
       "backfilled": false
     },
     {
