@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T18:33:33+00:00",
+  "generated": "2026-12-04T16:32:17+00:00",
   "byCompetition": {
     "E0": {
       "name": "Premier League",
       "season": "26-27",
-      "playedFixtures": 129,
-      "remainingFixtures": 251,
+      "playedFixtures": 130,
+      "remainingFixtures": 250,
       "current": [
         {
           "team": "Arsenal",
@@ -92,6 +92,18 @@
           "gd": 6
         },
         {
+          "team": "Tottenham Hotspur",
+          "played": 13,
+          "won": 5,
+          "drawn": 4,
+          "lost": 4,
+          "gf": 15,
+          "ga": 12,
+          "points": 19,
+          "position": 8,
+          "gd": 3
+        },
+        {
           "team": "Chelsea",
           "played": 13,
           "won": 6,
@@ -100,7 +112,7 @@
           "gf": 24,
           "ga": 24,
           "points": 19,
-          "position": 8,
+          "position": 9,
           "gd": 0
         },
         {
@@ -112,7 +124,7 @@
           "gf": 18,
           "ga": 19,
           "points": 19,
-          "position": 9,
+          "position": 10,
           "gd": -1
         },
         {
@@ -123,18 +135,6 @@
           "lost": 3,
           "gf": 17,
           "ga": 14,
-          "points": 18,
-          "position": 10,
-          "gd": 3
-        },
-        {
-          "team": "Tottenham Hotspur",
-          "played": 12,
-          "won": 5,
-          "drawn": 3,
-          "lost": 4,
-          "gf": 14,
-          "ga": 11,
           "points": 18,
           "position": 11,
           "gd": 3
@@ -188,6 +188,18 @@
           "gd": -5
         },
         {
+          "team": "Fulham",
+          "played": 13,
+          "won": 2,
+          "drawn": 6,
+          "lost": 5,
+          "gf": 13,
+          "ga": 16,
+          "points": 12,
+          "position": 16,
+          "gd": -3
+        },
+        {
           "team": "Ipswich",
           "played": 13,
           "won": 3,
@@ -196,20 +208,8 @@
           "gf": 17,
           "ga": 26,
           "points": 12,
-          "position": 16,
-          "gd": -9
-        },
-        {
-          "team": "Fulham",
-          "played": 12,
-          "won": 2,
-          "drawn": 5,
-          "lost": 5,
-          "gf": 12,
-          "ga": 15,
-          "points": 11,
           "position": 17,
-          "gd": -3
+          "gd": -9
         },
         {
           "team": "Sunderland",
@@ -334,8 +334,8 @@
           "lost": 5,
           "points": 24,
           "position": 8,
-          "currentPosition": 8,
-          "movement": 0
+          "currentPosition": 9,
+          "movement": 1
         },
         {
           "team": "Newcastle United",
@@ -345,8 +345,8 @@
           "lost": 5,
           "points": 24,
           "position": 9,
-          "currentPosition": 9,
-          "movement": 0
+          "currentPosition": 10,
+          "movement": 1
         },
         {
           "team": "Aston Villa",
@@ -372,14 +372,14 @@
         },
         {
           "team": "Fulham",
-          "played": 12,
+          "played": 13,
           "won": 6,
           "drawn": 0,
-          "lost": 6,
+          "lost": 7,
           "points": 18,
           "position": 12,
-          "currentPosition": 17,
-          "movement": 5
+          "currentPosition": 16,
+          "movement": 4
         },
         {
           "team": "Leeds United",
@@ -393,15 +393,26 @@
           "movement": -6
         },
         {
-          "team": "Everton",
+          "team": "Tottenham Hotspur",
           "played": 13,
           "won": 5,
           "drawn": 0,
           "lost": 8,
           "points": 15,
           "position": 14,
+          "currentPosition": 8,
+          "movement": -6
+        },
+        {
+          "team": "Everton",
+          "played": 13,
+          "won": 5,
+          "drawn": 0,
+          "lost": 8,
+          "points": 15,
+          "position": 15,
           "currentPosition": 13,
-          "movement": -1
+          "movement": -2
         },
         {
           "team": "Hull City",
@@ -409,17 +420,6 @@
           "won": 4,
           "drawn": 0,
           "lost": 9,
-          "points": 12,
-          "position": 15,
-          "currentPosition": 10,
-          "movement": -5
-        },
-        {
-          "team": "Tottenham Hotspur",
-          "played": 12,
-          "won": 4,
-          "drawn": 0,
-          "lost": 8,
           "points": 12,
           "position": 16,
           "currentPosition": 11,
@@ -466,8 +466,8 @@
           "lost": 13,
           "points": 0,
           "position": 20,
-          "currentPosition": 16,
-          "movement": -4
+          "currentPosition": 17,
+          "movement": -3
         }
       ],
       "projected": [
@@ -481,7 +481,7 @@
           "ga": 30.0,
           "points": 82,
           "position": 1,
-          "gd": 36.8,
+          "gd": 36.7,
           "currentPosition": 1,
           "movement": 0
         },
@@ -509,7 +509,7 @@
           "ga": 42.1,
           "points": 71,
           "position": 3,
-          "gd": 24.9,
+          "gd": 25.0,
           "currentPosition": 3,
           "movement": 0
         },
@@ -519,11 +519,11 @@
           "won": 19,
           "drawn": 10,
           "lost": 9,
-          "gf": 56.0,
+          "gf": 56.1,
           "ga": 49.1,
           "points": 66,
           "position": 4,
-          "gd": 6.9,
+          "gd": 7.0,
           "currentPosition": 5,
           "movement": 1
         },
@@ -534,7 +534,7 @@
           "drawn": 8,
           "lost": 11,
           "gf": 65.9,
-          "ga": 40.0,
+          "ga": 40.1,
           "points": 65,
           "position": 5,
           "gd": 25.9,
@@ -548,7 +548,7 @@
           "drawn": 12,
           "lost": 10,
           "gf": 65.6,
-          "ga": 45.3,
+          "ga": 45.2,
           "points": 59,
           "position": 6,
           "gd": 20.4,
@@ -584,20 +584,6 @@
           "movement": 4
         },
         {
-          "team": "Tottenham Hotspur",
-          "played": 38,
-          "won": 15,
-          "drawn": 9,
-          "lost": 14,
-          "gf": 47.6,
-          "ga": 51.2,
-          "points": 54,
-          "position": 9,
-          "gd": -3.6,
-          "currentPosition": 11,
-          "movement": 2
-        },
-        {
           "team": "Newcastle United",
           "played": 38,
           "won": 15,
@@ -606,10 +592,24 @@
           "gf": 57.0,
           "ga": 55.2,
           "points": 54,
-          "position": 10,
+          "position": 9,
           "gd": 1.8,
-          "currentPosition": 9,
-          "movement": -1
+          "currentPosition": 10,
+          "movement": 1
+        },
+        {
+          "team": "Tottenham Hotspur",
+          "played": 38,
+          "won": 14,
+          "drawn": 10,
+          "lost": 14,
+          "gf": 46.9,
+          "ga": 50.9,
+          "points": 53,
+          "position": 10,
+          "gd": -4.0,
+          "currentPosition": 8,
+          "movement": -2
         },
         {
           "team": "Chelsea",
@@ -617,13 +617,13 @@
           "won": 14,
           "drawn": 7,
           "lost": 17,
-          "gf": 64.6,
+          "gf": 64.5,
           "ga": 62.3,
           "points": 50,
           "position": 11,
-          "gd": 2.3,
-          "currentPosition": 8,
-          "movement": -3
+          "gd": 2.1,
+          "currentPosition": 9,
+          "movement": -2
         },
         {
           "team": "Everton",
@@ -632,10 +632,10 @@
           "drawn": 11,
           "lost": 15,
           "gf": 40.9,
-          "ga": 49.7,
+          "ga": 49.6,
           "points": 48,
           "position": 12,
-          "gd": -8.8,
+          "gd": -8.7,
           "currentPosition": 13,
           "movement": 1
         },
@@ -645,13 +645,13 @@
           "won": 12,
           "drawn": 12,
           "lost": 14,
-          "gf": 47.8,
+          "gf": 47.9,
           "ga": 42.4,
           "points": 47,
           "position": 13,
-          "gd": 5.4,
-          "currentPosition": 10,
-          "movement": -3
+          "gd": 5.6,
+          "currentPosition": 11,
+          "movement": -2
         },
         {
           "team": "Nottingham Forest",
@@ -663,7 +663,7 @@
           "ga": 52.1,
           "points": 45,
           "position": 14,
-          "gd": -7.9,
+          "gd": -8.0,
           "currentPosition": 15,
           "movement": 1
         },
@@ -671,15 +671,15 @@
           "team": "Fulham",
           "played": 38,
           "won": 10,
-          "drawn": 11,
-          "lost": 17,
-          "gf": 42.5,
-          "ga": 50.8,
-          "points": 40,
+          "drawn": 12,
+          "lost": 16,
+          "gf": 42.3,
+          "ga": 50.2,
+          "points": 41,
           "position": 15,
-          "gd": -8.3,
-          "currentPosition": 17,
-          "movement": 2
+          "gd": -7.8,
+          "currentPosition": 16,
+          "movement": 1
         },
         {
           "team": "Coventry",
@@ -688,7 +688,7 @@
           "drawn": 6,
           "lost": 21,
           "gf": 44.1,
-          "ga": 73.8,
+          "ga": 73.9,
           "points": 39,
           "position": 16,
           "gd": -29.7,
@@ -705,14 +705,14 @@
           "ga": 67.5,
           "points": 38,
           "position": 17,
-          "gd": -16.5,
+          "gd": -16.6,
           "currentPosition": 19,
           "movement": 2
         },
         {
           "team": "Sunderland",
           "played": 38,
-          "won": 10,
+          "won": 9,
           "drawn": 9,
           "lost": 19,
           "gf": 33.2,
@@ -729,13 +729,13 @@
           "won": 7,
           "drawn": 9,
           "lost": 22,
-          "gf": 43.6,
+          "gf": 43.7,
           "ga": 80.9,
           "points": 30,
           "position": 19,
           "gd": -37.3,
-          "currentPosition": 16,
-          "movement": -3
+          "currentPosition": 17,
+          "movement": -2
         },
         {
           "team": "Crystal Palace",
@@ -744,10 +744,10 @@
           "drawn": 7,
           "lost": 24,
           "gf": 44.1,
-          "ga": 73.4,
+          "ga": 73.3,
           "points": 29,
           "position": 20,
-          "gd": -29.3,
+          "gd": -29.2,
           "currentPosition": 20,
           "movement": 0
         }
@@ -1367,7 +1367,7 @@
           "team": "Rayo Vallecano",
           "played": 38,
           "won": 13,
-          "drawn": 10,
+          "drawn": 9,
           "lost": 16,
           "gf": 44.4,
           "ga": 54.3,
@@ -1947,7 +1947,7 @@
           "team": "RB Leipzig",
           "played": 34,
           "won": 21,
-          "drawn": 6,
+          "drawn": 7,
           "lost": 7,
           "gf": 82.0,
           "ga": 47.9,

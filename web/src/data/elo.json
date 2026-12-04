@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T18:33:33+00:00",
+  "generated": "2026-12-04T16:32:17+00:00",
   "teams": [
     {
       "div": "E0",
@@ -91,17 +91,17 @@
     },
     {
       "div": "E0",
-      "team": "Tottenham Hotspur",
-      "elo": 1580,
-      "rating": 1506,
+      "team": "Everton",
+      "elo": 1575,
+      "rating": 1502,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
-      "team": "Everton",
-      "elo": 1575,
-      "rating": 1502,
+      "team": "Tottenham Hotspur",
+      "elo": 1573,
+      "rating": 1499,
       "country": "ENG",
       "modelled": true
     },
@@ -116,8 +116,8 @@
     {
       "div": "E0",
       "team": "Fulham",
-      "elo": 1549,
-      "rating": 1476,
+      "elo": 1557,
+      "rating": 1483,
       "country": "ENG",
       "modelled": true
     },

@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-03T18:33:33+00:00",
+  "generated": "2026-12-04T16:32:17+00:00",
   "overall": {
-    "asOf": "2026-12-02",
-    "totalBets": 1006,
-    "backfilledBets": 623,
+    "asOf": "2026-12-03",
+    "totalBets": 1027,
+    "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
-    "settledBets": 930,
-    "pendingBets": 76,
+    "settledBets": 931,
+    "pendingBets": 96,
     "wins": 517,
-    "losses": 413,
-    "hitRate": 55.6,
+    "losses": 414,
+    "hitRate": 55.5,
     "baselineHitRate": 43.4,
-    "edge": 12.2,
+    "edge": 12.1,
     "logLoss": 0.963,
-    "pricedBets": 930,
-    "profit": -26.12,
-    "staked": 930.0,
-    "roi": -2.8,
+    "pricedBets": 931,
+    "profit": -27.12,
+    "staked": 931.0,
+    "roi": -2.9,
     "calibration": [
       {
         "label": "0-40%",
@@ -47,9 +47,9 @@
       },
       {
         "label": "55-60%",
-        "bets": 109,
+        "bets": 110,
         "avgProb": 57.4,
-        "hitRate": 64.2
+        "hitRate": 63.6
       },
       {
         "label": "60-100%",
@@ -62,10 +62,10 @@
       {
         "pick": "H",
         "label": "Home",
-        "bets": 599,
+        "bets": 600,
         "hits": 329,
-        "hitRate": 54.9,
-        "profit": -37.16
+        "hitRate": 54.8,
+        "profit": -38.16
       },
       {
         "pick": "D",
@@ -7524,6 +7524,14 @@
         "match": "Barcelona v Atl\u00e9tico Madrid",
         "profit": 0.36,
         "cumulative": -26.12
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-03T20:00:00",
+        "gameweek": 13,
+        "match": "Tottenham Hotspur v Fulham",
+        "profit": -1.0,
+        "cumulative": -27.12
       }
     ],
     "bestBets": [
@@ -7538,16 +7546,6 @@
         "profit": 2.8
       },
       {
-        "div": "E0",
-        "gameweek": 5,
-        "date": "19/09/2026",
-        "match": "Tottenham Hotspur v Aston Villa",
-        "pick": "A",
-        "result": "A",
-        "pickProb": 41.3,
-        "profit": 2.6
-      },
-      {
         "div": "P1",
         "gameweek": 1,
         "date": "08/08/2026",
@@ -7555,6 +7553,16 @@
         "pick": "A",
         "result": "A",
         "pickProb": 36.4,
+        "profit": 2.6
+      },
+      {
+        "div": "E0",
+        "gameweek": 5,
+        "date": "19/09/2026",
+        "match": "Tottenham Hotspur v Aston Villa",
+        "pick": "A",
+        "result": "A",
+        "pickProb": 41.3,
         "profit": 2.6
       }
     ],
@@ -7594,22 +7602,22 @@
   "byCompetition": {
     "E0": {
       "name": "Premier League",
-      "asOf": "2026-12-02",
-      "totalBets": 130,
+      "asOf": "2026-12-03",
+      "totalBets": 140,
       "backfilledBets": 0,
       "backfilledGameweeks": null,
-      "settledBets": 129,
-      "pendingBets": 1,
+      "settledBets": 130,
+      "pendingBets": 10,
       "wins": 63,
-      "losses": 66,
-      "hitRate": 48.8,
-      "baselineHitRate": 43.4,
+      "losses": 67,
+      "hitRate": 48.5,
+      "baselineHitRate": 43.1,
       "edge": 5.4,
-      "logLoss": 1.029,
-      "pricedBets": 129,
-      "profit": -8.57,
-      "staked": 129.0,
-      "roi": -6.6,
+      "logLoss": 1.033,
+      "pricedBets": 130,
+      "profit": -9.57,
+      "staked": 130.0,
+      "roi": -7.4,
       "calibration": [
         {
           "label": "0-40%",
@@ -7637,9 +7645,9 @@
         },
         {
           "label": "55-60%",
-          "bets": 24,
+          "bets": 25,
           "avgProb": 57.2,
-          "hitRate": 41.7
+          "hitRate": 40.0
         },
         {
           "label": "60-100%",
@@ -7772,22 +7780,32 @@
         {
           "gameweek": 13,
           "bets": 10,
-          "settled": 9,
+          "settled": 10,
           "hits": 6,
-          "hitRate": 66.7,
-          "profit": 2.02,
-          "cumulativeProfit": -8.57,
-          "status": "partial"
+          "hitRate": 60.0,
+          "profit": 1.02,
+          "cumulativeProfit": -9.57,
+          "status": "complete"
+        },
+        {
+          "gameweek": 14,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
         {
           "pick": "H",
           "label": "Home",
-          "bets": 89,
+          "bets": 90,
           "hits": 46,
-          "hitRate": 51.7,
-          "profit": -4.88
+          "hitRate": 51.1,
+          "profit": -5.88
         },
         {
           "pick": "D",
@@ -8838,6 +8856,14 @@
           "match": "Newcastle United v Manchester United",
           "profit": 1.25,
           "cumulative": -8.57
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-03T20:00:00",
+          "gameweek": 13,
+          "match": "Tottenham Hotspur v Fulham",
+          "profit": -1.0,
+          "cumulative": -9.57
         }
       ],
       "bestBets": [
@@ -8908,14 +8934,14 @@
     "SP1": {
       "name": "La Liga",
       "asOf": "2026-12-02",
-      "totalBets": 151,
-      "backfilledBets": 109,
+      "totalBets": 162,
+      "backfilledBets": 70,
       "backfilledGameweeks": [
         1,
-        11
+        7
       ],
       "settledBets": 141,
-      "pendingBets": 10,
+      "pendingBets": 21,
       "wins": 74,
       "losses": 67,
       "hitRate": 52.5,
@@ -9037,13 +9063,13 @@
         },
         {
           "gameweek": 8,
-          "bets": 9,
+          "bets": 10,
           "settled": 9,
           "hits": 5,
           "hitRate": 55.6,
           "profit": -1.73,
           "cumulativeProfit": -11.7,
-          "status": "complete"
+          "status": "partial"
         },
         {
           "gameweek": 9,
@@ -9114,6 +9140,16 @@
           "profit": 0.76,
           "cumulativeProfit": -14.38,
           "status": "partial"
+        },
+        {
+          "gameweek": 16,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
