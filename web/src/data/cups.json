@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T21:10:11+00:00",
+  "generated": "2026-12-08T19:55:15+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -7,8 +7,8 @@
       "leaguePhase": {
         "season": "26-27",
         "matchdays": 8,
-        "playedFixtures": 90,
-        "remainingFixtures": 54,
+        "playedFixtures": 92,
+        "remainingFixtures": 52,
         "zones": {
           "direct": 8,
           "playoff": 24
@@ -197,6 +197,19 @@
             "league": "X:TUR"
           },
           {
+            "team": "Villarreal",
+            "played": 6,
+            "won": 3,
+            "drawn": 0,
+            "lost": 3,
+            "gf": 13,
+            "ga": 16,
+            "points": 9,
+            "position": 15,
+            "gd": -3,
+            "league": "SP1"
+          },
+          {
             "team": "Bayern M\u00fcnchen",
             "played": 5,
             "won": 2,
@@ -205,7 +218,7 @@
             "gf": 13,
             "ga": 7,
             "points": 8,
-            "position": 15,
+            "position": 16,
             "gd": 6,
             "league": "D1"
           },
@@ -218,7 +231,7 @@
             "gf": 7,
             "ga": 11,
             "points": 8,
-            "position": 16,
+            "position": 17,
             "gd": -4,
             "league": "X:TUR"
           },
@@ -231,7 +244,7 @@
             "gf": 7,
             "ga": 6,
             "points": 7,
-            "position": 17,
+            "position": 18,
             "gd": 1,
             "league": "D1"
           },
@@ -244,7 +257,7 @@
             "gf": 6,
             "ga": 5,
             "points": 7,
-            "position": 18,
+            "position": 19,
             "gd": 1,
             "league": "SP1"
           },
@@ -257,9 +270,22 @@
             "gf": 10,
             "ga": 10,
             "points": 7,
-            "position": 19,
+            "position": 20,
             "gd": 0,
             "league": "E0"
+          },
+          {
+            "team": "Viking",
+            "played": 6,
+            "won": 2,
+            "drawn": 1,
+            "lost": 3,
+            "gf": 12,
+            "ga": 14,
+            "points": 7,
+            "position": 21,
+            "gd": -2,
+            "league": "X:NOR"
           },
           {
             "team": "Bod\u00f8/Glimt",
@@ -270,7 +296,7 @@
             "gf": 5,
             "ga": 9,
             "points": 7,
-            "position": 20,
+            "position": 22,
             "gd": -4,
             "league": "X:NOR"
           },
@@ -283,7 +309,7 @@
             "gf": 10,
             "ga": 10,
             "points": 6,
-            "position": 21,
+            "position": 23,
             "gd": 0,
             "league": "X:AUT"
           },
@@ -296,7 +322,7 @@
             "gf": 7,
             "ga": 7,
             "points": 6,
-            "position": 22,
+            "position": 24,
             "gd": 0,
             "league": "P1"
           },
@@ -309,22 +335,9 @@
             "gf": 8,
             "ga": 12,
             "points": 6,
-            "position": 23,
+            "position": 25,
             "gd": -4,
             "league": "D1"
-          },
-          {
-            "team": "Villarreal",
-            "played": 5,
-            "won": 2,
-            "drawn": 0,
-            "lost": 3,
-            "gf": 9,
-            "ga": 14,
-            "points": 6,
-            "position": 24,
-            "gd": -5,
-            "league": "SP1"
           },
           {
             "team": "Roma",
@@ -335,7 +348,7 @@
             "gf": 12,
             "ga": 10,
             "points": 5,
-            "position": 25,
+            "position": 26,
             "gd": 2,
             "league": "I1"
           },
@@ -348,22 +361,9 @@
             "gf": 4,
             "ga": 5,
             "points": 4,
-            "position": 26,
+            "position": 27,
             "gd": -1,
             "league": "X:UKR"
-          },
-          {
-            "team": "Viking",
-            "played": 5,
-            "won": 1,
-            "drawn": 1,
-            "lost": 3,
-            "gf": 9,
-            "ga": 12,
-            "points": 4,
-            "position": 27,
-            "gd": -3,
-            "league": "X:NOR"
           },
           {
             "team": "Napoli",
@@ -419,28 +419,28 @@
           },
           {
             "team": "Feyenoord",
-            "played": 5,
+            "played": 6,
             "won": 1,
             "drawn": 0,
-            "lost": 4,
-            "gf": 4,
-            "ga": 12,
+            "lost": 5,
+            "gf": 6,
+            "ga": 15,
             "points": 3,
             "position": 32,
-            "gd": -8,
+            "gd": -9,
             "league": "N1"
           },
           {
             "team": "Sabah FK",
-            "played": 5,
+            "played": 6,
             "won": 1,
             "drawn": 0,
-            "lost": 4,
-            "gf": 5,
-            "ga": 14,
+            "lost": 5,
+            "gf": 7,
+            "ga": 18,
             "points": 3,
             "position": 33,
-            "gd": -9,
+            "gd": -11,
             "league": "X:AZE"
           },
           {
@@ -503,7 +503,7 @@
             "won": 6,
             "drawn": 2,
             "lost": 1,
-            "points": 18,
+            "points": 19,
             "position": 2,
             "currentPosition": 2,
             "movement": 0
@@ -521,18 +521,6 @@
             "movement": 1
           },
           {
-            "team": "Arsenal",
-            "league": "E0",
-            "played": 8,
-            "won": 5,
-            "drawn": 3,
-            "lost": 1,
-            "points": 17,
-            "position": 4,
-            "currentPosition": 7,
-            "movement": 3
-          },
-          {
             "team": "Liverpool",
             "league": "E0",
             "played": 8,
@@ -540,9 +528,21 @@
             "drawn": 1,
             "lost": 2,
             "points": 17,
-            "position": 5,
+            "position": 4,
             "currentPosition": 5,
-            "movement": 0
+            "movement": 1
+          },
+          {
+            "team": "Arsenal",
+            "league": "E0",
+            "played": 8,
+            "won": 5,
+            "drawn": 3,
+            "lost": 1,
+            "points": 17,
+            "position": 5,
+            "currentPosition": 7,
+            "movement": 2
           },
           {
             "team": "Como",
@@ -551,7 +551,7 @@
             "won": 5,
             "drawn": 1,
             "lost": 2,
-            "points": 16,
+            "points": 15,
             "position": 6,
             "currentPosition": 3,
             "movement": -3
@@ -599,10 +599,10 @@
             "won": 4,
             "drawn": 3,
             "lost": 1,
-            "points": 15,
+            "points": 14,
             "position": 10,
-            "currentPosition": 15,
-            "movement": 5
+            "currentPosition": 16,
+            "movement": 6
           },
           {
             "team": "Inter",
@@ -665,16 +665,16 @@
             "movement": -1
           },
           {
-            "team": "Atl\u00e9tico Madrid",
+            "team": "Villarreal",
             "league": "SP1",
             "played": 8,
-            "won": 3,
-            "drawn": 2,
-            "lost": 3,
+            "won": 4,
+            "drawn": 0,
+            "lost": 4,
             "points": 12,
             "position": 16,
-            "currentPosition": 18,
-            "movement": 2
+            "currentPosition": 15,
+            "movement": -1
           },
           {
             "team": "Fenerbah\u00e7e",
@@ -685,8 +685,20 @@
             "lost": 2,
             "points": 12,
             "position": 17,
-            "currentPosition": 16,
-            "movement": -1
+            "currentPosition": 17,
+            "movement": 0
+          },
+          {
+            "team": "Atl\u00e9tico Madrid",
+            "league": "SP1",
+            "played": 8,
+            "won": 3,
+            "drawn": 2,
+            "lost": 3,
+            "points": 12,
+            "position": 18,
+            "currentPosition": 19,
+            "movement": 1
           },
           {
             "team": "VfB Stuttgart",
@@ -696,8 +708,8 @@
             "drawn": 2,
             "lost": 3,
             "points": 12,
-            "position": 18,
-            "currentPosition": 17,
+            "position": 19,
+            "currentPosition": 18,
             "movement": -1
           },
           {
@@ -708,9 +720,9 @@
             "drawn": 1,
             "lost": 4,
             "points": 11,
-            "position": 19,
-            "currentPosition": 22,
-            "movement": 3
+            "position": 20,
+            "currentPosition": 24,
+            "movement": 4
           },
           {
             "team": "Manchester United",
@@ -720,21 +732,9 @@
             "drawn": 2,
             "lost": 3,
             "points": 11,
-            "position": 20,
-            "currentPosition": 19,
-            "movement": -1
-          },
-          {
-            "team": "Villarreal",
-            "league": "SP1",
-            "played": 8,
-            "won": 3,
-            "drawn": 1,
-            "lost": 4,
-            "points": 11,
             "position": 21,
-            "currentPosition": 24,
-            "movement": 3
+            "currentPosition": 20,
+            "movement": -1
           },
           {
             "team": "Roma",
@@ -745,8 +745,8 @@
             "lost": 3,
             "points": 11,
             "position": 22,
-            "currentPosition": 25,
-            "movement": 3
+            "currentPosition": 26,
+            "movement": 4
           },
           {
             "team": "RB Leipzig",
@@ -757,8 +757,8 @@
             "lost": 4,
             "points": 11,
             "position": 23,
-            "currentPosition": 23,
-            "movement": 0
+            "currentPosition": 25,
+            "movement": 2
           },
           {
             "team": "Bod\u00f8/Glimt",
@@ -767,10 +767,10 @@
             "won": 3,
             "drawn": 2,
             "lost": 3,
-            "points": 10,
+            "points": 11,
             "position": 24,
-            "currentPosition": 20,
-            "movement": -4
+            "currentPosition": 22,
+            "movement": -2
           },
           {
             "team": "Napoli",
@@ -779,7 +779,7 @@
             "won": 3,
             "drawn": 2,
             "lost": 4,
-            "points": 10,
+            "points": 9,
             "position": 25,
             "currentPosition": 28,
             "movement": 3
@@ -788,13 +788,25 @@
             "team": "PSV Eindhoven",
             "league": "N1",
             "played": 8,
-            "won": 2,
+            "won": 3,
             "drawn": 2,
             "lost": 4,
             "points": 9,
             "position": 26,
             "currentPosition": 30,
             "movement": 4
+          },
+          {
+            "team": "Viking",
+            "league": "X:NOR",
+            "played": 8,
+            "won": 3,
+            "drawn": 1,
+            "lost": 4,
+            "points": 9,
+            "position": 27,
+            "currentPosition": 21,
+            "movement": -6
           },
           {
             "team": "LASK",
@@ -804,9 +816,9 @@
             "drawn": 1,
             "lost": 5,
             "points": 8,
-            "position": 27,
-            "currentPosition": 21,
-            "movement": -6
+            "position": 28,
+            "currentPosition": 23,
+            "movement": -5
           },
           {
             "team": "Lille",
@@ -816,21 +828,9 @@
             "drawn": 2,
             "lost": 4,
             "points": 8,
-            "position": 28,
-            "currentPosition": 29,
-            "movement": 1
-          },
-          {
-            "team": "Viking",
-            "league": "X:NOR",
-            "played": 8,
-            "won": 2,
-            "drawn": 2,
-            "lost": 5,
-            "points": 7,
             "position": 29,
-            "currentPosition": 27,
-            "movement": -2
+            "currentPosition": 29,
+            "movement": 0
           },
           {
             "team": "Shakhtar Donetsk",
@@ -841,20 +841,8 @@
             "lost": 5,
             "points": 7,
             "position": 30,
-            "currentPosition": 26,
-            "movement": -4
-          },
-          {
-            "team": "Feyenoord",
-            "league": "N1",
-            "played": 8,
-            "won": 2,
-            "drawn": 1,
-            "lost": 5,
-            "points": 7,
-            "position": 31,
-            "currentPosition": 32,
-            "movement": 1
+            "currentPosition": 27,
+            "movement": -3
           },
           {
             "team": "Lens",
@@ -864,9 +852,9 @@
             "drawn": 1,
             "lost": 6,
             "points": 6,
-            "position": 32,
+            "position": 31,
             "currentPosition": 34,
-            "movement": 2
+            "movement": 3
           },
           {
             "team": "AEK Athens",
@@ -876,18 +864,30 @@
             "drawn": 1,
             "lost": 6,
             "points": 6,
-            "position": 33,
+            "position": 32,
             "currentPosition": 31,
-            "movement": -2
+            "movement": -1
+          },
+          {
+            "team": "Feyenoord",
+            "league": "N1",
+            "played": 8,
+            "won": 2,
+            "drawn": 0,
+            "lost": 6,
+            "points": 5,
+            "position": 33,
+            "currentPosition": 32,
+            "movement": -1
           },
           {
             "team": "Sabah FK",
             "league": "X:AZE",
             "played": 8,
             "won": 1,
-            "drawn": 1,
+            "drawn": 0,
             "lost": 6,
-            "points": 5,
+            "points": 4,
             "position": 34,
             "currentPosition": 33,
             "movement": -1
@@ -1480,7 +1480,7 @@
                 ],
                 "progression": {
                   "before": 0.368,
-                  "afterFirstLeg": 0.331
+                  "afterFirstLeg": 0.33
                 },
                 "legs": [
                   {
@@ -1614,7 +1614,7 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.176,
+                  "before": 0.175,
                   "afterFirstLeg": 0.193
                 },
                 "legs": [
@@ -1663,7 +1663,7 @@
                   "Liverpool"
                 ],
                 "progression": {
-                  "before": 0.505,
+                  "before": 0.506,
                   "afterFirstLeg": 0.837
                 },
                 "legs": [

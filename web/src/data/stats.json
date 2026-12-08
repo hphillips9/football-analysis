@@ -1,71 +1,71 @@
 {
-  "generated": "2026-12-07T21:10:11+00:00",
+  "generated": "2026-12-08T19:55:15+00:00",
   "overall": {
-    "asOf": "2026-12-03",
-    "totalBets": 1027,
+    "asOf": "2026-12-08",
+    "totalBets": 1093,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
-    "settledBets": 931,
-    "pendingBets": 96,
-    "wins": 517,
-    "losses": 414,
-    "hitRate": 55.5,
-    "baselineHitRate": 43.4,
-    "edge": 12.1,
-    "logLoss": 0.963,
-    "pricedBets": 931,
-    "profit": -27.12,
-    "staked": 931.0,
-    "roi": -2.9,
+    "settledBets": 998,
+    "pendingBets": 95,
+    "wins": 551,
+    "losses": 447,
+    "hitRate": 55.2,
+    "baselineHitRate": 43.8,
+    "edge": 11.4,
+    "logLoss": 0.972,
+    "pricedBets": 998,
+    "profit": -35.85,
+    "staked": 998.0,
+    "roi": -3.6,
     "calibration": [
       {
         "label": "0-40%",
-        "bets": 101,
+        "bets": 104,
         "avgProb": 38.2,
-        "hitRate": 39.6
+        "hitRate": 39.4
       },
       {
         "label": "40-45%",
-        "bets": 150,
-        "avgProb": 42.5,
-        "hitRate": 45.3
+        "bets": 163,
+        "avgProb": 42.6,
+        "hitRate": 46.6
       },
       {
         "label": "45-50%",
-        "bets": 154,
-        "avgProb": 47.6,
-        "hitRate": 44.2
+        "bets": 163,
+        "avgProb": 47.7,
+        "hitRate": 44.8
       },
       {
         "label": "50-55%",
-        "bets": 150,
-        "avgProb": 52.6,
-        "hitRate": 51.3
+        "bets": 156,
+        "avgProb": 52.7,
+        "hitRate": 50.0
       },
       {
         "label": "55-60%",
-        "bets": 110,
+        "bets": 121,
         "avgProb": 57.4,
-        "hitRate": 63.6
+        "hitRate": 62.0
       },
       {
         "label": "60-100%",
-        "bets": 266,
-        "avgProb": 67.3,
-        "hitRate": 72.9
+        "bets": 291,
+        "avgProb": 67.2,
+        "hitRate": 71.5
       }
     ],
     "byPick": [
       {
         "pick": "H",
         "label": "Home",
-        "bets": 600,
-        "hits": 329,
-        "hitRate": 54.8,
-        "profit": -38.16
+        "bets": 645,
+        "hits": 355,
+        "hitRate": 55.0,
+        "profit": -40.89
       },
       {
         "pick": "D",
@@ -78,10 +78,10 @@
       {
         "pick": "A",
         "label": "Away",
-        "bets": 331,
-        "hits": 188,
-        "hitRate": 56.8,
-        "profit": 11.04
+        "bets": 353,
+        "hits": 196,
+        "hitRate": 55.5,
+        "profit": 5.04
       }
     ],
     "bankroll": [
@@ -7532,6 +7532,542 @@
         "match": "Tottenham Hotspur v Fulham",
         "profit": -1.0,
         "cumulative": -27.12
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-04T19:00:00",
+        "gameweek": 15,
+        "match": "Telstar v FC Groningen",
+        "profit": -1.0,
+        "cumulative": -28.12
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-04T19:30:00",
+        "gameweek": 12,
+        "match": "Bayern M\u00fcnchen v Paderborn",
+        "profit": 0.11,
+        "cumulative": -28.01
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-04T19:45:00",
+        "gameweek": 13,
+        "match": "Toulouse v Paris Saint-Germain",
+        "profit": 0.36,
+        "cumulative": -27.65
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-04T19:45:00",
+        "gameweek": 14,
+        "match": "Bologna v Roma",
+        "profit": -1.0,
+        "cumulative": -28.65
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-04T20:00:00",
+        "gameweek": 15,
+        "match": "Deportivo Alav\u00e9s v Espanyol",
+        "profit": -1.0,
+        "cumulative": -29.65
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-04T20:15:00",
+        "gameweek": 13,
+        "match": "Sporting CP v Mar\u00edtimo",
+        "profit": 0.13,
+        "cumulative": -29.52
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T12:30:00",
+        "gameweek": 14,
+        "match": "Chelsea v Liverpool",
+        "profit": -1.0,
+        "cumulative": -30.52
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-05T13:00:00",
+        "gameweek": 15,
+        "match": "Racing Santander v Deportivo A Coru\u00f1a",
+        "profit": -1.0,
+        "cumulative": -31.52
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-05T14:00:00",
+        "gameweek": 14,
+        "match": "Monza v Como",
+        "profit": -1.0,
+        "cumulative": -32.52
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T14:30:00",
+        "gameweek": 12,
+        "match": "Augsburg v 1. FC K\u00f6ln",
+        "profit": 0.95,
+        "cumulative": -31.57
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T14:30:00",
+        "gameweek": 12,
+        "match": "Bayer Leverkusen v Borussia M\u00f6nchengladbach",
+        "profit": 0.29,
+        "cumulative": -31.28
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T14:30:00",
+        "gameweek": 12,
+        "match": "Freiburg v Hoffenheim",
+        "profit": -1.0,
+        "cumulative": -32.28
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T14:30:00",
+        "gameweek": 12,
+        "match": "RB Leipzig v Mainz 05",
+        "profit": -1.0,
+        "cumulative": -33.28
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T14:30:00",
+        "gameweek": 12,
+        "match": "Union Berlin v Hamburger SV",
+        "profit": 1.75,
+        "cumulative": -31.53
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T15:00:00",
+        "gameweek": 14,
+        "match": "Aston Villa v Crystal Palace",
+        "profit": -1.0,
+        "cumulative": -32.53
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T15:00:00",
+        "gameweek": 14,
+        "match": "Bournemouth v Hull City",
+        "profit": -1.0,
+        "cumulative": -33.53
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T15:00:00",
+        "gameweek": 14,
+        "match": "Leeds United v Ipswich",
+        "profit": 0.44,
+        "cumulative": -33.09
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-05T15:15:00",
+        "gameweek": 15,
+        "match": "Rayo Vallecano v Levante",
+        "profit": 0.75,
+        "cumulative": -32.34
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-05T15:30:00",
+        "gameweek": 15,
+        "match": "Willem II v Feyenoord",
+        "profit": -1.0,
+        "cumulative": -33.34
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-05T15:30:00",
+        "gameweek": 13,
+        "match": "Nacional v Benfica",
+        "profit": 0.14,
+        "cumulative": -33.2
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-05T16:15:00",
+        "gameweek": 13,
+        "match": "Lille v Auxerre",
+        "profit": -1.0,
+        "cumulative": -34.2
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T16:35:00",
+        "gameweek": 14,
+        "match": "Manchester United v Coventry",
+        "profit": 0.53,
+        "cumulative": -33.67
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-05T17:00:00",
+        "gameweek": 14,
+        "match": "Frosinone v Inter",
+        "profit": -1.0,
+        "cumulative": -34.67
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-05T17:30:00",
+        "gameweek": 12,
+        "match": "Eintracht Frankfurt v Werder Bremen",
+        "profit": 1.05,
+        "cumulative": -33.62
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T17:30:00",
+        "gameweek": 14,
+        "match": "Nottingham Forest v Brighton and Hove Albion",
+        "profit": -1.0,
+        "cumulative": -34.62
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-05T17:30:00",
+        "gameweek": 15,
+        "match": "Villarreal v Real Sociedad",
+        "profit": 0.8,
+        "cumulative": -33.82
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-05T17:45:00",
+        "gameweek": 15,
+        "match": "Sparta Rotterdam v NEC Nijmegen",
+        "profit": 0.95,
+        "cumulative": -32.87
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-05T18:00:00",
+        "gameweek": 13,
+        "match": "Santa Clara v FC Porto",
+        "profit": -1.0,
+        "cumulative": -33.87
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-05T19:00:00",
+        "gameweek": 15,
+        "match": "AZ Alkmaar v PSV Eindhoven",
+        "profit": 1.15,
+        "cumulative": -32.72
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-05T19:45:00",
+        "gameweek": 13,
+        "match": "Lens v Le Havre",
+        "profit": -1.0,
+        "cumulative": -33.72
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-05T19:45:00",
+        "gameweek": 13,
+        "match": "Monaco v Angers",
+        "profit": 0.25,
+        "cumulative": -33.47
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-05T19:45:00",
+        "gameweek": 13,
+        "match": "Paris FC v Le Mans",
+        "profit": -1.0,
+        "cumulative": -34.47
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-05T19:45:00",
+        "gameweek": 13,
+        "match": "Strasbourg v Lorient",
+        "profit": -1.0,
+        "cumulative": -35.47
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-05T19:45:00",
+        "gameweek": 14,
+        "match": "Napoli v Lecce",
+        "profit": -1.0,
+        "cumulative": -36.47
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-05T20:00:00",
+        "gameweek": 14,
+        "match": "Brentford v Manchester City",
+        "profit": -1.0,
+        "cumulative": -37.47
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-05T20:00:00",
+        "gameweek": 15,
+        "match": "Fortuna Sittard v PEC Zwolle",
+        "profit": -1.0,
+        "cumulative": -38.47
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-05T20:00:00",
+        "gameweek": 15,
+        "match": "Barcelona v Celta Vigo",
+        "profit": 0.14,
+        "cumulative": -38.33
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-05T20:30:00",
+        "gameweek": 13,
+        "match": "Braga v Arouca",
+        "profit": 0.55,
+        "cumulative": -37.78
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-06T11:15:00",
+        "gameweek": 15,
+        "match": "SC Heerenveen v Cambuur",
+        "profit": 0.5,
+        "cumulative": -37.28
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-06T11:30:00",
+        "gameweek": 14,
+        "match": "Genoa v Torino",
+        "profit": -1.0,
+        "cumulative": -38.28
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-06T13:00:00",
+        "gameweek": 15,
+        "match": "Osasuna v Elche",
+        "profit": 0.95,
+        "cumulative": -37.33
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-06T13:30:00",
+        "gameweek": 15,
+        "match": "Ajax v FC Utrecht",
+        "profit": 0.29,
+        "cumulative": -37.04
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-06T13:30:00",
+        "gameweek": 15,
+        "match": "Go Ahead Eagles v FC Twente",
+        "profit": -1.0,
+        "cumulative": -38.04
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-06T14:00:00",
+        "gameweek": 14,
+        "match": "Everton v Fulham",
+        "profit": -1.0,
+        "cumulative": -39.04
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-06T14:00:00",
+        "gameweek": 14,
+        "match": "Newcastle United v Sunderland",
+        "profit": -1.0,
+        "cumulative": -40.04
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-06T14:00:00",
+        "gameweek": 13,
+        "match": "Troyes v Lyon",
+        "profit": 0.95,
+        "cumulative": -39.09
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-06T14:00:00",
+        "gameweek": 14,
+        "match": "Lazio v Atalanta",
+        "profit": -1.0,
+        "cumulative": -40.09
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-06T14:30:00",
+        "gameweek": 12,
+        "match": "Schalke 04 v Borussia Dortmund",
+        "profit": 0.6,
+        "cumulative": -39.49
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-06T15:15:00",
+        "gameweek": 15,
+        "match": "Athletic Club v Real Madrid",
+        "profit": -1.0,
+        "cumulative": -40.49
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-06T15:30:00",
+        "gameweek": 13,
+        "match": "Estrela da Amadora v Gil Vicente",
+        "profit": -1.0,
+        "cumulative": -41.49
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-06T15:30:00",
+        "gameweek": 13,
+        "match": "Rio Ave v Casa Pia AC",
+        "profit": -1.0,
+        "cumulative": -42.49
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-06T16:15:00",
+        "gameweek": 13,
+        "match": "Rennes v Brest",
+        "profit": 1.0,
+        "cumulative": -41.49
+      },
+      {
+        "div": "D1",
+        "kickoff": "2026-12-06T16:30:00",
+        "gameweek": 12,
+        "match": "Elversberg v VfB Stuttgart",
+        "profit": -1.0,
+        "cumulative": -42.49
+      },
+      {
+        "div": "E0",
+        "kickoff": "2026-12-06T16:30:00",
+        "gameweek": 14,
+        "match": "Tottenham Hotspur v Arsenal",
+        "profit": -1.0,
+        "cumulative": -43.49
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-06T17:00:00",
+        "gameweek": 14,
+        "match": "Juventus v Udinese",
+        "profit": 0.4,
+        "cumulative": -43.09
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-06T17:30:00",
+        "gameweek": 15,
+        "match": "Getafe v Valencia",
+        "profit": 2.1,
+        "cumulative": -40.99
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-06T18:00:00",
+        "gameweek": 13,
+        "match": "Estoril v Vit\u00f3ria de Guimar\u00e3es",
+        "profit": -1.0,
+        "cumulative": -41.99
+      },
+      {
+        "div": "F1",
+        "kickoff": "2026-12-06T19:45:00",
+        "gameweek": 13,
+        "match": "Marseille v Nice",
+        "profit": 1.0,
+        "cumulative": -40.99
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-06T19:45:00",
+        "gameweek": 14,
+        "match": "Milan v Parma",
+        "profit": 0.2,
+        "cumulative": -40.79
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-06T20:00:00",
+        "gameweek": 15,
+        "match": "Atl\u00e9tico Madrid v Real Betis",
+        "profit": -1.0,
+        "cumulative": -41.79
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-06T20:30:00",
+        "gameweek": 13,
+        "match": "Famalic\u00e3o v Acad\u00e9mico Viseu",
+        "profit": 1.0,
+        "cumulative": -40.79
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-07T17:30:00",
+        "gameweek": 14,
+        "match": "Venezia v Sassuolo",
+        "profit": 1.15,
+        "cumulative": -39.64
+      },
+      {
+        "div": "I1",
+        "kickoff": "2026-12-07T19:45:00",
+        "gameweek": 14,
+        "match": "Fiorentina v Cagliari",
+        "profit": 0.62,
+        "cumulative": -39.02
+      },
+      {
+        "div": "SP1",
+        "kickoff": "2026-12-07T20:00:00",
+        "gameweek": 15,
+        "match": "Sevilla v M\u00e1laga",
+        "profit": 0.4,
+        "cumulative": -38.62
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-07T20:15:00",
+        "gameweek": 13,
+        "match": "Alverca v Moreirense",
+        "profit": 0.85,
+        "cumulative": -37.77
+      },
+      {
+        "div": "CL",
+        "kickoff": "2026-12-08T17:45:00",
+        "gameweek": 6,
+        "match": "Viking v Feyenoord",
+        "profit": 1.7,
+        "cumulative": -36.07
+      },
+      {
+        "div": "CL",
+        "kickoff": "2026-12-08T17:45:00",
+        "gameweek": 6,
+        "match": "Villarreal v Sabah FK",
+        "profit": 0.22,
+        "cumulative": -35.85
       }
     ],
     "bestBets": [
@@ -7602,22 +8138,22 @@
   "byCompetition": {
     "E0": {
       "name": "Premier League",
-      "asOf": "2026-12-03",
-      "totalBets": 140,
+      "asOf": "2026-12-06",
+      "totalBets": 150,
       "backfilledBets": 0,
       "backfilledGameweeks": null,
-      "settledBets": 130,
+      "settledBets": 140,
       "pendingBets": 10,
-      "wins": 63,
-      "losses": 67,
-      "hitRate": 48.5,
-      "baselineHitRate": 43.1,
-      "edge": 5.4,
-      "logLoss": 1.033,
-      "pricedBets": 130,
-      "profit": -9.57,
-      "staked": 130.0,
-      "roi": -7.4,
+      "wins": 65,
+      "losses": 75,
+      "hitRate": 46.4,
+      "baselineHitRate": 42.1,
+      "edge": 4.3,
+      "logLoss": 1.055,
+      "pricedBets": 140,
+      "profit": -16.6,
+      "staked": 140.0,
+      "roi": -11.9,
       "calibration": [
         {
           "label": "0-40%",
@@ -7627,33 +8163,33 @@
         },
         {
           "label": "40-45%",
-          "bets": 26,
-          "avgProb": 42.0,
-          "hitRate": 46.2
+          "bets": 28,
+          "avgProb": 42.1,
+          "hitRate": 42.9
         },
         {
           "label": "45-50%",
-          "bets": 18,
+          "bets": 21,
           "avgProb": 47.6,
-          "hitRate": 50.0
+          "hitRate": 47.6
         },
         {
           "label": "50-55%",
-          "bets": 24,
+          "bets": 25,
           "avgProb": 52.4,
-          "hitRate": 50.0
+          "hitRate": 48.0
         },
         {
           "label": "55-60%",
-          "bets": 25,
-          "avgProb": 57.2,
-          "hitRate": 40.0
+          "bets": 26,
+          "avgProb": 57.1,
+          "hitRate": 38.5
         },
         {
           "label": "60-100%",
-          "bets": 19,
-          "avgProb": 65.5,
-          "hitRate": 73.7
+          "bets": 22,
+          "avgProb": 65.6,
+          "hitRate": 68.2
         }
       ],
       "byGameweek": [
@@ -7790,6 +8326,16 @@
         {
           "gameweek": 14,
           "bets": 10,
+          "settled": 10,
+          "hits": 2,
+          "hitRate": 20.0,
+          "profit": -7.03,
+          "cumulativeProfit": -16.6,
+          "status": "complete"
+        },
+        {
+          "gameweek": 15,
+          "bets": 10,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -7802,10 +8348,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 90,
-          "hits": 46,
-          "hitRate": 51.1,
-          "profit": -5.88
+          "bets": 96,
+          "hits": 48,
+          "hitRate": 50.0,
+          "profit": -8.91
         },
         {
           "pick": "D",
@@ -7818,10 +8364,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 40,
+          "bets": 44,
           "hits": 17,
-          "hitRate": 42.5,
-          "profit": -3.69
+          "hitRate": 38.6,
+          "profit": -7.69
         }
       ],
       "bankroll": [
@@ -8864,6 +9410,86 @@
           "match": "Tottenham Hotspur v Fulham",
           "profit": -1.0,
           "cumulative": -9.57
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T12:30:00",
+          "gameweek": 14,
+          "match": "Chelsea v Liverpool",
+          "profit": -1.0,
+          "cumulative": -10.57
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T15:00:00",
+          "gameweek": 14,
+          "match": "Aston Villa v Crystal Palace",
+          "profit": -1.0,
+          "cumulative": -11.57
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T15:00:00",
+          "gameweek": 14,
+          "match": "Bournemouth v Hull City",
+          "profit": -1.0,
+          "cumulative": -12.57
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T15:00:00",
+          "gameweek": 14,
+          "match": "Leeds United v Ipswich",
+          "profit": 0.44,
+          "cumulative": -12.13
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T16:35:00",
+          "gameweek": 14,
+          "match": "Manchester United v Coventry",
+          "profit": 0.53,
+          "cumulative": -11.6
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T17:30:00",
+          "gameweek": 14,
+          "match": "Nottingham Forest v Brighton and Hove Albion",
+          "profit": -1.0,
+          "cumulative": -12.6
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-05T20:00:00",
+          "gameweek": 14,
+          "match": "Brentford v Manchester City",
+          "profit": -1.0,
+          "cumulative": -13.6
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-06T14:00:00",
+          "gameweek": 14,
+          "match": "Everton v Fulham",
+          "profit": -1.0,
+          "cumulative": -14.6
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-06T14:00:00",
+          "gameweek": 14,
+          "match": "Newcastle United v Sunderland",
+          "profit": -1.0,
+          "cumulative": -15.6
+        },
+        {
+          "div": "E0",
+          "kickoff": "2026-12-06T16:30:00",
+          "gameweek": 14,
+          "match": "Tottenham Hotspur v Arsenal",
+          "profit": -1.0,
+          "cumulative": -16.6
         }
       ],
       "bestBets": [
@@ -8911,53 +9537,53 @@
         },
         {
           "div": "E0",
-          "gameweek": 11,
-          "date": "21/11/2026",
-          "match": "Manchester City v Fulham",
+          "gameweek": 14,
+          "date": "05/12/2026",
+          "match": "Aston Villa v Crystal Palace",
           "pick": "H",
           "result": "D",
-          "pickProb": 62.8,
+          "pickProb": 66.2,
           "profit": -1.0
         },
         {
           "div": "E0",
-          "gameweek": 11,
-          "date": "21/11/2026",
-          "match": "Newcastle United v Arsenal",
-          "pick": "A",
-          "result": "D",
-          "pickProb": 62.3,
+          "gameweek": 14,
+          "date": "05/12/2026",
+          "match": "Bournemouth v Hull City",
+          "pick": "H",
+          "result": "A",
+          "pickProb": 62.9,
           "profit": -1.0
         }
       ]
     },
     "SP1": {
       "name": "La Liga",
-      "asOf": "2026-12-02",
-      "totalBets": 162,
+      "asOf": "2026-12-07",
+      "totalBets": 172,
       "backfilledBets": 70,
       "backfilledGameweeks": [
         1,
         7
       ],
-      "settledBets": 141,
+      "settledBets": 151,
       "pendingBets": 21,
-      "wins": 74,
-      "losses": 67,
-      "hitRate": 52.5,
-      "baselineHitRate": 41.1,
+      "wins": 80,
+      "losses": 71,
+      "hitRate": 53.0,
+      "baselineHitRate": 41.7,
       "edge": 11.3,
-      "logLoss": 1.0,
-      "pricedBets": 141,
-      "profit": -14.38,
-      "staked": 141.0,
-      "roi": -10.2,
+      "logLoss": 0.997,
+      "pricedBets": 151,
+      "profit": -13.24,
+      "staked": 151.0,
+      "roi": -8.8,
       "calibration": [
         {
           "label": "0-40%",
-          "bets": 22,
-          "avgProb": 38.3,
-          "hitRate": 40.9
+          "bets": 23,
+          "avgProb": 38.2,
+          "hitRate": 43.5
         },
         {
           "label": "40-45%",
@@ -8967,27 +9593,27 @@
         },
         {
           "label": "45-50%",
-          "bets": 22,
+          "bets": 23,
           "avgProb": 47.4,
-          "hitRate": 36.4
+          "hitRate": 39.1
         },
         {
           "label": "50-55%",
-          "bets": 24,
-          "avgProb": 52.6,
-          "hitRate": 37.5
+          "bets": 27,
+          "avgProb": 52.8,
+          "hitRate": 33.3
         },
         {
           "label": "55-60%",
-          "bets": 12,
-          "avgProb": 57.2,
-          "hitRate": 75.0
+          "bets": 14,
+          "avgProb": 57.0,
+          "hitRate": 78.6
         },
         {
           "label": "60-100%",
-          "bets": 35,
+          "bets": 38,
           "avgProb": 67.1,
-          "hitRate": 80.0
+          "hitRate": 78.9
         }
       ],
       "byGameweek": [
@@ -9134,15 +9760,25 @@
         {
           "gameweek": 15,
           "bets": 12,
-          "settled": 2,
-          "hits": 2,
-          "hitRate": 100.0,
-          "profit": 0.76,
-          "cumulativeProfit": -14.38,
-          "status": "partial"
+          "settled": 12,
+          "hits": 8,
+          "hitRate": 66.7,
+          "profit": 1.9,
+          "cumulativeProfit": -13.24,
+          "status": "complete"
         },
         {
           "gameweek": 16,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
+        },
+        {
+          "gameweek": 17,
           "bets": 10,
           "settled": 0,
           "hits": 0,
@@ -9156,10 +9792,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 104,
-          "hits": 51,
-          "hitRate": 49.0,
-          "profit": -13.2
+          "bets": 112,
+          "hits": 56,
+          "hitRate": 50.0,
+          "profit": -13.16
         },
         {
           "pick": "D",
@@ -9172,10 +9808,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 37,
-          "hits": 23,
-          "hitRate": 62.2,
-          "profit": -1.18
+          "bets": 39,
+          "hits": 24,
+          "hitRate": 61.5,
+          "profit": -0.08
         }
       ],
       "bankroll": [
@@ -10306,6 +10942,86 @@
           "match": "Barcelona v Atl\u00e9tico Madrid",
           "profit": 0.36,
           "cumulative": -14.38
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-04T20:00:00",
+          "gameweek": 15,
+          "match": "Deportivo Alav\u00e9s v Espanyol",
+          "profit": -1.0,
+          "cumulative": -15.38
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-05T13:00:00",
+          "gameweek": 15,
+          "match": "Racing Santander v Deportivo A Coru\u00f1a",
+          "profit": -1.0,
+          "cumulative": -16.38
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-05T15:15:00",
+          "gameweek": 15,
+          "match": "Rayo Vallecano v Levante",
+          "profit": 0.75,
+          "cumulative": -15.63
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-05T17:30:00",
+          "gameweek": 15,
+          "match": "Villarreal v Real Sociedad",
+          "profit": 0.8,
+          "cumulative": -14.83
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-05T20:00:00",
+          "gameweek": 15,
+          "match": "Barcelona v Celta Vigo",
+          "profit": 0.14,
+          "cumulative": -14.69
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-06T13:00:00",
+          "gameweek": 15,
+          "match": "Osasuna v Elche",
+          "profit": 0.95,
+          "cumulative": -13.74
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-06T15:15:00",
+          "gameweek": 15,
+          "match": "Athletic Club v Real Madrid",
+          "profit": -1.0,
+          "cumulative": -14.74
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-06T17:30:00",
+          "gameweek": 15,
+          "match": "Getafe v Valencia",
+          "profit": 2.1,
+          "cumulative": -12.64
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-06T20:00:00",
+          "gameweek": 15,
+          "match": "Atl\u00e9tico Madrid v Real Betis",
+          "profit": -1.0,
+          "cumulative": -13.64
+        },
+        {
+          "div": "SP1",
+          "kickoff": "2026-12-07T20:00:00",
+          "gameweek": 15,
+          "match": "Sevilla v M\u00e1laga",
+          "profit": 0.4,
+          "cumulative": -13.24
         }
       ],
       "bestBets": [
@@ -10331,13 +11047,13 @@
         },
         {
           "div": "SP1",
-          "gameweek": 3,
-          "date": "30/08/2026",
-          "match": "Deportivo A Coru\u00f1a v Valencia",
-          "pick": "H",
-          "result": "H",
-          "pickProb": 39.8,
-          "profit": 1.5
+          "gameweek": 15,
+          "date": "06/12/2026",
+          "match": "Getafe v Valencia",
+          "pick": "A",
+          "result": "A",
+          "pickProb": 37.7,
+          "profit": 2.1
         }
       ],
       "worstBets": [
@@ -10375,37 +11091,37 @@
     },
     "D1": {
       "name": "Bundesliga",
-      "asOf": "2026-11-29",
-      "totalBets": 108,
+      "asOf": "2026-12-06",
+      "totalBets": 117,
       "backfilledBets": 72,
       "backfilledGameweeks": [
         1,
         8
       ],
-      "settledBets": 99,
+      "settledBets": 108,
       "pendingBets": 9,
-      "wins": 56,
-      "losses": 43,
-      "hitRate": 56.6,
-      "baselineHitRate": 48.5,
-      "edge": 8.1,
-      "logLoss": 0.975,
-      "pricedBets": 99,
-      "profit": 1.74,
-      "staked": 99.0,
-      "roi": 1.8,
+      "wins": 62,
+      "losses": 46,
+      "hitRate": 57.4,
+      "baselineHitRate": 49.1,
+      "edge": 8.3,
+      "logLoss": 0.971,
+      "pricedBets": 108,
+      "profit": 3.49,
+      "staked": 108.0,
+      "roi": 3.2,
       "calibration": [
         {
           "label": "0-40%",
-          "bets": 8,
-          "avgProb": 38.1,
-          "hitRate": 50.0
+          "bets": 9,
+          "avgProb": 38.3,
+          "hitRate": 44.4
         },
         {
           "label": "40-45%",
-          "bets": 20,
-          "avgProb": 42.4,
-          "hitRate": 50.0
+          "bets": 22,
+          "avgProb": 42.5,
+          "hitRate": 54.5
         },
         {
           "label": "45-50%",
@@ -10421,15 +11137,15 @@
         },
         {
           "label": "55-60%",
-          "bets": 12,
-          "avgProb": 58.0,
-          "hitRate": 91.7
+          "bets": 14,
+          "avgProb": 57.9,
+          "hitRate": 85.7
         },
         {
           "label": "60-100%",
-          "bets": 27,
-          "avgProb": 66.1,
-          "hitRate": 55.6
+          "bets": 31,
+          "avgProb": 66.4,
+          "hitRate": 58.1
         }
       ],
       "byGameweek": [
@@ -10546,6 +11262,16 @@
         {
           "gameweek": 12,
           "bets": 9,
+          "settled": 9,
+          "hits": 6,
+          "hitRate": 66.7,
+          "profit": 1.75,
+          "cumulativeProfit": 3.49,
+          "status": "complete"
+        },
+        {
+          "gameweek": 13,
+          "bets": 9,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -10558,10 +11284,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 62,
-          "hits": 38,
-          "hitRate": 61.3,
-          "profit": 3.62
+          "bets": 68,
+          "hits": 42,
+          "hitRate": 61.8,
+          "profit": 4.02
         },
         {
           "pick": "D",
@@ -10574,10 +11300,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 37,
-          "hits": 18,
-          "hitRate": 48.6,
-          "profit": -1.88
+          "bets": 40,
+          "hits": 20,
+          "hitRate": 50.0,
+          "profit": -0.53
         }
       ],
       "bankroll": [
@@ -11372,6 +12098,78 @@
           "match": "Borussia Dortmund v Bayer Leverkusen",
           "profit": -1.0,
           "cumulative": 1.74
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-04T19:30:00",
+          "gameweek": 12,
+          "match": "Bayern M\u00fcnchen v Paderborn",
+          "profit": 0.11,
+          "cumulative": 1.85
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T14:30:00",
+          "gameweek": 12,
+          "match": "Augsburg v 1. FC K\u00f6ln",
+          "profit": 0.95,
+          "cumulative": 2.8
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T14:30:00",
+          "gameweek": 12,
+          "match": "Bayer Leverkusen v Borussia M\u00f6nchengladbach",
+          "profit": 0.29,
+          "cumulative": 3.09
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T14:30:00",
+          "gameweek": 12,
+          "match": "Freiburg v Hoffenheim",
+          "profit": -1.0,
+          "cumulative": 2.09
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T14:30:00",
+          "gameweek": 12,
+          "match": "RB Leipzig v Mainz 05",
+          "profit": -1.0,
+          "cumulative": 1.09
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T14:30:00",
+          "gameweek": 12,
+          "match": "Union Berlin v Hamburger SV",
+          "profit": 1.75,
+          "cumulative": 2.84
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-05T17:30:00",
+          "gameweek": 12,
+          "match": "Eintracht Frankfurt v Werder Bremen",
+          "profit": 1.05,
+          "cumulative": 3.89
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-06T14:30:00",
+          "gameweek": 12,
+          "match": "Schalke 04 v Borussia Dortmund",
+          "profit": 0.6,
+          "cumulative": 4.49
+        },
+        {
+          "div": "D1",
+          "kickoff": "2026-12-06T16:30:00",
+          "gameweek": 12,
+          "match": "Elversberg v VfB Stuttgart",
+          "profit": -1.0,
+          "cumulative": 3.49
         }
       ],
       "bestBets": [
@@ -11397,13 +12195,13 @@
         },
         {
           "div": "D1",
-          "gameweek": 10,
-          "date": "22/11/2026",
-          "match": "Augsburg v Mainz 05",
-          "pick": "H",
-          "result": "H",
-          "pickProb": 42.0,
-          "profit": 1.63
+          "gameweek": 12,
+          "date": "05/12/2026",
+          "match": "Union Berlin v Hamburger SV",
+          "pick": "A",
+          "result": "A",
+          "pickProb": 43.8,
+          "profit": 1.75
         }
       ],
       "worstBets": [
@@ -11441,25 +12239,25 @@
     },
     "I1": {
       "name": "Serie A",
-      "asOf": "2026-11-30",
-      "totalBets": 140,
+      "asOf": "2026-12-07",
+      "totalBets": 150,
       "backfilledBets": 100,
       "backfilledGameweeks": [
         1,
         10
       ],
-      "settledBets": 130,
+      "settledBets": 140,
       "pendingBets": 10,
-      "wins": 80,
-      "losses": 50,
-      "hitRate": 61.5,
-      "baselineHitRate": 47.7,
-      "edge": 13.8,
-      "logLoss": 0.879,
-      "pricedBets": 130,
-      "profit": 9.42,
-      "staked": 130.0,
-      "roi": 7.2,
+      "wins": 84,
+      "losses": 56,
+      "hitRate": 60.0,
+      "baselineHitRate": 48.6,
+      "edge": 11.4,
+      "logLoss": 0.91,
+      "pricedBets": 140,
+      "profit": 5.79,
+      "staked": 140.0,
+      "roi": 4.1,
       "calibration": [
         {
           "label": "0-40%",
@@ -11469,15 +12267,15 @@
         },
         {
           "label": "40-45%",
-          "bets": 15,
+          "bets": 17,
           "avgProb": 42.7,
-          "hitRate": 40.0
+          "hitRate": 47.1
         },
         {
           "label": "45-50%",
-          "bets": 20,
+          "bets": 21,
           "avgProb": 48.0,
-          "hitRate": 35.0
+          "hitRate": 33.3
         },
         {
           "label": "50-55%",
@@ -11487,15 +12285,15 @@
         },
         {
           "label": "55-60%",
-          "bets": 15,
+          "bets": 18,
           "avgProb": 57.5,
-          "hitRate": 73.3
+          "hitRate": 61.1
         },
         {
           "label": "60-100%",
-          "bets": 40,
+          "bets": 44,
           "avgProb": 65.9,
-          "hitRate": 87.5
+          "hitRate": 84.1
         }
       ],
       "byGameweek": [
@@ -11632,6 +12430,16 @@
         {
           "gameweek": 14,
           "bets": 10,
+          "settled": 10,
+          "hits": 4,
+          "hitRate": 40.0,
+          "profit": -3.63,
+          "cumulativeProfit": 5.79,
+          "status": "complete"
+        },
+        {
+          "gameweek": 15,
+          "bets": 10,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -11644,10 +12452,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 72,
-          "hits": 49,
-          "hitRate": 68.1,
-          "profit": 9.14
+          "bets": 79,
+          "hits": 53,
+          "hitRate": 67.1,
+          "profit": 8.51
         },
         {
           "pick": "D",
@@ -11660,10 +12468,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 58,
+          "bets": 61,
           "hits": 31,
-          "hitRate": 53.4,
-          "profit": 0.28
+          "hitRate": 50.8,
+          "profit": -2.72
         }
       ],
       "bankroll": [
@@ -12706,6 +13514,86 @@
           "match": "Cagliari v Milan",
           "profit": 0.7,
           "cumulative": 9.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-04T19:45:00",
+          "gameweek": 14,
+          "match": "Bologna v Roma",
+          "profit": -1.0,
+          "cumulative": 8.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-05T14:00:00",
+          "gameweek": 14,
+          "match": "Monza v Como",
+          "profit": -1.0,
+          "cumulative": 7.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-05T17:00:00",
+          "gameweek": 14,
+          "match": "Frosinone v Inter",
+          "profit": -1.0,
+          "cumulative": 6.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-05T19:45:00",
+          "gameweek": 14,
+          "match": "Napoli v Lecce",
+          "profit": -1.0,
+          "cumulative": 5.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-06T11:30:00",
+          "gameweek": 14,
+          "match": "Genoa v Torino",
+          "profit": -1.0,
+          "cumulative": 4.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-06T14:00:00",
+          "gameweek": 14,
+          "match": "Lazio v Atalanta",
+          "profit": -1.0,
+          "cumulative": 3.42
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-06T17:00:00",
+          "gameweek": 14,
+          "match": "Juventus v Udinese",
+          "profit": 0.4,
+          "cumulative": 3.82
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-06T19:45:00",
+          "gameweek": 14,
+          "match": "Milan v Parma",
+          "profit": 0.2,
+          "cumulative": 4.02
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-07T17:30:00",
+          "gameweek": 14,
+          "match": "Venezia v Sassuolo",
+          "profit": 1.15,
+          "cumulative": 5.17
+        },
+        {
+          "div": "I1",
+          "kickoff": "2026-12-07T19:45:00",
+          "gameweek": 14,
+          "match": "Fiorentina v Cagliari",
+          "profit": 0.62,
+          "cumulative": 5.79
         }
       ],
       "bestBets": [
@@ -12731,16 +13619,26 @@
         },
         {
           "div": "I1",
-          "gameweek": 3,
-          "date": "06/09/2026",
-          "match": "Frosinone v Venezia",
+          "gameweek": 4,
+          "date": "13/09/2026",
+          "match": "Lecce v Monza",
           "pick": "H",
           "result": "H",
-          "pickProb": 51.4,
+          "pickProb": 50.0,
           "profit": 1.7
         }
       ],
       "worstBets": [
+        {
+          "div": "I1",
+          "gameweek": 14,
+          "date": "05/12/2026",
+          "match": "Monza v Como",
+          "pick": "A",
+          "result": "H",
+          "pickProb": 69.0,
+          "profit": -1.0
+        },
         {
           "div": "I1",
           "gameweek": 7,
@@ -12753,47 +13651,37 @@
         },
         {
           "div": "I1",
-          "gameweek": 12,
-          "date": "22/11/2026",
-          "match": "Bologna v Udinese",
+          "gameweek": 14,
+          "date": "05/12/2026",
+          "match": "Napoli v Lecce",
           "pick": "H",
-          "result": "D",
-          "pickProb": 65.4,
-          "profit": -1.0
-        },
-        {
-          "div": "I1",
-          "gameweek": 13,
-          "date": "29/11/2026",
-          "match": "Sassuolo v Napoli",
-          "pick": "A",
-          "result": "D",
-          "pickProb": 61.3,
+          "result": "A",
+          "pickProb": 65.5,
           "profit": -1.0
         }
       ]
     },
     "F1": {
       "name": "Ligue 1",
-      "asOf": "2026-11-29",
-      "totalBets": 117,
+      "asOf": "2026-12-06",
+      "totalBets": 126,
       "backfilledBets": 81,
       "backfilledGameweeks": [
         1,
         9
       ],
-      "settledBets": 108,
+      "settledBets": 117,
       "pendingBets": 9,
-      "wins": 58,
-      "losses": 50,
-      "hitRate": 53.7,
-      "baselineHitRate": 45.4,
-      "edge": 8.3,
-      "logLoss": 0.989,
-      "pricedBets": 108,
-      "profit": -0.74,
-      "staked": 108.0,
-      "roi": -0.7,
+      "wins": 63,
+      "losses": 54,
+      "hitRate": 53.8,
+      "baselineHitRate": 44.4,
+      "edge": 9.4,
+      "logLoss": 0.995,
+      "pricedBets": 117,
+      "profit": -1.18,
+      "staked": 117.0,
+      "roi": -1.0,
       "calibration": [
         {
           "label": "0-40%",
@@ -12803,33 +13691,33 @@
         },
         {
           "label": "40-45%",
-          "bets": 32,
+          "bets": 33,
           "avgProb": 42.9,
-          "hitRate": 43.8
+          "hitRate": 45.5
         },
         {
           "label": "45-50%",
-          "bets": 19,
+          "bets": 20,
           "avgProb": 47.6,
-          "hitRate": 52.6
+          "hitRate": 55.0
         },
         {
           "label": "50-55%",
-          "bets": 13,
+          "bets": 14,
           "avgProb": 52.3,
-          "hitRate": 53.8
+          "hitRate": 50.0
         },
         {
           "label": "55-60%",
-          "bets": 12,
-          "avgProb": 57.0,
-          "hitRate": 66.7
+          "bets": 14,
+          "avgProb": 56.9,
+          "hitRate": 64.3
         },
         {
           "label": "60-100%",
-          "bets": 21,
-          "avgProb": 65.9,
-          "hitRate": 71.4
+          "bets": 25,
+          "avgProb": 66.0,
+          "hitRate": 68.0
         }
       ],
       "byGameweek": [
@@ -12956,6 +13844,16 @@
         {
           "gameweek": 13,
           "bets": 9,
+          "settled": 9,
+          "hits": 5,
+          "hitRate": 55.6,
+          "profit": -0.44,
+          "cumulativeProfit": -1.18,
+          "status": "complete"
+        },
+        {
+          "gameweek": 14,
+          "bets": 9,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -12968,10 +13866,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 68,
-          "hits": 37,
-          "hitRate": 54.4,
-          "profit": -0.16
+          "bets": 75,
+          "hits": 40,
+          "hitRate": 53.3,
+          "profit": -1.91
         },
         {
           "pick": "D",
@@ -12984,10 +13882,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 40,
-          "hits": 21,
-          "hitRate": 52.5,
-          "profit": -0.58
+          "bets": 42,
+          "hits": 23,
+          "hitRate": 54.8,
+          "profit": 0.73
         }
       ],
       "bankroll": [
@@ -13854,6 +14752,78 @@
           "match": "Lyon v Monaco",
           "profit": -1.0,
           "cumulative": -0.74
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-04T19:45:00",
+          "gameweek": 13,
+          "match": "Toulouse v Paris Saint-Germain",
+          "profit": 0.36,
+          "cumulative": -0.38
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-05T16:15:00",
+          "gameweek": 13,
+          "match": "Lille v Auxerre",
+          "profit": -1.0,
+          "cumulative": -1.38
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-05T19:45:00",
+          "gameweek": 13,
+          "match": "Lens v Le Havre",
+          "profit": -1.0,
+          "cumulative": -2.38
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-05T19:45:00",
+          "gameweek": 13,
+          "match": "Monaco v Angers",
+          "profit": 0.25,
+          "cumulative": -2.13
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-05T19:45:00",
+          "gameweek": 13,
+          "match": "Paris FC v Le Mans",
+          "profit": -1.0,
+          "cumulative": -3.13
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-05T19:45:00",
+          "gameweek": 13,
+          "match": "Strasbourg v Lorient",
+          "profit": -1.0,
+          "cumulative": -4.13
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-06T14:00:00",
+          "gameweek": 13,
+          "match": "Troyes v Lyon",
+          "profit": 0.95,
+          "cumulative": -3.18
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-06T16:15:00",
+          "gameweek": 13,
+          "match": "Rennes v Brest",
+          "profit": 1.0,
+          "cumulative": -2.18
+        },
+        {
+          "div": "F1",
+          "kickoff": "2026-12-06T19:45:00",
+          "gameweek": 13,
+          "match": "Marseille v Nice",
+          "profit": 1.0,
+          "cumulative": -1.18
         }
       ],
       "bestBets": [
@@ -13901,6 +14871,16 @@
         },
         {
           "div": "F1",
+          "gameweek": 13,
+          "date": "05/12/2026",
+          "match": "Lens v Le Havre",
+          "pick": "H",
+          "result": "A",
+          "pickProb": 68.5,
+          "profit": -1.0
+        },
+        {
+          "div": "F1",
           "gameweek": 2,
           "date": "29/08/2026",
           "match": "Lorient v Troyes",
@@ -13908,40 +14888,30 @@
           "result": "A",
           "pickProb": 67.6,
           "profit": -1.0
-        },
-        {
-          "div": "F1",
-          "gameweek": 2,
-          "date": "29/08/2026",
-          "match": "Lyon v Le Havre",
-          "pick": "H",
-          "result": "D",
-          "pickProb": 65.4,
-          "profit": -1.0
         }
       ]
     },
     "P1": {
       "name": "Primeira Liga",
-      "asOf": "2026-11-30",
-      "totalBets": 117,
+      "asOf": "2026-12-07",
+      "totalBets": 126,
       "backfilledBets": 90,
       "backfilledGameweeks": [
         1,
         10
       ],
-      "settledBets": 107,
+      "settledBets": 116,
       "pendingBets": 10,
-      "wins": 61,
-      "losses": 46,
-      "hitRate": 57.0,
-      "baselineHitRate": 39.3,
-      "edge": 17.8,
-      "logLoss": 0.921,
-      "pricedBets": 107,
-      "profit": -0.98,
-      "staked": 107.0,
-      "roi": -0.9,
+      "wins": 66,
+      "losses": 50,
+      "hitRate": 56.9,
+      "baselineHitRate": 40.5,
+      "edge": 16.4,
+      "logLoss": 0.918,
+      "pricedBets": 116,
+      "profit": -2.31,
+      "staked": 116.0,
+      "roi": -2.0,
       "calibration": [
         {
           "label": "0-40%",
@@ -13951,21 +14921,21 @@
         },
         {
           "label": "40-45%",
-          "bets": 9,
-          "avgProb": 42.5,
-          "hitRate": 66.7
+          "bets": 13,
+          "avgProb": 42.6,
+          "hitRate": 53.8
         },
         {
           "label": "45-50%",
-          "bets": 19,
+          "bets": 20,
           "avgProb": 48.0,
-          "hitRate": 36.8
+          "hitRate": 40.0
         },
         {
           "label": "50-55%",
-          "bets": 17,
-          "avgProb": 52.6,
-          "hitRate": 52.9
+          "bets": 18,
+          "avgProb": 52.7,
+          "hitRate": 55.6
         },
         {
           "label": "55-60%",
@@ -13975,9 +14945,9 @@
         },
         {
           "label": "60-100%",
-          "bets": 38,
-          "avgProb": 69.6,
-          "hitRate": 78.9
+          "bets": 41,
+          "avgProb": 69.5,
+          "hitRate": 78.0
         }
       ],
       "byGameweek": [
@@ -14104,6 +15074,16 @@
         {
           "gameweek": 13,
           "bets": 9,
+          "settled": 9,
+          "hits": 5,
+          "hitRate": 55.6,
+          "profit": -1.33,
+          "cumulativeProfit": -2.31,
+          "status": "complete"
+        },
+        {
+          "gameweek": 14,
+          "bets": 9,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -14116,10 +15096,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 71,
-          "hits": 38,
-          "hitRate": 53.5,
-          "profit": -3.97
+          "bets": 76,
+          "hits": 42,
+          "hitRate": 55.3,
+          "profit": -2.44
         },
         {
           "pick": "D",
@@ -14132,10 +15112,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 36,
-          "hits": 23,
-          "hitRate": 63.9,
-          "profit": 2.99
+          "bets": 40,
+          "hits": 24,
+          "hitRate": 60.0,
+          "profit": 0.13
         }
       ],
       "bankroll": [
@@ -14994,6 +15974,78 @@
           "match": "Casa Pia AC v Braga",
           "profit": -1.0,
           "cumulative": -0.98
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-04T20:15:00",
+          "gameweek": 13,
+          "match": "Sporting CP v Mar\u00edtimo",
+          "profit": 0.13,
+          "cumulative": -0.85
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-05T15:30:00",
+          "gameweek": 13,
+          "match": "Nacional v Benfica",
+          "profit": 0.14,
+          "cumulative": -0.71
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-05T18:00:00",
+          "gameweek": 13,
+          "match": "Santa Clara v FC Porto",
+          "profit": -1.0,
+          "cumulative": -1.71
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-05T20:30:00",
+          "gameweek": 13,
+          "match": "Braga v Arouca",
+          "profit": 0.55,
+          "cumulative": -1.16
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-06T15:30:00",
+          "gameweek": 13,
+          "match": "Estrela da Amadora v Gil Vicente",
+          "profit": -1.0,
+          "cumulative": -2.16
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-06T15:30:00",
+          "gameweek": 13,
+          "match": "Rio Ave v Casa Pia AC",
+          "profit": -1.0,
+          "cumulative": -3.16
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-06T18:00:00",
+          "gameweek": 13,
+          "match": "Estoril v Vit\u00f3ria de Guimar\u00e3es",
+          "profit": -1.0,
+          "cumulative": -4.16
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-06T20:30:00",
+          "gameweek": 13,
+          "match": "Famalic\u00e3o v Acad\u00e9mico Viseu",
+          "profit": 1.0,
+          "cumulative": -3.16
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-07T20:15:00",
+          "gameweek": 13,
+          "match": "Alverca v Moreirense",
+          "profit": 0.85,
+          "cumulative": -2.31
         }
       ],
       "bestBets": [
@@ -15063,43 +16115,43 @@
     },
     "N1": {
       "name": "Eredivisie",
-      "asOf": "2026-11-29",
-      "totalBets": 135,
+      "asOf": "2026-12-06",
+      "totalBets": 144,
       "backfilledBets": 99,
       "backfilledGameweeks": [
         1,
         11
       ],
-      "settledBets": 126,
-      "pendingBets": 9,
-      "wins": 64,
-      "losses": 62,
-      "hitRate": 50.8,
-      "baselineHitRate": 32.5,
-      "edge": 18.3,
-      "logLoss": 1.02,
-      "pricedBets": 126,
-      "profit": -22.41,
-      "staked": 126.0,
-      "roi": -17.8,
+      "settledBets": 134,
+      "pendingBets": 10,
+      "wins": 68,
+      "losses": 66,
+      "hitRate": 50.7,
+      "baselineHitRate": 33.6,
+      "edge": 17.2,
+      "logLoss": 1.032,
+      "pricedBets": 134,
+      "profit": -23.52,
+      "staked": 134.0,
+      "roi": -17.6,
       "calibration": [
         {
           "label": "0-40%",
-          "bets": 7,
-          "avgProb": 38.7,
-          "hitRate": 57.1
+          "bets": 8,
+          "avgProb": 38.6,
+          "hitRate": 50.0
         },
         {
           "label": "40-45%",
-          "bets": 15,
+          "bets": 16,
           "avgProb": 42.8,
-          "hitRate": 26.7
+          "hitRate": 31.2
         },
         {
           "label": "45-50%",
-          "bets": 23,
-          "avgProb": 47.5,
-          "hitRate": 43.5
+          "bets": 25,
+          "avgProb": 47.6,
+          "hitRate": 44.0
         },
         {
           "label": "50-55%",
@@ -15109,15 +16161,15 @@
         },
         {
           "label": "55-60%",
-          "bets": 14,
+          "bets": 15,
           "avgProb": 57.6,
-          "hitRate": 71.4
+          "hitRate": 73.3
         },
         {
           "label": "60-100%",
-          "bets": 43,
-          "avgProb": 67.4,
-          "hitRate": 55.8
+          "bets": 46,
+          "avgProb": 67.2,
+          "hitRate": 54.3
         }
       ],
       "byGameweek": [
@@ -15264,6 +16316,16 @@
         {
           "gameweek": 15,
           "bets": 9,
+          "settled": 8,
+          "hits": 4,
+          "hitRate": 50.0,
+          "profit": -1.11,
+          "cumulativeProfit": -23.52,
+          "status": "partial"
+        },
+        {
+          "gameweek": 16,
+          "bets": 9,
           "settled": 0,
           "hits": 0,
           "hitRate": null,
@@ -15276,10 +16338,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 76,
-          "hits": 31,
-          "hitRate": 40.8,
-          "profit": -30.55
+          "bets": 80,
+          "hits": 33,
+          "hitRate": 41.2,
+          "profit": -31.76
         },
         {
           "pick": "D",
@@ -15292,10 +16354,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 50,
-          "hits": 33,
-          "hitRate": 66.0,
-          "profit": 8.14
+          "bets": 54,
+          "hits": 35,
+          "hitRate": 64.8,
+          "profit": 8.24
         }
       ],
       "bankroll": [
@@ -16306,6 +17368,70 @@
           "match": "NEC Nijmegen v FC Twente",
           "profit": 0.73,
           "cumulative": -22.41
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-04T19:00:00",
+          "gameweek": 15,
+          "match": "Telstar v FC Groningen",
+          "profit": -1.0,
+          "cumulative": -23.41
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-05T15:30:00",
+          "gameweek": 15,
+          "match": "Willem II v Feyenoord",
+          "profit": -1.0,
+          "cumulative": -24.41
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-05T17:45:00",
+          "gameweek": 15,
+          "match": "Sparta Rotterdam v NEC Nijmegen",
+          "profit": 0.95,
+          "cumulative": -23.46
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-05T19:00:00",
+          "gameweek": 15,
+          "match": "AZ Alkmaar v PSV Eindhoven",
+          "profit": 1.15,
+          "cumulative": -22.31
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-05T20:00:00",
+          "gameweek": 15,
+          "match": "Fortuna Sittard v PEC Zwolle",
+          "profit": -1.0,
+          "cumulative": -23.31
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-06T11:15:00",
+          "gameweek": 15,
+          "match": "SC Heerenveen v Cambuur",
+          "profit": 0.5,
+          "cumulative": -22.81
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-06T13:30:00",
+          "gameweek": 15,
+          "match": "Ajax v FC Utrecht",
+          "profit": 0.29,
+          "cumulative": -22.52
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-06T13:30:00",
+          "gameweek": 15,
+          "match": "Go Ahead Eagles v FC Twente",
+          "profit": -1.0,
+          "cumulative": -23.52
         }
       ],
       "bestBets": [
@@ -16331,12 +17457,12 @@
         },
         {
           "div": "N1",
-          "gameweek": 10,
-          "date": "24/10/2026",
-          "match": "Willem II v Cambuur",
+          "gameweek": 7,
+          "date": "19/09/2026",
+          "match": "Willem II v Fortuna Sittard",
           "pick": "A",
           "result": "A",
-          "pickProb": 42.2,
+          "pickProb": 47.2,
           "profit": 1.38
         }
       ],
@@ -16375,25 +17501,25 @@
     },
     "CL": {
       "name": "Champions League",
-      "asOf": "2026-11-25",
+      "asOf": "2026-12-08",
       "totalBets": 108,
       "backfilledBets": 72,
       "backfilledGameweeks": [
         1,
         4
       ],
-      "settledBets": 90,
-      "pendingBets": 18,
-      "wins": 61,
+      "settledBets": 92,
+      "pendingBets": 16,
+      "wins": 63,
       "losses": 29,
-      "hitRate": 67.8,
-      "baselineHitRate": 53.3,
-      "edge": 14.4,
-      "logLoss": 0.856,
-      "pricedBets": 90,
-      "profit": 9.8,
-      "staked": 90.0,
-      "roi": 10.9,
+      "hitRate": 68.5,
+      "baselineHitRate": 54.3,
+      "edge": 14.1,
+      "logLoss": 0.85,
+      "pricedBets": 92,
+      "profit": 11.72,
+      "staked": 92.0,
+      "roi": 12.7,
       "calibration": [
         {
           "label": "0-40%",
@@ -16403,9 +17529,9 @@
         },
         {
           "label": "40-45%",
-          "bets": 7,
-          "avgProb": 43.3,
-          "hitRate": 71.4
+          "bets": 8,
+          "avgProb": 43.1,
+          "hitRate": 75.0
         },
         {
           "label": "45-50%",
@@ -16427,9 +17553,9 @@
         },
         {
           "label": "60-100%",
-          "bets": 43,
-          "avgProb": 68.6,
-          "hitRate": 76.7
+          "bets": 44,
+          "avgProb": 68.7,
+          "hitRate": 77.3
         }
       ],
       "byGameweek": [
@@ -16486,22 +17612,22 @@
         {
           "gameweek": 6,
           "bets": 18,
-          "settled": 0,
-          "hits": 0,
-          "hitRate": null,
-          "profit": null,
-          "cumulativeProfit": null,
-          "status": "pending"
+          "settled": 2,
+          "hits": 2,
+          "hitRate": 100.0,
+          "profit": 1.92,
+          "cumulativeProfit": 11.72,
+          "status": "partial"
         }
       ],
       "byPick": [
         {
           "pick": "H",
           "label": "Home",
-          "bets": 57,
-          "hits": 39,
-          "hitRate": 68.4,
-          "profit": 2.84
+          "bets": 59,
+          "hits": 41,
+          "hitRate": 69.5,
+          "profit": 4.76
         },
         {
           "pick": "D",
@@ -17240,6 +18366,22 @@
           "match": "Sporting CP v Manchester United",
           "profit": -1.0,
           "cumulative": 9.8
+        },
+        {
+          "div": "CL",
+          "kickoff": "2026-12-08T17:45:00",
+          "gameweek": 6,
+          "match": "Viking v Feyenoord",
+          "profit": 1.7,
+          "cumulative": 11.5
+        },
+        {
+          "div": "CL",
+          "kickoff": "2026-12-08T17:45:00",
+          "gameweek": 6,
+          "match": "Villarreal v Sabah FK",
+          "profit": 0.22,
+          "cumulative": 11.72
         }
       ],
       "bestBets": [
@@ -17265,12 +18407,12 @@
         },
         {
           "div": "CL",
-          "gameweek": 5,
-          "date": "25/11/2026",
-          "match": "Shakhtar Donetsk v Fenerbah\u00e7e",
-          "pick": "A",
-          "result": "A",
-          "pickProb": 49.1,
+          "gameweek": 6,
+          "date": "08/12/2026",
+          "match": "Viking v Feyenoord",
+          "pick": "H",
+          "result": "H",
+          "pickProb": 41.9,
           "profit": 1.7
         }
       ],
