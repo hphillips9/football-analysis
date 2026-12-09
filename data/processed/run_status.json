@@ -2,7 +2,7 @@
   "E0": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 10,
+    "predicted": 0,
     "error": null
   },
   "SP1": {
@@ -14,37 +14,37 @@
   "D1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "I1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 10,
+    "predicted": 0,
     "error": null
   },
   "F1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "P1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "N1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 9,
+    "predicted": 0,
     "error": null
   },
   "CL": {
     "results": "ok",
     "xg": "partial",
-    "predicted": 0,
+    "predicted": 18,
     "error": null
   },
   "EL": {

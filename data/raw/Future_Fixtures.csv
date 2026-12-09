@@ -1,67 +1,29 @@
-Gameweek,Div,Date,Time,HomeTeam,AwayTeam
-13,D1,11/12/2026,19:30,Hamburger SV,Schalke 04
-14,F1,11/12/2026,19:45,Auxerre,Toulouse
-15,I1,11/12/2026,19:45,Udinese,Frosinone
-14,P1,11/12/2026,20:15,Académico Viseu,Arouca
-15,I1,12/12/2026,14:00,Cagliari,Venezia
-13,D1,12/12/2026,14:30,1. FC Köln,RB Leipzig
-13,D1,12/12/2026,14:30,Borussia Dortmund,Augsburg
-13,D1,12/12/2026,14:30,Paderborn,Elversberg
-13,D1,12/12/2026,14:30,VfB Stuttgart,Union Berlin
-15,E0,12/12/2026,15:00,Fulham,Brentford
-15,E0,12/12/2026,15:00,Ipswich,Newcastle United
-15,E0,12/12/2026,15:00,Liverpool,Leeds United
-14,P1,12/12/2026,15:30,Estoril,Santa Clara
-16,N1,12/12/2026,15:30,FC Utrecht,Fortuna Sittard
-14,F1,12/12/2026,16:15,Paris Saint-Germain,Paris FC
-15,I1,12/12/2026,17:00,Lecce,Sassuolo
-13,D1,12/12/2026,17:30,Borussia Mönchengladbach,Eintracht Frankfurt
-15,E0,12/12/2026,17:30,Manchester City,Chelsea
-16,N1,12/12/2026,17:45,SC Heerenveen,Go Ahead Eagles
-14,P1,12/12/2026,18:00,Marítimo,Rio Ave
-14,F1,12/12/2026,19:45,Angers,Strasbourg
-14,F1,12/12/2026,19:45,Brest,Troyes
-15,I1,12/12/2026,19:45,Como,Bologna
-14,F1,12/12/2026,19:45,Le Havre,Le Mans
-14,F1,12/12/2026,19:45,Nice,Lens
-16,N1,12/12/2026,20:00,PEC Zwolle,Excelsior
-14,P1,12/12/2026,20:30,Gil Vicente,Sporting CP
-16,N1,13/12/2026,11:15,PSV Eindhoven,Telstar
-15,I1,13/12/2026,11:30,Lazio,Roma
-16,N1,13/12/2026,13:30,FC Groningen,Feyenoord
-16,N1,13/12/2026,13:30,Willem II,ADO Den Haag
-15,E0,13/12/2026,14:00,Arsenal,Bournemouth
-15,E0,13/12/2026,14:00,Brighton and Hove Albion,Everton
-15,I1,13/12/2026,14:00,Inter,Torino
-14,F1,13/12/2026,14:00,Lorient,Lille
-15,E0,13/12/2026,14:00,Sunderland,Nottingham Forest
-13,D1,13/12/2026,14:30,Mainz 05,Freiburg
-14,P1,13/12/2026,15:30,Casa Pia AC,Nacional
-14,P1,13/12/2026,15:30,Moreirense,Famalicão
-16,N1,13/12/2026,15:45,AZ Alkmaar,NEC Nijmegen
-14,F1,13/12/2026,16:15,Rennes,Monaco
-15,E0,13/12/2026,16:30,Coventry,Aston Villa
-13,D1,13/12/2026,16:30,Hoffenheim,Bayern München
-15,I1,13/12/2026,17:00,Parma,Fiorentina
-14,P1,13/12/2026,18:00,Vitória de Guimarães,Alverca
-13,D1,13/12/2026,18:30,Werder Bremen,Bayer Leverkusen
-16,N1,13/12/2026,19:00,Ajax,Cambuur
-15,E0,13/12/2026,19:00,Crystal Palace,Manchester United
-14,F1,13/12/2026,19:45,Lyon,Marseille
-15,I1,13/12/2026,19:45,Napoli,Milan
-14,P1,13/12/2026,20:30,FC Porto,Estrela da Amadora
-15,I1,14/12/2026,17:30,Atalanta,Genoa
-15,I1,14/12/2026,19:45,Juventus,Monza
-15,E0,14/12/2026,20:00,Hull City,Tottenham Hotspur
-14,P1,14/12/2026,20:15,Benfica,Braga
-17,SP1,19/12/2026,13:00,Sevilla,Racing Santander
-17,SP1,19/12/2026,15:15,Valencia,Espanyol
-17,SP1,19/12/2026,17:30,Osasuna,Villarreal
-17,SP1,19/12/2026,20:00,Barcelona,Real Sociedad
-17,SP1,20/12/2026,13:00,Rayo Vallecano,Málaga
-17,SP1,20/12/2026,15:15,Celta Vigo,Atlético Madrid
-17,SP1,20/12/2026,17:30,Deportivo Alavés,Elche
-17,SP1,20/12/2026,17:30,Getafe,Levante
-17,SP1,20/12/2026,20:00,Deportivo A Coruña,Real Madrid
-17,SP1,21/12/2026,20:00,Athletic Club,Real Betis
-16,N1,06/02/2027,00:00,FC Twente,Sparta Rotterdam
+Gameweek,Div,Date,Time,HomeTeam,AwayTeam,Round,Stage,Leg,Neutral,MatchId,HomeLeague,AwayLeague
+18,SP1,02/01/2027,13:00,Rayo Vallecano,Atlético Madrid,,,,,,,
+18,SP1,02/01/2027,15:15,Levante,Valencia,,,,,,,
+18,SP1,02/01/2027,17:30,Real Sociedad,Osasuna,,,,,,,
+18,SP1,02/01/2027,20:00,Espanyol,Barcelona,,,,,,,
+18,SP1,03/01/2027,13:00,Villarreal,Sevilla,,,,,,,
+18,SP1,03/01/2027,15:15,Real Madrid,Getafe,,,,,,,
+18,SP1,03/01/2027,17:30,Málaga,Elche,,,,,,,
+18,SP1,03/01/2027,17:30,Racing Santander,Athletic Club,,,,,,,
+18,SP1,03/01/2027,20:00,Celta Vigo,Deportivo A Coruña,,,,,,,
+18,SP1,04/01/2027,20:00,Real Betis,Deportivo Alavés,,,,,,,
+,CL,19/01/2027,17:45,Bodø/Glimt,Atlético Madrid,MD7,LEAGUE_PHASE,,0.0,6106314,X:NOR,SP1
+,CL,19/01/2027,17:45,Galatasaray,Feyenoord,MD7,LEAGUE_PHASE,,0.0,6106340,X:TUR,N1
+,CL,19/01/2027,20:00,AEK Athens,Roma,MD7,LEAGUE_PHASE,,0.0,6106402,X:GRE,I1
+,CL,19/01/2027,20:00,Aston Villa,Borussia Dortmund,MD7,LEAGUE_PHASE,,0.0,6106283,E0,D1
+,CL,19/01/2027,20:00,FC Porto,Slavia Prague,MD7,LEAGUE_PHASE,,0.0,6106289,P1,X:CZE
+,CL,19/01/2027,20:00,Inter,Liverpool,MD7,LEAGUE_PHASE,,0.0,6106250,I1,E0
+,CL,19/01/2027,20:00,Lille,Slovan Bratislava,MD7,LEAGUE_PHASE,,0.0,6106313,F1,X:SVK
+,CL,19/01/2027,20:00,Real Madrid,LASK,MD7,LEAGUE_PHASE,,0.0,6106245,SP1,X:AUT
+,CL,19/01/2027,20:00,VfB Stuttgart,Club Brugge,MD7,LEAGUE_PHASE,,0.0,6106398,D1,X:BEL
+,CL,20/01/2027,17:45,Fenerbahçe,Villarreal,MD7,LEAGUE_PHASE,,0.0,6106332,X:TUR,SP1
+,CL,20/01/2027,17:45,Sabah FK,Napoli,MD7,LEAGUE_PHASE,,0.0,6106423,X:AZE,I1
+,CL,20/01/2027,20:00,Como,Paris Saint-Germain,MD7,LEAGUE_PHASE,,0.0,6106409,I1,F1
+,CL,20/01/2027,20:00,Lens,Manchester City,MD7,LEAGUE_PHASE,,0.0,6106413,F1,E0
+,CL,20/01/2027,20:00,Manchester United,Bayern München,MD7,LEAGUE_PHASE,,0.0,6106290,E0,D1
+,CL,20/01/2027,20:00,RB Leipzig,Shakhtar Donetsk,MD7,LEAGUE_PHASE,,0.0,6106324,D1,X:UKR
+,CL,20/01/2027,20:00,Real Betis,Arsenal,MD7,LEAGUE_PHASE,,0.0,6106298,SP1,E0
+,CL,20/01/2027,20:00,Sporting CP,Barcelona,MD7,LEAGUE_PHASE,,0.0,6106278,P1,SP1
+,CL,20/01/2027,20:00,Viking,PSV Eindhoven,MD7,LEAGUE_PHASE,,0.0,6106418,X:NOR,N1
