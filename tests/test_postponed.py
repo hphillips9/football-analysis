@@ -137,6 +137,31 @@ def test_game_brought_forward_from_a_later_round_is_predicted_with_this_one():
     assert not upcoming["HomeTeam"].str.startswith("X").any()
 
 
+def test_game_brought_forward_does_not_let_the_round_after_through():
+
+    # La Liga, Dec 2026: the GW23 games played early were bet as GW15. Once
+    # they and GW15 are done and GW16 is bet but unplayed, GW17 must wait -
+    # the API's matchday 23 mustn't make GW16 look like an old round.
+    fixtures = pd.DataFrame(
+        [_fixture(23, "FINISHED", "2026-12-02 20:00", "Real Sociedad", "Real Madrid"),
+         _fixture(23, "FINISHED", "2026-12-02 21:30", "Barcelona", "Atletico")]
+        + [_fixture(15, "FINISHED", "2026-12-05 15:00", f"A{i}", f"H{i}") for i in range(5)]
+        + [_fixture(16, "TIMED", "2026-12-12 15:00", f"H{i}", f"A{i}") for i in range(5)]
+        + [_fixture(17, "TIMED", "2026-12-19 15:00", f"A{i}", f"H{i}") for i in range(5)]
+        + [_fixture(23, "TIMED", "2027-01-24 15:00", f"X{i}", f"Y{i}") for i in range(5)]
+    )
+    bets = (
+        [_bet(15, "2026-12-02 20:00", "Real Sociedad", "Real Madrid", result="A"),
+         _bet(15, "2026-12-02 21:30", "Barcelona", "Atletico", result="H")]
+        + [_bet(15, "2026-12-05 15:00", f"A{i}", f"H{i}", result="H") for i in range(5)]
+        + [_bet(16, "2026-12-12 15:00", f"H{i}", f"A{i}") for i in range(5)]
+    )
+
+    upcoming, _ = _with_bets(bets, lambda p: fetch_fixtures.next_round(fixtures, p, on_file=99))
+
+    assert upcoming is None
+
+
 def test_a_full_later_round_in_the_window_is_not_brought_forward():
 
     # GW15 has a game rearranged into late December; GW16 is a whole round

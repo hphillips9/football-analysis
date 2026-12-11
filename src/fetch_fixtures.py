@@ -22,6 +22,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 import champions_league
@@ -132,20 +133,33 @@ def _to_frame(matches, div):
     return pd.DataFrame(rows, columns=FRAME_COLUMNS)
 
 
-def _already_bet(fixtures, bets_path):
+def _bet_rows(fixtures, bets_path):
+    """
+    For each fixture, its bet's Gameweek in Bets.csv: NaN when there's no
+    bet, or the bet has no gameweek (cups). The flag says which fixtures
+    have a bet at all.
+    """
 
     try:
         bets = pd.read_csv(bets_path)
     except FileNotFoundError:
-        return pd.Series(False, index=fixtures.index)
+        return pd.Series(False, index=fixtures.index), pd.Series(np.nan, index=fixtures.index)
 
     key = ["Div", "Date", "HomeTeam", "AwayTeam"]
-    recorded = set(map(tuple, bets[key].replace(load_alias_map()).to_numpy()))
+    keys = map(tuple, bets[key].replace(load_alias_map()).to_numpy())
+    gameweeks = pd.to_numeric(bets["Gameweek"], errors="coerce").to_numpy()
+    recorded = dict(zip(keys, gameweeks))
+    rows = [tuple(row) for row in fixtures[key].to_numpy()]
 
-    return pd.Series(
-        [tuple(row) in recorded for row in fixtures[key].to_numpy()],
-        index=fixtures.index,
+    return (
+        pd.Series([row in recorded for row in rows], index=fixtures.index),
+        pd.Series([recorded.get(row, np.nan) for row in rows], index=fixtures.index, dtype=float),
     )
+
+
+def _already_bet(fixtures, bets_path):
+
+    return _bet_rows(fixtures, bets_path)[0]
 
 
 def reschedule_bets(fixtures, bets_path=BETS_PATH):
@@ -277,17 +291,22 @@ def next_round(fixtures, bets_path=BETS_PATH, on_file=None, source=None,
     # Only one round in play at a time: wait until every fixture we've
     # bet on in the latest round is finished. A rearranged game from an
     # earlier round (its bet moved to the new date by reschedule_bets)
-    # doesn't hold the competition up - it may be weeks away.
-    bet_on = _already_bet(fixtures, bets_path)
-    latest = fixtures.loc[bet_on, "Gameweek"].max()
+    # doesn't hold the competition up - it may be weeks away. Rounds go
+    # by the gameweek each bet was placed under, not the API's matchday:
+    # a game brought forward from a later round (see select_next_round)
+    # is bet as this round, and its own matchday would make that later
+    # round look reached, letting the next one through early.
+    bet_on, bet_gameweek = _bet_rows(fixtures, bets_path)
+    gameweek = bet_gameweek.fillna(fixtures["Gameweek"].astype(float))
+    latest = gameweek[bet_on].max()
     in_progress = fixtures[
         bet_on
         & fixtures["Status"].isin(UNPLAYED_STATUSES)
-        & (fixtures["Gameweek"] >= latest)
+        & (gameweek >= latest)
     ]
 
     if not in_progress.empty:
-        rounds = ", ".join(f"GW{gw}" for gw in sorted(in_progress["Gameweek"].unique()))
+        rounds = ", ".join(f"GW{gw:g}" for gw in sorted(gameweek[in_progress.index].unique()))
         print(
             f"{div}: {len(in_progress)} bet fixture(s) from {rounds} still to be "
             f"played - waiting before predicting the next round."
