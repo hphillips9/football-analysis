@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-09T22:54:39+00:00",
+  "generated": "2026-12-11T00:52:17+00:00",
   "overall": {
     "asOf": "2026-12-09",
-    "totalBets": 1121,
+    "totalBets": 1131,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
     "settledBets": 1014,
-    "pendingBets": 107,
+    "pendingBets": 117,
     "wins": 556,
     "losses": 458,
     "hitRate": 54.8,
@@ -9688,14 +9688,14 @@
     "SP1": {
       "name": "La Liga",
       "asOf": "2026-12-07",
-      "totalBets": 182,
+      "totalBets": 192,
       "backfilledBets": 70,
       "backfilledGameweeks": [
         1,
         7
       ],
       "settledBets": 151,
-      "pendingBets": 31,
+      "pendingBets": 41,
       "wins": 80,
       "losses": 71,
       "hitRate": 53.0,
@@ -9917,6 +9917,16 @@
         },
         {
           "gameweek": 18,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
+        },
+        {
+          "gameweek": 19,
           "bets": 10,
           "settled": 0,
           "hits": 0,

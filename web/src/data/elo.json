@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T22:54:39+00:00",
+  "generated": "2026-12-11T00:52:17+00:00",
   "teams": [
     {
       "div": "E0",
@@ -19,14 +19,6 @@
     },
     {
       "div": "E0",
-      "team": "Bournemouth",
-      "elo": 1697,
-      "rating": 1624,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
       "team": "Liverpool",
       "elo": 1671,
       "rating": 1597,
@@ -35,9 +27,9 @@
     },
     {
       "div": "E0",
-      "team": "Brighton and Hove Albion",
-      "elo": 1666,
-      "rating": 1592,
+      "team": "Bournemouth",
+      "elo": 1667,
+      "rating": 1594,
       "country": "ENG",
       "modelled": true
     },
@@ -46,6 +38,14 @@
       "team": "Aston Villa",
       "elo": 1663,
       "rating": 1589,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Brighton and Hove Albion",
+      "elo": 1661,
+      "rating": 1588,
       "country": "ENG",
       "modelled": true
     },
@@ -132,8 +132,8 @@
     {
       "div": "E0",
       "team": "Sunderland",
-      "elo": 1537,
-      "rating": 1463,
+      "elo": 1529,
+      "rating": 1455,
       "country": "ENG",
       "modelled": true
     },
@@ -148,8 +148,8 @@
     {
       "div": "E0",
       "team": "Crystal Palace",
-      "elo": 1475,
-      "rating": 1401,
+      "elo": 1476,
+      "rating": 1402,
       "country": "ENG",
       "modelled": true
     },
@@ -165,7 +165,7 @@
       "div": "SP1",
       "team": "Barcelona",
       "elo": 1885,
-      "rating": 1801,
+      "rating": 1802,
       "country": "ESP",
       "modelled": true
     },
@@ -173,7 +173,7 @@
       "div": "SP1",
       "team": "Real Madrid",
       "elo": 1845,
-      "rating": 1761,
+      "rating": 1762,
       "country": "ESP",
       "modelled": true
     },
@@ -181,7 +181,7 @@
       "div": "SP1",
       "team": "Atl\u00e9tico Madrid",
       "elo": 1680,
-      "rating": 1596,
+      "rating": 1597,
       "country": "ESP",
       "modelled": true
     },
@@ -189,7 +189,7 @@
       "div": "SP1",
       "team": "Real Betis",
       "elo": 1678,
-      "rating": 1594,
+      "rating": 1595,
       "country": "ESP",
       "modelled": true
     },
@@ -197,7 +197,7 @@
       "div": "SP1",
       "team": "Villarreal",
       "elo": 1589,
-      "rating": 1505,
+      "rating": 1506,
       "country": "ESP",
       "modelled": true
     },
@@ -205,7 +205,7 @@
       "div": "SP1",
       "team": "Sevilla",
       "elo": 1529,
-      "rating": 1445,
+      "rating": 1446,
       "country": "ESP",
       "modelled": true
     },
@@ -213,7 +213,7 @@
       "div": "SP1",
       "team": "Athletic Club",
       "elo": 1527,
-      "rating": 1443,
+      "rating": 1444,
       "country": "ESP",
       "modelled": true
     },
@@ -221,7 +221,7 @@
       "div": "SP1",
       "team": "Valencia",
       "elo": 1517,
-      "rating": 1433,
+      "rating": 1434,
       "country": "ESP",
       "modelled": true
     },
@@ -229,7 +229,7 @@
       "div": "SP1",
       "team": "Rayo Vallecano",
       "elo": 1514,
-      "rating": 1429,
+      "rating": 1431,
       "country": "ESP",
       "modelled": true
     },
@@ -237,7 +237,7 @@
       "div": "SP1",
       "team": "Deportivo A Coru\u00f1a",
       "elo": 1509,
-      "rating": 1425,
+      "rating": 1426,
       "country": "ESP",
       "modelled": true
     },
@@ -245,7 +245,7 @@
       "div": "SP1",
       "team": "Deportivo Alav\u00e9s",
       "elo": 1503,
-      "rating": 1419,
+      "rating": 1420,
       "country": "ESP",
       "modelled": true
     },
@@ -253,15 +253,15 @@
       "div": "SP1",
       "team": "Racing Santander",
       "elo": 1500,
-      "rating": 1416,
+      "rating": 1417,
       "country": "ESP",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Real Sociedad",
-      "elo": 1480,
-      "rating": 1396,
+      "elo": 1493,
+      "rating": 1410,
       "country": "ESP",
       "modelled": true
     },
@@ -269,7 +269,7 @@
       "div": "SP1",
       "team": "Espanyol",
       "elo": 1464,
-      "rating": 1380,
+      "rating": 1381,
       "country": "ESP",
       "modelled": true
     },
@@ -277,15 +277,15 @@
       "div": "SP1",
       "team": "Osasuna",
       "elo": 1457,
-      "rating": 1372,
+      "rating": 1374,
       "country": "ESP",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Celta Vigo",
-      "elo": 1443,
-      "rating": 1359,
+      "elo": 1453,
+      "rating": 1370,
       "country": "ESP",
       "modelled": true
     },
@@ -293,7 +293,7 @@
       "div": "SP1",
       "team": "Levante",
       "elo": 1442,
-      "rating": 1358,
+      "rating": 1359,
       "country": "ESP",
       "modelled": true
     },
@@ -301,15 +301,15 @@
       "div": "SP1",
       "team": "Elche",
       "elo": 1429,
-      "rating": 1345,
+      "rating": 1346,
       "country": "ESP",
       "modelled": true
     },
     {
       "div": "SP1",
       "team": "Getafe",
-      "elo": 1387,
-      "rating": 1303,
+      "elo": 1392,
+      "rating": 1309,
       "country": "ESP",
       "modelled": true
     },
@@ -317,7 +317,7 @@
       "div": "SP1",
       "team": "M\u00e1laga",
       "elo": 1372,
-      "rating": 1288,
+      "rating": 1289,
       "country": "ESP",
       "modelled": true
     },
@@ -340,16 +340,16 @@
     {
       "div": "D1",
       "team": "Bayer Leverkusen",
-      "elo": 1694,
-      "rating": 1602,
+      "elo": 1699,
+      "rating": 1608,
       "country": "GER",
       "modelled": true
     },
     {
       "div": "D1",
       "team": "Freiburg",
-      "elo": 1645,
-      "rating": 1553,
+      "elo": 1652,
+      "rating": 1560,
       "country": "GER",
       "modelled": true
     },
@@ -358,6 +358,14 @@
       "team": "RB Leipzig",
       "elo": 1641,
       "rating": 1549,
+      "country": "GER",
+      "modelled": true
+    },
+    {
+      "div": "D1",
+      "team": "Hoffenheim",
+      "elo": 1545,
+      "rating": 1453,
       "country": "GER",
       "modelled": true
     },
@@ -390,14 +398,6 @@
       "team": "VfB Stuttgart",
       "elo": 1540,
       "rating": 1448,
-      "country": "GER",
-      "modelled": true
-    },
-    {
-      "div": "D1",
-      "team": "Hoffenheim",
-      "elo": 1523,
-      "rating": 1432,
       "country": "GER",
       "modelled": true
     },
@@ -477,7 +477,7 @@
       "div": "I1",
       "team": "Como",
       "elo": 1716,
-      "rating": 1627,
+      "rating": 1628,
       "country": "ITA",
       "modelled": true
     },
@@ -485,7 +485,7 @@
       "div": "I1",
       "team": "Roma",
       "elo": 1711,
-      "rating": 1623,
+      "rating": 1624,
       "country": "ITA",
       "modelled": true
     },
@@ -493,23 +493,23 @@
       "div": "I1",
       "team": "Lazio",
       "elo": 1698,
-      "rating": 1609,
+      "rating": 1610,
       "country": "ITA",
       "modelled": true
     },
     {
       "div": "I1",
       "team": "Milan",
-      "elo": 1682,
-      "rating": 1593,
+      "elo": 1690,
+      "rating": 1602,
       "country": "ITA",
       "modelled": true
     },
     {
       "div": "I1",
       "team": "Juventus",
-      "elo": 1670,
-      "rating": 1582,
+      "elo": 1674,
+      "rating": 1587,
       "country": "ITA",
       "modelled": true
     },
@@ -517,7 +517,7 @@
       "div": "I1",
       "team": "Bologna",
       "elo": 1603,
-      "rating": 1515,
+      "rating": 1516,
       "country": "ITA",
       "modelled": true
     },
@@ -525,15 +525,15 @@
       "div": "I1",
       "team": "Napoli",
       "elo": 1598,
-      "rating": 1510,
+      "rating": 1511,
       "country": "ITA",
       "modelled": true
     },
     {
       "div": "I1",
       "team": "Atalanta",
-      "elo": 1573,
-      "rating": 1485,
+      "elo": 1580,
+      "rating": 1492,
       "country": "ITA",
       "modelled": true
     },
@@ -541,7 +541,7 @@
       "div": "I1",
       "team": "Frosinone",
       "elo": 1514,
-      "rating": 1426,
+      "rating": 1427,
       "country": "ITA",
       "modelled": true
     },
@@ -549,7 +549,7 @@
       "div": "I1",
       "team": "Genoa",
       "elo": 1490,
-      "rating": 1402,
+      "rating": 1403,
       "country": "ITA",
       "modelled": true
     },
@@ -557,7 +557,7 @@
       "div": "I1",
       "team": "Fiorentina",
       "elo": 1479,
-      "rating": 1390,
+      "rating": 1391,
       "country": "ITA",
       "modelled": true
     },
@@ -565,7 +565,7 @@
       "div": "I1",
       "team": "Cagliari",
       "elo": 1479,
-      "rating": 1391,
+      "rating": 1392,
       "country": "ITA",
       "modelled": true
     },
@@ -573,7 +573,7 @@
       "div": "I1",
       "team": "Torino",
       "elo": 1476,
-      "rating": 1387,
+      "rating": 1388,
       "country": "ITA",
       "modelled": true
     },
@@ -581,7 +581,7 @@
       "div": "I1",
       "team": "Lecce",
       "elo": 1435,
-      "rating": 1346,
+      "rating": 1347,
       "country": "ITA",
       "modelled": true
     },
@@ -589,7 +589,7 @@
       "div": "I1",
       "team": "Udinese",
       "elo": 1434,
-      "rating": 1346,
+      "rating": 1347,
       "country": "ITA",
       "modelled": true
     },
@@ -605,7 +605,7 @@
       "div": "I1",
       "team": "Sassuolo",
       "elo": 1405,
-      "rating": 1316,
+      "rating": 1317,
       "country": "ITA",
       "modelled": true
     },
@@ -613,7 +613,7 @@
       "div": "I1",
       "team": "Venezia",
       "elo": 1366,
-      "rating": 1278,
+      "rating": 1279,
       "country": "ITA",
       "modelled": true
     },
@@ -621,7 +621,7 @@
       "div": "I1",
       "team": "Monza",
       "elo": 1347,
-      "rating": 1259,
+      "rating": 1260,
       "country": "ITA",
       "modelled": true
     },
@@ -629,23 +629,15 @@
       "div": "F1",
       "team": "Paris Saint-Germain",
       "elo": 1897,
-      "rating": 1795,
+      "rating": 1794,
       "country": "FRA",
       "modelled": true
     },
     {
       "div": "F1",
       "team": "Monaco",
-      "elo": 1676,
-      "rating": 1573,
-      "country": "FRA",
-      "modelled": true
-    },
-    {
-      "div": "F1",
-      "team": "Lyon",
-      "elo": 1630,
-      "rating": 1528,
+      "elo": 1681,
+      "rating": 1578,
       "country": "FRA",
       "modelled": true
     },
@@ -653,15 +645,15 @@
       "div": "F1",
       "team": "Lille",
       "elo": 1630,
-      "rating": 1528,
+      "rating": 1527,
       "country": "FRA",
       "modelled": true
     },
     {
       "div": "F1",
-      "team": "Marseille",
-      "elo": 1605,
-      "rating": 1502,
+      "team": "Lyon",
+      "elo": 1623,
+      "rating": 1520,
       "country": "FRA",
       "modelled": true
     },
@@ -669,15 +661,23 @@
       "div": "F1",
       "team": "Paris FC",
       "elo": 1601,
-      "rating": 1499,
+      "rating": 1498,
+      "country": "FRA",
+      "modelled": true
+    },
+    {
+      "div": "F1",
+      "team": "Marseille",
+      "elo": 1595,
+      "rating": 1492,
       "country": "FRA",
       "modelled": true
     },
     {
       "div": "F1",
       "team": "Rennes",
-      "elo": 1580,
-      "rating": 1478,
+      "elo": 1587,
+      "rating": 1484,
       "country": "FRA",
       "modelled": true
     },
@@ -693,7 +693,7 @@
       "div": "F1",
       "team": "Brest",
       "elo": 1558,
-      "rating": 1456,
+      "rating": 1455,
       "country": "FRA",
       "modelled": true
     },
@@ -709,7 +709,7 @@
       "div": "F1",
       "team": "Lorient",
       "elo": 1549,
-      "rating": 1447,
+      "rating": 1446,
       "country": "FRA",
       "modelled": true
     },
@@ -717,7 +717,7 @@
       "div": "F1",
       "team": "Le Mans",
       "elo": 1527,
-      "rating": 1425,
+      "rating": 1424,
       "country": "FRA",
       "modelled": true
     },
@@ -725,7 +725,7 @@
       "div": "F1",
       "team": "Strasbourg",
       "elo": 1516,
-      "rating": 1414,
+      "rating": 1413,
       "country": "FRA",
       "modelled": true
     },
@@ -741,7 +741,7 @@
       "div": "F1",
       "team": "Auxerre",
       "elo": 1477,
-      "rating": 1375,
+      "rating": 1374,
       "country": "FRA",
       "modelled": true
     },
@@ -749,7 +749,7 @@
       "div": "F1",
       "team": "Le Havre",
       "elo": 1379,
-      "rating": 1277,
+      "rating": 1276,
       "country": "FRA",
       "modelled": true
     },
@@ -757,7 +757,7 @@
       "div": "F1",
       "team": "Angers",
       "elo": 1369,
-      "rating": 1266,
+      "rating": 1265,
       "country": "FRA",
       "modelled": true
     },
@@ -765,7 +765,7 @@
       "div": "F1",
       "team": "Troyes",
       "elo": 1337,
-      "rating": 1235,
+      "rating": 1234,
       "country": "FRA",
       "modelled": true
     },
@@ -780,8 +780,8 @@
     {
       "div": "P1",
       "team": "Benfica",
-      "elo": 1838,
-      "rating": 1667,
+      "elo": 1842,
+      "rating": 1670,
       "country": "POR",
       "modelled": true
     },
@@ -796,8 +796,8 @@
     {
       "div": "P1",
       "team": "Braga",
-      "elo": 1620,
-      "rating": 1448,
+      "elo": 1601,
+      "rating": 1429,
       "country": "POR",
       "modelled": true
     },
@@ -924,16 +924,16 @@
     {
       "div": "N1",
       "team": "Ajax",
-      "elo": 1687,
-      "rating": 1496,
+      "elo": 1670,
+      "rating": 1479,
       "country": "NED",
       "modelled": true
     },
     {
       "div": "N1",
       "team": "FC Twente",
-      "elo": 1661,
-      "rating": 1470,
+      "elo": 1642,
+      "rating": 1450,
       "country": "NED",
       "modelled": true
     },
@@ -948,8 +948,16 @@
     {
       "div": "N1",
       "team": "AZ Alkmaar",
-      "elo": 1593,
-      "rating": 1402,
+      "elo": 1602,
+      "rating": 1411,
+      "country": "NED",
+      "modelled": true
+    },
+    {
+      "div": "N1",
+      "team": "NEC Nijmegen",
+      "elo": 1574,
+      "rating": 1383,
       "country": "NED",
       "modelled": true
     },
@@ -958,14 +966,6 @@
       "team": "Feyenoord",
       "elo": 1570,
       "rating": 1378,
-      "country": "NED",
-      "modelled": true
-    },
-    {
-      "div": "N1",
-      "team": "NEC Nijmegen",
-      "elo": 1563,
-      "rating": 1372,
       "country": "NED",
       "modelled": true
     },
@@ -1059,6 +1059,14 @@
     },
     {
       "div": "X:BEL",
+      "team": "Union St.Gilloise",
+      "elo": null,
+      "rating": 1471,
+      "country": "BEL",
+      "modelled": false
+    },
+    {
+      "div": "X:BEL",
       "team": "Club Brugge",
       "elo": null,
       "rating": 1471,
@@ -1075,9 +1083,9 @@
     },
     {
       "div": "X:BEL",
-      "team": "Union St.Gilloise",
+      "team": "St.Truiden",
       "elo": null,
-      "rating": 1465,
+      "rating": 1450,
       "country": "BEL",
       "modelled": false
     },
@@ -1085,7 +1093,7 @@
       "div": "X:GRE",
       "team": "Olympiacos",
       "elo": null,
-      "rating": 1447,
+      "rating": 1444,
       "country": "GRE",
       "modelled": false
     },
@@ -1099,23 +1107,7 @@
     },
     {
       "div": "X:BEL",
-      "team": "St.Truiden",
-      "elo": null,
-      "rating": 1433,
-      "country": "BEL",
-      "modelled": false
-    },
-    {
-      "div": "X:BEL",
       "team": "Genk",
-      "elo": null,
-      "rating": 1426,
-      "country": "BEL",
-      "modelled": false
-    },
-    {
-      "div": "X:BEL",
-      "team": "Anderlecht",
       "elo": null,
       "rating": 1426,
       "country": "BEL",
@@ -1130,58 +1122,34 @@
       "modelled": false
     },
     {
-      "div": "X:TUR",
-      "team": "Trabzonspor",
-      "elo": null,
-      "rating": 1401,
-      "country": "TUR",
-      "modelled": false
-    },
-    {
-      "div": "X:HUN",
-      "team": "Ferencv\u00e1ros",
-      "elo": null,
-      "rating": 1401,
-      "country": "HUN",
-      "modelled": false
-    },
-    {
-      "div": "X:TUR",
-      "team": "Be\u015fikta\u015f",
-      "elo": null,
-      "rating": 1394,
-      "country": "TUR",
-      "modelled": false
-    },
-    {
-      "div": "X:GRE",
-      "team": "Panathinaikos",
-      "elo": null,
-      "rating": 1393,
-      "country": "GRE",
-      "modelled": false
-    },
-    {
       "div": "X:CZE",
       "team": "Viktoria Plze\u0148",
       "elo": null,
-      "rating": 1389,
+      "rating": 1419,
       "country": "CZE",
       "modelled": false
     },
     {
-      "div": "X:POR",
-      "team": "Torreense",
+      "div": "X:TUR",
+      "team": "Trabzonspor",
       "elo": null,
-      "rating": 1387,
-      "country": "POR",
+      "rating": 1413,
+      "country": "TUR",
+      "modelled": false
+    },
+    {
+      "div": "X:BEL",
+      "team": "Anderlecht",
+      "elo": null,
+      "rating": 1405,
+      "country": "BEL",
       "modelled": false
     },
     {
       "div": "X:POL",
       "team": "Lech Pozna\u0144",
       "elo": null,
-      "rating": 1381,
+      "rating": 1396,
       "country": "POL",
       "modelled": false
     },
@@ -1189,8 +1157,56 @@
       "div": "X:BEL",
       "team": "Gent",
       "elo": null,
-      "rating": 1375,
+      "rating": 1392,
       "country": "BEL",
+      "modelled": false
+    },
+    {
+      "div": "X:TUR",
+      "team": "Be\u015fikta\u015f",
+      "elo": null,
+      "rating": 1388,
+      "country": "TUR",
+      "modelled": false
+    },
+    {
+      "div": "X:HUN",
+      "team": "Ferencv\u00e1ros",
+      "elo": null,
+      "rating": 1386,
+      "country": "HUN",
+      "modelled": false
+    },
+    {
+      "div": "X:GRE",
+      "team": "Panathinaikos",
+      "elo": null,
+      "rating": 1386,
+      "country": "GRE",
+      "modelled": false
+    },
+    {
+      "div": "X:DEN",
+      "team": "FC Midtjylland",
+      "elo": null,
+      "rating": 1375,
+      "country": "DEN",
+      "modelled": false
+    },
+    {
+      "div": "X:POR",
+      "team": "Torreense",
+      "elo": null,
+      "rating": 1373,
+      "country": "POR",
+      "modelled": false
+    },
+    {
+      "div": "X:DEN",
+      "team": "Nordsj\u00e6lland",
+      "elo": null,
+      "rating": 1369,
+      "country": "DEN",
       "modelled": false
     },
     {
@@ -1202,27 +1218,19 @@
       "modelled": false
     },
     {
-      "div": "X:DEN",
-      "team": "FC Midtjylland",
-      "elo": null,
-      "rating": 1366,
-      "country": "DEN",
-      "modelled": false
-    },
-    {
-      "div": "X:CZE",
-      "team": "Jablonec",
-      "elo": null,
-      "rating": 1366,
-      "country": "CZE",
-      "modelled": false
-    },
-    {
       "div": "X:NOR",
       "team": "Viking",
       "elo": null,
       "rating": 1365,
       "country": "NOR",
+      "modelled": false
+    },
+    {
+      "div": "X:DEN",
+      "team": "AGF",
+      "elo": null,
+      "rating": 1364,
+      "country": "DEN",
       "modelled": false
     },
     {
@@ -1234,35 +1242,43 @@
       "modelled": false
     },
     {
+      "div": "X:SCO",
+      "team": "Celtic",
+      "elo": null,
+      "rating": 1359,
+      "country": "SCO",
+      "modelled": false
+    },
+    {
       "div": "X:GRE",
       "team": "OFI Crete",
       "elo": null,
-      "rating": 1359,
+      "rating": 1355,
       "country": "GRE",
       "modelled": false
     },
     {
-      "div": "X:DEN",
-      "team": "Nordsj\u00e6lland",
+      "div": "X:CZE",
+      "team": "Jablonec",
       "elo": null,
-      "rating": 1351,
-      "country": "DEN",
-      "modelled": false
-    },
-    {
-      "div": "X:DEN",
-      "team": "FC K\u00f8benhavn",
-      "elo": null,
-      "rating": 1351,
-      "country": "DEN",
+      "rating": 1354,
+      "country": "CZE",
       "modelled": false
     },
     {
       "div": "X:SUI",
       "team": "Lugano",
       "elo": null,
-      "rating": 1347,
+      "rating": 1351,
       "country": "SUI",
+      "modelled": false
+    },
+    {
+      "div": "X:NOR",
+      "team": "Brann",
+      "elo": null,
+      "rating": 1348,
+      "country": "NOR",
       "modelled": false
     },
     {
@@ -1274,6 +1290,14 @@
       "modelled": false
     },
     {
+      "div": "X:DEN",
+      "team": "FC K\u00f8benhavn",
+      "elo": null,
+      "rating": 1346,
+      "country": "DEN",
+      "modelled": false
+    },
+    {
       "div": "X:GRE",
       "team": "PAOK Thessaloniki",
       "elo": null,
@@ -1282,18 +1306,10 @@
       "modelled": false
     },
     {
-      "div": "X:DEN",
-      "team": "AGF",
-      "elo": null,
-      "rating": 1344,
-      "country": "DEN",
-      "modelled": false
-    },
-    {
       "div": "X:POL",
       "team": "Jagiellonia Bia\u0142ystok",
       "elo": null,
-      "rating": 1342,
+      "rating": 1341,
       "country": "POL",
       "modelled": false
     },
@@ -1322,14 +1338,6 @@
       "modelled": false
     },
     {
-      "div": "X:SCO",
-      "team": "Celtic",
-      "elo": null,
-      "rating": 1339,
-      "country": "SCO",
-      "modelled": false
-    },
-    {
       "div": "X:CZE",
       "team": "Sigma Olomouc",
       "elo": null,
@@ -1338,27 +1346,11 @@
       "modelled": false
     },
     {
-      "div": "X:CZE",
-      "team": "Sparta Prague",
+      "div": "X:AUT",
+      "team": "Salzburg",
       "elo": null,
-      "rating": 1331,
-      "country": "CZE",
-      "modelled": false
-    },
-    {
-      "div": "X:NOR",
-      "team": "Brann",
-      "elo": null,
-      "rating": 1328,
-      "country": "NOR",
-      "modelled": false
-    },
-    {
-      "div": "X:CRO",
-      "team": "Dinamo Zagreb",
-      "elo": null,
-      "rating": 1321,
-      "country": "CRO",
+      "rating": 1323,
+      "country": "AUT",
       "modelled": false
     },
     {
@@ -1370,27 +1362,43 @@
       "modelled": false
     },
     {
-      "div": "X:CYP",
-      "team": "Omonia Nicosia",
-      "elo": null,
-      "rating": 1311,
-      "country": "CYP",
-      "modelled": false
-    },
-    {
       "div": "X:SRB",
       "team": "FK Crvena Zvezda",
       "elo": null,
-      "rating": 1310,
+      "rating": 1320,
       "country": "SRB",
       "modelled": false
     },
     {
-      "div": "X:AUT",
-      "team": "Salzburg",
+      "div": "X:CYP",
+      "team": "Pafos FC",
+      "elo": null,
+      "rating": 1320,
+      "country": "CYP",
+      "modelled": false
+    },
+    {
+      "div": "X:CZE",
+      "team": "Sparta Prague",
+      "elo": null,
+      "rating": 1316,
+      "country": "CZE",
+      "modelled": false
+    },
+    {
+      "div": "X:CRO",
+      "team": "Dinamo Zagreb",
+      "elo": null,
+      "rating": 1314,
+      "country": "CRO",
+      "modelled": false
+    },
+    {
+      "div": "X:NOR",
+      "team": "Lillestr\u00f8m",
       "elo": null,
       "rating": 1309,
-      "country": "AUT",
+      "country": "NOR",
       "modelled": false
     },
     {
@@ -1402,11 +1410,11 @@
       "modelled": false
     },
     {
-      "div": "X:NOR",
-      "team": "Lillestr\u00f8m",
+      "div": "X:SVN",
+      "team": "NK Celje",
       "elo": null,
-      "rating": 1307,
-      "country": "NOR",
+      "rating": 1308,
+      "country": "SVN",
       "modelled": false
     },
     {
@@ -1418,14 +1426,6 @@
       "modelled": false
     },
     {
-      "div": "X:SVN",
-      "team": "NK Celje",
-      "elo": null,
-      "rating": 1305,
-      "country": "SVN",
-      "modelled": false
-    },
-    {
       "div": "X:SUI",
       "team": "Basel",
       "elo": null,
@@ -1434,19 +1434,19 @@
       "modelled": false
     },
     {
+      "div": "X:ROU",
+      "team": "Universitatea Craiova",
+      "elo": null,
+      "rating": 1301,
+      "country": "ROU",
+      "modelled": false
+    },
+    {
       "div": "X:AUT",
       "team": "LASK",
       "elo": null,
       "rating": 1300,
       "country": "AUT",
-      "modelled": false
-    },
-    {
-      "div": "X:CYP",
-      "team": "Pafos FC",
-      "elo": null,
-      "rating": 1300,
-      "country": "CYP",
       "modelled": false
     },
     {
@@ -1466,43 +1466,19 @@
       "modelled": false
     },
     {
-      "div": "X:SUI",
-      "team": "Thun",
+      "div": "X:CYP",
+      "team": "Omonia Nicosia",
       "elo": null,
-      "rating": 1292,
-      "country": "SUI",
+      "rating": 1291,
+      "country": "CYP",
       "modelled": false
     },
     {
       "div": "X:AUT",
       "team": "Sturm Graz",
       "elo": null,
-      "rating": 1289,
+      "rating": 1281,
       "country": "AUT",
-      "modelled": false
-    },
-    {
-      "div": "X:ROU",
-      "team": "Universitatea Craiova",
-      "elo": null,
-      "rating": 1285,
-      "country": "ROU",
-      "modelled": false
-    },
-    {
-      "div": "X:CRO",
-      "team": "Hajduk Split",
-      "elo": null,
-      "rating": 1284,
-      "country": "CRO",
-      "modelled": false
-    },
-    {
-      "div": "X:SWE",
-      "team": "Mj\u00e4llby",
-      "elo": null,
-      "rating": 1278,
-      "country": "SWE",
       "modelled": false
     },
     {
@@ -1522,6 +1498,14 @@
       "modelled": false
     },
     {
+      "div": "X:SUI",
+      "team": "Thun",
+      "elo": null,
+      "rating": 1274,
+      "country": "SUI",
+      "modelled": false
+    },
+    {
       "div": "X:BUL",
       "team": "Ludogorets Razgrad",
       "elo": null,
@@ -1533,8 +1517,16 @@
       "div": "X:BUL",
       "team": "Levski Sofia",
       "elo": null,
-      "rating": 1270,
+      "rating": 1268,
       "country": "BUL",
+      "modelled": false
+    },
+    {
+      "div": "X:CRO",
+      "team": "Hajduk Split",
+      "elo": null,
+      "rating": 1266,
+      "country": "CRO",
       "modelled": false
     },
     {
@@ -1542,6 +1534,22 @@
       "team": "Aberdeen",
       "elo": null,
       "rating": 1259,
+      "country": "SCO",
+      "modelled": false
+    },
+    {
+      "div": "X:SWE",
+      "team": "Mj\u00e4llby",
+      "elo": null,
+      "rating": 1258,
+      "country": "SWE",
+      "modelled": false
+    },
+    {
+      "div": "X:SCO",
+      "team": "Heart of Midlothian",
+      "elo": null,
+      "rating": 1257,
       "country": "SCO",
       "modelled": false
     },
@@ -1554,14 +1562,6 @@
       "modelled": false
     },
     {
-      "div": "X:ISR",
-      "team": "Hapoel Beer Sheva",
-      "elo": null,
-      "rating": 1252,
-      "country": "ISR",
-      "modelled": false
-    },
-    {
       "div": "X:AUT",
       "team": "Rapid Wien",
       "elo": null,
@@ -1570,11 +1570,11 @@
       "modelled": false
     },
     {
-      "div": "X:SCO",
-      "team": "Heart of Midlothian",
+      "div": "X:ISR",
+      "team": "Hapoel Beer Sheva",
       "elo": null,
-      "rating": 1246,
-      "country": "SCO",
+      "rating": 1247,
+      "country": "ISR",
       "modelled": false
     },
     {
@@ -1594,6 +1594,14 @@
       "modelled": false
     },
     {
+      "div": "X:BUL",
+      "team": "CSKA Sofia",
+      "elo": null,
+      "rating": 1217,
+      "country": "BUL",
+      "modelled": false
+    },
+    {
       "div": "X:SWE",
       "team": "H\u00e4cken",
       "elo": null,
@@ -1610,27 +1618,11 @@
       "modelled": false
     },
     {
-      "div": "X:BUL",
-      "team": "CSKA Sofia",
-      "elo": null,
-      "rating": 1197,
-      "country": "BUL",
-      "modelled": false
-    },
-    {
       "div": "X:SVK",
       "team": "Slovan Bratislava",
       "elo": null,
       "rating": 1190,
       "country": "SVK",
-      "modelled": false
-    },
-    {
-      "div": "X:BIH",
-      "team": "Borac Banja Luka",
-      "elo": null,
-      "rating": 1190,
-      "country": "BIH",
       "modelled": false
     },
     {
@@ -1650,14 +1642,6 @@
       "modelled": false
     },
     {
-      "div": "X:KAZ",
-      "team": "Kairat Almaty",
-      "elo": null,
-      "rating": 1182,
-      "country": "KAZ",
-      "modelled": false
-    },
-    {
       "div": "X:IRL",
       "team": "Shamrock Rovers",
       "elo": null,
@@ -1666,19 +1650,19 @@
       "modelled": false
     },
     {
-      "div": "X:FIN",
-      "team": "KuPS",
+      "div": "X:BIH",
+      "team": "Borac Banja Luka",
       "elo": null,
-      "rating": 1163,
-      "country": "FIN",
+      "rating": 1179,
+      "country": "BIH",
       "modelled": false
     },
     {
-      "div": "X:LVA",
-      "team": "Riga FC",
+      "div": "X:KAZ",
+      "team": "Kairat Almaty",
       "elo": null,
-      "rating": 1159,
-      "country": "LVA",
+      "rating": 1166,
+      "country": "KAZ",
       "modelled": false
     },
     {
@@ -1706,10 +1690,26 @@
       "modelled": false
     },
     {
+      "div": "X:LVA",
+      "team": "Riga FC",
+      "elo": null,
+      "rating": 1152,
+      "country": "LVA",
+      "modelled": false
+    },
+    {
+      "div": "X:FIN",
+      "team": "KuPS",
+      "elo": null,
+      "rating": 1143,
+      "country": "FIN",
+      "modelled": false
+    },
+    {
       "div": "X:ARM",
       "team": "Ararat Armenia",
       "elo": null,
-      "rating": 1148,
+      "rating": 1138,
       "country": "ARM",
       "modelled": false
     },
@@ -1717,7 +1717,7 @@
       "div": "X:ALB",
       "team": "Egnatia",
       "elo": null,
-      "rating": 1125,
+      "rating": 1137,
       "country": "ALB",
       "modelled": false
     },
@@ -1725,16 +1725,8 @@
       "div": "X:LTU",
       "team": "FK Kauno \u017dalgiris",
       "elo": null,
-      "rating": 1093,
+      "rating": 1081,
       "country": "LTU",
-      "modelled": false
-    },
-    {
-      "div": "X:GIB",
-      "team": "Lincoln Red Imps FC",
-      "elo": null,
-      "rating": 1088,
-      "country": "GIB",
       "modelled": false
     },
     {
@@ -1754,29 +1746,37 @@
       "modelled": false
     },
     {
-      "div": "X:GEO",
-      "team": "Iberia 1999",
+      "div": "X:GIB",
+      "team": "Lincoln Red Imps FC",
       "elo": null,
-      "rating": 1080,
-      "country": "GEO",
+      "rating": 1079,
+      "country": "GIB",
       "modelled": false
     },
     {
       "div": "X:AND",
       "team": "Inter Club d'Escaldes",
       "elo": null,
-      "rating": 1078,
+      "rating": 1072,
       "country": "AND",
+      "modelled": false
+    },
+    {
+      "div": "X:GEO",
+      "team": "Iberia 1999",
+      "elo": null,
+      "rating": 1070,
+      "country": "GEO",
       "modelled": false
     }
   ],
   "offsets": {
     "D1": -32.2,
     "E0": 0.0,
-    "F1": -48.1,
-    "I1": -31.6,
+    "F1": -48.7,
+    "I1": -30.7,
     "N1": -139.8,
     "P1": -109.0,
-    "SP1": -32.1
+    "SP1": -31.0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T22:54:39+00:00",
+  "generated": "2026-12-11T00:52:17+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -545,18 +545,6 @@
             "movement": 2
           },
           {
-            "team": "Como",
-            "league": "I1",
-            "played": 8,
-            "won": 5,
-            "drawn": 1,
-            "lost": 2,
-            "points": 15,
-            "position": 6,
-            "currentPosition": 4,
-            "movement": -2
-          },
-          {
             "team": "Arsenal",
             "league": "E0",
             "played": 8,
@@ -564,9 +552,21 @@
             "drawn": 2,
             "lost": 1,
             "points": 15,
-            "position": 7,
+            "position": 6,
             "currentPosition": 9,
-            "movement": 2
+            "movement": 3
+          },
+          {
+            "team": "Como",
+            "league": "I1",
+            "played": 8,
+            "won": 5,
+            "drawn": 1,
+            "lost": 2,
+            "points": 15,
+            "position": 7,
+            "currentPosition": 4,
+            "movement": -3
           },
           {
             "team": "Real Betis",
@@ -1480,7 +1480,7 @@
                 ],
                 "progression": {
                   "before": 0.368,
-                  "afterFirstLeg": 0.33
+                  "afterFirstLeg": 0.331
                 },
                 "legs": [
                   {
@@ -1614,7 +1614,7 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.175,
+                  "before": 0.176,
                   "afterFirstLeg": 0.193
                 },
                 "legs": [
@@ -1663,7 +1663,7 @@
                   "Liverpool"
                 ],
                 "progression": {
-                  "before": 0.506,
+                  "before": 0.505,
                   "afterFirstLeg": 0.837
                 },
                 "legs": [
