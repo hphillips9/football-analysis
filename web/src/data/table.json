@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:59:01+00:00",
+  "generated": "2026-12-12T23:32:47+00:00",
   "byCompetition": {
     "E0": {
       "name": "Premier League",
@@ -4916,7 +4916,7 @@
           "played": 34,
           "won": 8,
           "drawn": 9,
-          "lost": 17,
+          "lost": 18,
           "gf": 49.4,
           "ga": 75.0,
           "points": 32,
