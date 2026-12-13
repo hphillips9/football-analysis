@@ -118,7 +118,10 @@ MatchId,Date,HomeTeam,AwayTeam,HomeXG,AwayXG
 5803011,2026-12-06,Marseille,Nice,1.89,0.82
 5803019,2026-12-11,Auxerre,Toulouse,1.18,2.14
 5803024,2026-12-12,Paris Saint-Germain,Paris FC,3.03,1.06
-5803018,2026-12-12,Angers,Strasbourg,0.45,0.59
-5803020,2026-12-12,Brest,Troyes,1.37,1.69
-5803021,2026-12-12,Le Havre,Le Mans,1.22,0.81
-5803023,2026-12-12,Nice,Lens,1.13,1.91
+5803018,2026-12-12,Angers,Strasbourg,0.45,0.62
+5803020,2026-12-12,Brest,Troyes,1.49,1.69
+5803021,2026-12-12,Le Havre,Le Mans,1.03,0.95
+5803023,2026-12-12,Nice,Lens,1.28,2.04
+5803022,2026-12-13,Lorient,Lille,3.21,1.0
+5803025,2026-12-13,Rennes,Monaco,2.77,1.47
+5803026,2026-12-13,Lyon,Marseille,1.39,0.96
