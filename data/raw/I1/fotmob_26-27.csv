@@ -145,5 +145,7 @@ MatchId,Date,HomeTeam,AwayTeam,HomeXG,AwayXG
 5749782,2026-12-12,Como,Bologna,1.32,1.61
 5749785,2026-12-13,Lazio,Roma,2.14,1.75
 5749783,2026-12-13,Inter,Torino,2.81,1.11
-5749788,2026-12-13,Parma,Fiorentina,0.63,2.18
-5749787,2026-12-13,Napoli,Milan,1.56,0.68
+5749788,2026-12-13,Parma,Fiorentina,0.63,2.1
+5749787,2026-12-13,Napoli,Milan,1.4,0.69
+5749780,2026-12-14,Atalanta,Genoa,2.45,0.92
+5749784,2026-12-14,Juventus,Monza,1.34,0.16
