@@ -1,29 +1,30 @@
 Gameweek,Div,Date,Time,HomeTeam,AwayTeam
-16,I1,18/12/2026,17:30,Frosinone,Lazio
-14,D1,18/12/2026,19:30,Bayern München,Werder Bremen
-16,I1,18/12/2026,19:45,Lecce,Inter
-16,I1,19/12/2026,14:00,Sassuolo,Parma
-14,D1,19/12/2026,14:30,Augsburg,Paderborn
-14,D1,19/12/2026,14:30,Bayer Leverkusen,Eintracht Frankfurt
-14,D1,19/12/2026,14:30,Elversberg,Hamburger SV
-14,D1,19/12/2026,14:30,Mainz 05,1. FC Köln
-16,I1,19/12/2026,17:00,Milan,Como
-14,D1,19/12/2026,17:30,RB Leipzig,Borussia Dortmund
-16,I1,19/12/2026,19:45,Roma,Juventus
-16,I1,20/12/2026,11:30,Fiorentina,Bologna
-16,I1,20/12/2026,14:00,Torino,Cagliari
-16,I1,20/12/2026,14:00,Venezia,Monza
-14,D1,20/12/2026,14:30,Freiburg,VfB Stuttgart
-14,D1,20/12/2026,16:30,Union Berlin,Hoffenheim
-16,I1,20/12/2026,17:00,Genoa,Udinese
-14,D1,20/12/2026,18:30,Schalke 04,Borussia Mönchengladbach
-16,I1,20/12/2026,19:45,Atalanta,Napoli
-15,F1,02/01/2027,16:00,Brest,Marseille
-15,F1,02/01/2027,20:00,Lorient,Auxerre
-15,F1,02/01/2027,20:00,Monaco,Nice
-15,F1,02/01/2027,20:00,Toulouse,Angers
-15,F1,02/01/2027,20:00,Troyes,Rennes
-15,F1,03/01/2027,14:00,Le Mans,Lyon
-15,F1,03/01/2027,16:15,Lille,Strasbourg
-15,F1,03/01/2027,16:15,Paris FC,Le Havre
-15,F1,03/01/2027,19:45,Lens,Paris Saint-Germain
+16,E0,19/12/2026,12:30,Brentford,Newcastle United
+17,SP1,19/12/2026,13:00,Sevilla,Racing Santander
+16,E0,19/12/2026,15:00,Bournemouth,Coventry
+16,E0,19/12/2026,15:00,Leeds United,Fulham
+16,E0,19/12/2026,15:00,Manchester City,Hull City
+17,SP1,19/12/2026,15:15,Valencia,Espanyol
+16,E0,19/12/2026,17:30,Liverpool,Tottenham Hotspur
+17,SP1,19/12/2026,17:30,Osasuna,Villarreal
+15,P1,19/12/2026,18:00,Alverca,Gil Vicente
+17,SP1,19/12/2026,20:00,Barcelona,Real Sociedad
+15,P1,19/12/2026,20:30,Arouca,Casa Pia AC
+17,SP1,20/12/2026,13:00,Rayo Vallecano,Málaga
+16,E0,20/12/2026,14:00,Brighton and Hove Albion,Ipswich
+16,E0,20/12/2026,14:00,Nottingham Forest,Everton
+16,E0,20/12/2026,14:00,Sunderland,Crystal Palace
+17,SP1,20/12/2026,15:15,Celta Vigo,Atlético Madrid
+15,P1,20/12/2026,15:30,Nacional,Moreirense
+16,E0,20/12/2026,16:30,Arsenal,Manchester United
+17,SP1,20/12/2026,17:30,Deportivo Alavés,Elche
+17,SP1,20/12/2026,17:30,Getafe,Levante
+15,P1,20/12/2026,18:00,Estrela da Amadora,Marítimo
+17,SP1,20/12/2026,20:00,Deportivo A Coruña,Real Madrid
+15,P1,20/12/2026,20:30,Santa Clara,Vitória de Guimarães
+15,P1,21/12/2026,18:45,Rio Ave,Benfica
+17,SP1,21/12/2026,20:00,Athletic Club,Real Betis
+16,E0,21/12/2026,20:00,Chelsea,Aston Villa
+15,P1,21/12/2026,20:45,Famalicão,FC Porto
+15,P1,22/12/2026,18:45,Braga,Académico Viseu
+15,P1,22/12/2026,20:45,Sporting CP,Estoril

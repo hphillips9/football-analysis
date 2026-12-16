@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T04:14:24+00:00",
+  "generated": "2026-12-16T03:20:25+00:00",
   "byCompetition": {
     "E0": {
       "name": "Premier League",
@@ -1438,7 +1438,7 @@
           "played": 38,
           "won": 8,
           "drawn": 14,
-          "lost": 16,
+          "lost": 17,
           "gf": 42.5,
           "ga": 48.4,
           "points": 37,
@@ -2843,7 +2843,7 @@
           "lost": 19,
           "gf": 49.9,
           "ga": 64.8,
-          "points": 41,
+          "points": 40,
           "position": 14,
           "gd": -14.9,
           "currentPosition": 16,
@@ -4166,7 +4166,7 @@
         {
           "team": "Alverca",
           "played": 34,
-          "won": 12,
+          "won": 13,
           "drawn": 8,
           "lost": 13,
           "gf": 46.5,

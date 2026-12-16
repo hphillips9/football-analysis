@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-15T04:14:24+00:00",
+  "generated": "2026-12-16T03:20:25+00:00",
   "overall": {
     "asOf": "2026-12-14",
-    "totalBets": 1129,
+    "totalBets": 1158,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
     "settledBets": 1079,
-    "pendingBets": 50,
+    "pendingBets": 79,
     "wins": 582,
     "losses": 497,
     "hitRate": 53.9,
@@ -8740,13 +8740,13 @@
         "profit": 2.8
       },
       {
-        "div": "E0",
-        "gameweek": 5,
-        "date": "19/09/2026",
-        "match": "Tottenham Hotspur v Aston Villa",
+        "div": "P1",
+        "gameweek": 1,
+        "date": "08/08/2026",
+        "match": "Vit\u00f3ria de Guimar\u00e3es v Arouca",
         "pick": "A",
         "result": "A",
-        "pickProb": 41.3,
+        "pickProb": 36.4,
         "profit": 2.6
       }
     ],
@@ -8787,11 +8787,11 @@
     "E0": {
       "name": "Premier League",
       "asOf": "2026-12-14",
-      "totalBets": 150,
+      "totalBets": 160,
       "backfilledBets": 0,
       "backfilledGameweeks": null,
       "settledBets": 150,
-      "pendingBets": 0,
+      "pendingBets": 10,
       "wins": 71,
       "losses": 79,
       "hitRate": 47.3,
@@ -8990,6 +8990,16 @@
           "profit": 3.8,
           "cumulativeProfit": -12.8,
           "status": "complete"
+        },
+        {
+          "gameweek": 16,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
@@ -10288,14 +10298,14 @@
     "SP1": {
       "name": "La Liga",
       "asOf": "2026-12-14",
-      "totalBets": 162,
+      "totalBets": 172,
       "backfilledBets": 70,
       "backfilledGameweeks": [
         1,
         7
       ],
       "settledBets": 161,
-      "pendingBets": 1,
+      "pendingBets": 11,
       "wins": 84,
       "losses": 77,
       "hitRate": 52.2,
@@ -10504,6 +10514,16 @@
           "profit": -4.68,
           "cumulativeProfit": -17.92,
           "status": "complete"
+        },
+        {
+          "gameweek": 17,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
@@ -15946,14 +15966,14 @@
     "P1": {
       "name": "Primeira Liga",
       "asOf": "2026-12-14",
-      "totalBets": 126,
+      "totalBets": 135,
       "backfilledBets": 90,
       "backfilledGameweeks": [
         1,
         10
       ],
       "settledBets": 125,
-      "pendingBets": 1,
+      "pendingBets": 10,
       "wins": 70,
       "losses": 55,
       "hitRate": 56.0,
@@ -16142,6 +16162,16 @@
           "profit": -2.96,
           "cumulativeProfit": -5.27,
           "status": "complete"
+        },
+        {
+          "gameweek": 15,
+          "bets": 9,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
