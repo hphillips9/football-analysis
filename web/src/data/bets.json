@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T14:44:57+00:00",
+  "generated": "2026-12-18T14:31:21+00:00",
   "bets": [
     {
       "div": "E0",
@@ -18399,24 +18399,6 @@
     },
     {
       "div": "N1",
-      "gameweek": 15,
-      "date": "06/12/2026",
-      "time": "15:45",
-      "kickoff": "2026-12-06T15:45:00",
-      "home": "ADO Den Haag",
-      "away": "Excelsior",
-      "prediction": "H",
-      "homeProb": 42.1,
-      "drawProb": 25.5,
-      "awayProb": 32.4,
-      "result": null,
-      "profit": null,
-      "won": null,
-      "settled": false,
-      "backfilled": false
-    },
-    {
-      "div": "N1",
       "gameweek": 16,
       "date": "12/12/2026",
       "time": "15:30",
@@ -18557,6 +18539,24 @@
       "profit": 0.29,
       "won": true,
       "settled": true,
+      "backfilled": false
+    },
+    {
+      "div": "N1",
+      "gameweek": 15,
+      "date": "05/02/2027",
+      "time": "20:00",
+      "kickoff": "2027-02-05T20:00:00",
+      "home": "ADO Den Haag",
+      "away": "Excelsior",
+      "prediction": "H",
+      "homeProb": 42.1,
+      "drawProb": 25.5,
+      "awayProb": 32.4,
+      "result": null,
+      "profit": null,
+      "won": null,
+      "settled": false,
       "backfilled": false
     },
     {
