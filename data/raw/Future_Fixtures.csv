@@ -1,30 +1,40 @@
 Gameweek,Div,Date,Time,HomeTeam,AwayTeam
-16,E0,19/12/2026,12:30,Brentford,Newcastle United
-17,SP1,19/12/2026,13:00,Sevilla,Racing Santander
-16,E0,19/12/2026,15:00,Bournemouth,Coventry
-16,E0,19/12/2026,15:00,Leeds United,Fulham
-16,E0,19/12/2026,15:00,Manchester City,Hull City
-17,SP1,19/12/2026,15:15,Valencia,Espanyol
-16,E0,19/12/2026,17:30,Liverpool,Tottenham Hotspur
-17,SP1,19/12/2026,17:30,Osasuna,Villarreal
-15,P1,19/12/2026,18:00,Alverca,Gil Vicente
-17,SP1,19/12/2026,20:00,Barcelona,Real Sociedad
-15,P1,19/12/2026,20:30,Arouca,Casa Pia AC
-17,SP1,20/12/2026,13:00,Rayo Vallecano,Málaga
-16,E0,20/12/2026,14:00,Brighton and Hove Albion,Ipswich
-16,E0,20/12/2026,14:00,Nottingham Forest,Everton
-16,E0,20/12/2026,14:00,Sunderland,Crystal Palace
-17,SP1,20/12/2026,15:15,Celta Vigo,Atlético Madrid
-15,P1,20/12/2026,15:30,Nacional,Moreirense
-16,E0,20/12/2026,16:30,Arsenal,Manchester United
-17,SP1,20/12/2026,17:30,Deportivo Alavés,Elche
-17,SP1,20/12/2026,17:30,Getafe,Levante
-15,P1,20/12/2026,18:00,Estrela da Amadora,Marítimo
-17,SP1,20/12/2026,20:00,Deportivo A Coruña,Real Madrid
-15,P1,20/12/2026,20:30,Santa Clara,Vitória de Guimarães
-15,P1,21/12/2026,18:45,Rio Ave,Benfica
-17,SP1,21/12/2026,20:00,Athletic Club,Real Betis
-16,E0,21/12/2026,20:00,Chelsea,Aston Villa
-15,P1,21/12/2026,20:45,Famalicão,FC Porto
-15,P1,22/12/2026,18:45,Braga,Académico Viseu
-15,P1,22/12/2026,20:45,Sporting CP,Estoril
+17,E0,26/12/2026,12:30,Aston Villa,Leeds United
+17,E0,26/12/2026,15:00,Everton,Sunderland
+17,E0,26/12/2026,15:00,Fulham,Brighton and Hove Albion
+17,E0,26/12/2026,15:00,Ipswich,Brentford
+17,E0,26/12/2026,15:00,Tottenham Hotspur,Bournemouth
+17,E0,26/12/2026,17:30,Hull City,Liverpool
+17,E0,26/12/2026,20:00,Newcastle United,Manchester City
+17,E0,27/12/2026,14:00,Coventry,Chelsea
+17,E0,27/12/2026,16:30,Manchester United,Nottingham Forest
+17,E0,27/12/2026,19:00,Crystal Palace,Arsenal
+17,I1,02/01/2027,11:30,Cagliari,Genoa
+18,SP1,02/01/2027,13:00,Rayo Vallecano,Atlético Madrid
+17,I1,02/01/2027,14:00,Fiorentina,Lazio
+17,I1,02/01/2027,14:00,Torino,Venezia
+18,SP1,02/01/2027,15:15,Levante,Valencia
+17,I1,02/01/2027,17:00,Roma,Frosinone
+18,SP1,02/01/2027,17:30,Real Sociedad,Osasuna
+17,I1,02/01/2027,19:45,Monza,Milan
+18,SP1,02/01/2027,20:00,Espanyol,Barcelona
+17,I1,03/01/2027,11:30,Inter,Sassuolo
+18,SP1,03/01/2027,13:00,Villarreal,Sevilla
+17,I1,03/01/2027,14:00,Como,Lecce
+17,I1,03/01/2027,14:00,Udinese,Atalanta
+18,SP1,03/01/2027,15:15,Real Madrid,Getafe
+17,I1,03/01/2027,17:00,Parma,Napoli
+18,SP1,03/01/2027,17:30,Málaga,Elche
+18,SP1,03/01/2027,17:30,Racing Santander,Athletic Club
+17,I1,03/01/2027,19:45,Bologna,Juventus
+18,SP1,03/01/2027,20:00,Celta Vigo,Deportivo A Coruña
+18,SP1,04/01/2027,20:00,Real Betis,Deportivo Alavés
+15,D1,08/01/2027,19:30,Borussia Dortmund,Mainz 05
+15,D1,09/01/2027,14:30,1. FC Köln,Freiburg
+15,D1,09/01/2027,14:30,Eintracht Frankfurt,Schalke 04
+15,D1,09/01/2027,14:30,Hoffenheim,Elversberg
+15,D1,09/01/2027,14:30,Paderborn,RB Leipzig
+15,D1,09/01/2027,14:30,VfB Stuttgart,Augsburg
+15,D1,09/01/2027,17:30,Borussia Mönchengladbach,Bayern München
+15,D1,10/01/2027,14:30,Werder Bremen,Union Berlin
+15,D1,10/01/2027,16:30,Hamburger SV,Bayer Leverkusen
