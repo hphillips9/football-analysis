@@ -1,28 +1,28 @@
 {
-  "generated": "2026-12-22T15:26:53+00:00",
+  "generated": "2026-12-23T15:20:58+00:00",
   "competitions": {
     "E0": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 10,
+      "predicted": 0,
       "error": null
     },
     "SP1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 10,
+      "predicted": 0,
       "error": null
     },
     "D1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 9,
+      "predicted": 0,
       "error": null
     },
     "I1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 10,
+      "predicted": 0,
       "error": null
     },
     "F1": {
