@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T15:20:58+00:00",
+  "generated": "2026-12-24T15:13:16+00:00",
   "teams": [
     {
       "div": "E0",
@@ -788,16 +788,16 @@
     {
       "div": "P1",
       "team": "Sporting CP",
-      "elo": 1792,
-      "rating": 1621,
+      "elo": 1794,
+      "rating": 1622,
       "country": "POR",
       "modelled": true
     },
     {
       "div": "P1",
       "team": "Braga",
-      "elo": 1601,
-      "rating": 1429,
+      "elo": 1609,
+      "rating": 1437,
       "country": "POR",
       "modelled": true
     },
@@ -836,8 +836,8 @@
     {
       "div": "P1",
       "team": "Acad\u00e9mico Viseu",
-      "elo": 1518,
-      "rating": 1346,
+      "elo": 1510,
+      "rating": 1338,
       "country": "POR",
       "modelled": true
     },
@@ -900,8 +900,8 @@
     {
       "div": "P1",
       "team": "Estoril",
-      "elo": 1387,
-      "rating": 1215,
+      "elo": 1385,
+      "rating": 1214,
       "country": "POR",
       "modelled": true
     },

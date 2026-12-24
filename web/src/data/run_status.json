@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T15:20:58+00:00",
+  "generated": "2026-12-24T15:13:16+00:00",
   "competitions": {
     "E0": {
       "results": "ok",
@@ -34,7 +34,7 @@
     "P1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 0,
+      "predicted": 10,
       "error": null
     },
     "N1": {

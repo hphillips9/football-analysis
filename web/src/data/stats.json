@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-23T15:20:58+00:00",
+  "generated": "2026-12-24T15:13:16+00:00",
   "overall": {
-    "asOf": "2026-12-21",
-    "totalBets": 1197,
+    "asOf": "2026-12-22",
+    "totalBets": 1207,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
-    "settledBets": 1125,
-    "pendingBets": 72,
-    "wins": 610,
+    "settledBets": 1127,
+    "pendingBets": 80,
+    "wins": 612,
     "losses": 515,
-    "hitRate": 54.2,
-    "baselineHitRate": 43.6,
-    "edge": 10.7,
-    "logLoss": 0.979,
-    "pricedBets": 1125,
-    "profit": -58.85,
-    "staked": 1125.0,
+    "hitRate": 54.3,
+    "baselineHitRate": 43.7,
+    "edge": 10.6,
+    "logLoss": 0.978,
+    "pricedBets": 1127,
+    "profit": -58.31,
+    "staked": 1127.0,
     "roi": -5.2,
     "calibration": [
       {
@@ -41,9 +41,9 @@
       },
       {
         "label": "50-55%",
-        "bets": 179,
+        "bets": 180,
         "avgProb": 52.6,
-        "hitRate": 48.6
+        "hitRate": 48.9
       },
       {
         "label": "55-60%",
@@ -53,19 +53,19 @@
       },
       {
         "label": "60-100%",
-        "bets": 320,
+        "bets": 321,
         "avgProb": 67.3,
-        "hitRate": 71.2
+        "hitRate": 71.3
       }
     ],
     "byPick": [
       {
         "pick": "H",
         "label": "Home",
-        "bets": 730,
-        "hits": 395,
-        "hitRate": 54.1,
-        "profit": -58.67
+        "bets": 732,
+        "hits": 397,
+        "hitRate": 54.2,
+        "profit": -58.13
       },
       {
         "pick": "D",
@@ -9084,6 +9084,22 @@
         "match": "Famalic\u00e3o v FC Porto",
         "profit": 0.4,
         "cumulative": -58.85
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-22T18:45:00",
+        "gameweek": 15,
+        "match": "Braga v Acad\u00e9mico Viseu",
+        "profit": 0.4,
+        "cumulative": -58.45
+      },
+      {
+        "div": "P1",
+        "kickoff": "2026-12-22T20:45:00",
+        "gameweek": 15,
+        "match": "Sporting CP v Estoril",
+        "profit": 0.14,
+        "cumulative": -58.31
       }
     ],
     "bestBets": [
@@ -9108,13 +9124,13 @@
         "profit": 2.8
       },
       {
-        "div": "P1",
-        "gameweek": 1,
-        "date": "08/08/2026",
-        "match": "Vit\u00f3ria de Guimar\u00e3es v Arouca",
+        "div": "E0",
+        "gameweek": 5,
+        "date": "19/09/2026",
+        "match": "Tottenham Hotspur v Aston Villa",
         "pick": "A",
         "result": "A",
-        "pickProb": 36.4,
+        "pickProb": 41.3,
         "profit": 2.6
       }
     ],
@@ -16685,25 +16701,25 @@
     },
     "P1": {
       "name": "Primeira Liga",
-      "asOf": "2026-12-21",
-      "totalBets": 135,
+      "asOf": "2026-12-22",
+      "totalBets": 145,
       "backfilledBets": 90,
       "backfilledGameweeks": [
         1,
         10
       ],
-      "settledBets": 132,
-      "pendingBets": 3,
-      "wins": 72,
+      "settledBets": 134,
+      "pendingBets": 11,
+      "wins": 74,
       "losses": 60,
-      "hitRate": 54.5,
-      "baselineHitRate": 38.6,
-      "edge": 15.9,
-      "logLoss": 0.929,
-      "pricedBets": 132,
-      "profit": -9.78,
-      "staked": 132.0,
-      "roi": -7.4,
+      "hitRate": 55.2,
+      "baselineHitRate": 39.6,
+      "edge": 15.7,
+      "logLoss": 0.922,
+      "pricedBets": 134,
+      "profit": -9.24,
+      "staked": 134.0,
+      "roi": -6.9,
       "calibration": [
         {
           "label": "0-40%",
@@ -16725,9 +16741,9 @@
         },
         {
           "label": "50-55%",
-          "bets": 21,
+          "bets": 22,
           "avgProb": 52.7,
-          "hitRate": 47.6
+          "hitRate": 50.0
         },
         {
           "label": "55-60%",
@@ -16737,9 +16753,9 @@
         },
         {
           "label": "60-100%",
-          "bets": 45,
-          "avgProb": 69.4,
-          "hitRate": 80.0
+          "bets": 46,
+          "avgProb": 69.5,
+          "hitRate": 80.4
         }
       ],
       "byGameweek": [
@@ -16886,22 +16902,32 @@
         {
           "gameweek": 15,
           "bets": 9,
-          "settled": 7,
-          "hits": 2,
-          "hitRate": 28.6,
-          "profit": -4.51,
-          "cumulativeProfit": -9.78,
-          "status": "partial"
+          "settled": 9,
+          "hits": 4,
+          "hitRate": 44.4,
+          "profit": -3.97,
+          "cumulativeProfit": -9.24,
+          "status": "complete"
+        },
+        {
+          "gameweek": 16,
+          "bets": 10,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [
         {
           "pick": "H",
           "label": "Home",
-          "bets": 87,
-          "hits": 45,
-          "hitRate": 51.7,
-          "profit": -9.02
+          "bets": 89,
+          "hits": 47,
+          "hitRate": 52.8,
+          "profit": -8.48
         },
         {
           "pick": "D",
@@ -17976,6 +18002,22 @@
           "match": "Famalic\u00e3o v FC Porto",
           "profit": 0.4,
           "cumulative": -9.78
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-22T18:45:00",
+          "gameweek": 15,
+          "match": "Braga v Acad\u00e9mico Viseu",
+          "profit": 0.4,
+          "cumulative": -9.38
+        },
+        {
+          "div": "P1",
+          "kickoff": "2026-12-22T20:45:00",
+          "gameweek": 15,
+          "match": "Sporting CP v Estoril",
+          "profit": 0.14,
+          "cumulative": -9.24
         }
       ],
       "bestBets": [
