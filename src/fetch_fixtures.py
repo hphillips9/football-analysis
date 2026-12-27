@@ -257,6 +257,24 @@ def select_next_round(upcoming, min_round_size=MIN_ROUND_SIZE):
     return selected
 
 
+def _following_round_start(upcoming, min_round_size=MIN_ROUND_SIZE):
+    """
+    When the next round still to predict gets going, or None if there
+    isn't a full one: a day before the kick-off that makes it a full-ish
+    round, so a few of its games brought forward don't count as its start.
+    """
+
+    sizes = upcoming["Gameweek"].value_counts()
+    rounds = sizes[sizes >= min_round_size].index
+
+    if rounds.empty:
+        return None
+
+    kickoffs = upcoming.loc[upcoming["Gameweek"] == rounds.min(), "Kickoff"].sort_values()
+
+    return kickoffs.iloc[min_round_size - 1] - pd.Timedelta(days=1)
+
+
 def next_round(fixtures, bets_path=BETS_PATH, on_file=None, source=None,
                min_round_size=MIN_ROUND_SIZE):
     """
@@ -305,6 +323,16 @@ def next_round(fixtures, bets_path=BETS_PATH, on_file=None, source=None,
         & (gameweek >= latest)
     ]
 
+    upcoming = fixtures[fixtures["Status"].isin(UPCOMING_STATUSES)]
+    upcoming = upcoming[~_already_bet(upcoming, bets_path)]
+
+    # Nor does a game from the latest round itself, once it's rearranged
+    # to after the following round starts: waiting for it would miss
+    # every round in between.
+    following = _following_round_start(upcoming, min_round_size)
+    if following is not None:
+        in_progress = in_progress[in_progress["Kickoff"] < following]
+
     if not in_progress.empty:
         rounds = ", ".join(f"GW{gw:g}" for gw in sorted(gameweek[in_progress.index].unique()))
         print(
@@ -312,9 +340,6 @@ def next_round(fixtures, bets_path=BETS_PATH, on_file=None, source=None,
             f"played - waiting before predicting the next round."
         )
         return None
-
-    upcoming = fixtures[fixtures["Status"].isin(UPCOMING_STATUSES)]
-    upcoming = upcoming[~_already_bet(upcoming, bets_path)]
 
     if upcoming.empty:
         print(f"{div}: every upcoming fixture already has a bet - nothing to predict.")

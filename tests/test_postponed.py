@@ -102,6 +102,40 @@ def test_rearranged_straggler_does_not_block_the_next_round():
     assert set(upcoming["Gameweek"]) == {13}
 
 
+def test_game_rearranged_out_of_the_latest_round_does_not_block_the_next():
+
+    # Eredivisie, Dec 2026: Twente v Sparta (GW16, the latest round bet on)
+    # moved to February, and GW17 went by without predictions
+    fixtures = pd.DataFrame(
+        [_fixture(16, "TIMED", "2027-02-05 17:45", "Twente", "Sparta")]
+        + [_fixture(16, "FINISHED", "2026-12-12 15:00", f"H{i}", f"A{i}") for i in range(5)]
+        + [_fixture(17, "TIMED", "2026-12-19 15:00", f"A{i}", f"H{i}") for i in range(5)]
+    )
+    bets = [_bet(16, "2027-02-05 17:45", "Twente", "Sparta")] + [
+        _bet(16, "2026-12-12 15:00", f"H{i}", f"A{i}", result="H") for i in range(5)
+    ]
+
+    upcoming, _ = _with_bets(bets, lambda p: fetch_fixtures.next_round(fixtures, p, on_file=99))
+
+    assert upcoming is not None
+    assert set(upcoming["Gameweek"]) == {17}
+
+
+def test_following_round_game_brought_forward_does_not_unblock_it():
+
+    # One GW13 game is played before GW12's last: GW13 still waits
+    fixtures = pd.DataFrame(
+        [_fixture(12, "TIMED", "2026-11-30 20:00", f"H{i}", f"A{i}") for i in range(5)]
+        + [_fixture(13, "TIMED", "2026-11-29 15:00", "Early", "Game")]
+        + [_fixture(13, "TIMED", "2026-12-05 15:00", f"A{i}", f"H{i}") for i in range(5)]
+    )
+    bets = [_bet(12, "2026-11-30 20:00", f"H{i}", f"A{i}") for i in range(5)]
+
+    upcoming, _ = _with_bets(bets, lambda p: fetch_fixtures.next_round(fixtures, p, on_file=99))
+
+    assert upcoming is None
+
+
 def test_unfinished_latest_round_still_blocks():
 
     fixtures = pd.DataFrame(
