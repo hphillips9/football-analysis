@@ -17,7 +17,9 @@ sys.path.insert(0, str(ROOT / "src"))
 import export_web
 from export_web import (
     _bracket_order,
+    _rank_group,
     _rank_league_phase,
+    build_cup_history,
     build_knockouts,
     build_league_phase,
     build_stats,
@@ -135,6 +137,65 @@ def test_knockouts_aggregate_extra_time_and_last_season_fallback():
 
     final = ko["rounds"][1]["ties"][0]
     assert final["legs"][0]["leg"] is None and final["decidedBy"] == "90 minutes"
+
+
+def test_group_ranking_uses_matches_between_level_clubs_first():
+
+    # A and B finish level on 7; B has the far better goal difference but
+    # A won their meeting. C and D trail
+    group = pd.DataFrame([
+        _cup_row("GROUP", np.nan, "2023-09-19", "A", "B", 1, 0),
+        _cup_row("GROUP", np.nan, "2023-10-03", "A", "C", 1, 1),
+        _cup_row("GROUP", np.nan, "2023-10-24", "A", "D", 1, 0),
+        _cup_row("GROUP", np.nan, "2023-11-07", "B", "C", 6, 0),
+        _cup_row("GROUP", np.nan, "2023-11-28", "B", "D", 6, 0),
+        _cup_row("GROUP", np.nan, "2023-12-12", "D", "B", 1, 1),
+        _cup_row("GROUP", np.nan, "2023-12-13", "C", "D", 0, 1),
+    ])
+
+    table = _rank_group(group)
+
+    assert [r["team"] for r in table] == ["A", "B", "D", "C"]
+    assert table[0]["points"] == table[1]["points"] == 7 and table[1]["gd"] > table[0]["gd"]
+    assert [r["position"] for r in table] == [1, 2, 3, 4]
+
+
+def test_cup_history_skips_seasons_the_model_cant_predict():
+
+    rows = [
+        {**_cup_row("GROUP", np.nan, "2023-09-19", "A", "B", 2, 0), "Season": season, "Round": "MD1", "MatchId": f"{season}g"}
+        for season in ("22-23", "23-24")
+    ] + [
+        {**_cup_row("FINAL", np.nan, "2024-06-01", "A", "B", 0, 1, winner="B"), "Season": season, "MatchId": f"{season}f"}
+        for season in ("22-23", "23-24", "24-25")
+    ]
+    matches = pd.DataFrame(rows)
+
+    class Progression:
+        def __init__(self): self.rows = matches
+        def model(self, season): return None if season == "22-23" else "model"
+        def tie(self, stage, legs): return None
+        def score(self): return None
+
+    saved = export_web.leg_probabilities
+    export_web.leg_probabilities = lambda model, legs: np.tile([0.5, 0.3, 0.2], (len(legs), 1))
+    groups = ROOT / "tests" / "_groups_tmp.csv"
+    groups.write_text("Season,Group,Team\n23-24,A,A\n23-24,A,B\n", encoding="utf-8")
+    try:
+        history = build_cup_history("CL", matches, "24-25", Progression(), groups)
+    finally:
+        export_web.leg_probabilities = saved
+        groups.unlink()
+
+    # 22-23 has nothing before it to learn from; 24-25 is the current season
+    assert [s["season"] for s in history] == ["23-24"]
+
+    past = history[0]
+    assert past["champion"] == "B" and past["matches"] == 2
+    assert past["right"] == 1 and past["homeWins"] == 1      # home pick: right, then wrong
+    assert past["leaguePhase"] is None and past["groups"][0]["name"] == "A"
+    assert past["phaseMatches"][0]["prediction"]["homeProb"] == 50.0
+    assert past["rounds"][0]["ties"][0]["legs"][0]["prediction"]["pick"] == "H"
 
 
 def test_league_phase_projects_remaining_fixtures():

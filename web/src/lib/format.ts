@@ -38,6 +38,12 @@ export function gameweekSpan([first, last]: readonly [number, number]): string {
 
 export const resultName: Record<Outcome, string> = { H: "Home", D: "Draw", A: "Away" };
 
+/** "24-25" as "2024/25". */
+export const seasonName = (season: string): string => `20${season.slice(0, 2)}/${season.slice(3)}`;
+
+/** "24-25" as "2024-25", for a page's address. */
+export const seasonSlug = (season: string): string => `20${season}`;
+
 // ============================================================
 // DATES
 // ============================================================

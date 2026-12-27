@@ -208,7 +208,8 @@ An [Astro](https://astro.build/) static site with React islands in
 - Per league (`/e0/`, `/sp1/`, …): **Fixtures**, **Results** (`gameweeks/`),
   **Table**, **Record** (`track-record/`), **Ratings**
 - Per cup (`kind: "cup"` in `leagues.json`, e.g. `/cl/`): **Fixtures**,
-  **League phase** (table so far + projected, from `cups.json`), **Knockouts**
+  **League phase** (table so far + projected, from `cups.json`), **Past seasons**
+  (22-23 on, with walk-forward picks, from `cup_history.json`), **Knockouts**
   (the bracket; last season's until this season's draw), **Record** (hit rate
   and log loss; profit only once bets are priced). A cup's rounds are numbered
   like gameweeks: matchdays 1-8, then one number per knockout leg (9-17)
