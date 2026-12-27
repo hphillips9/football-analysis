@@ -25,6 +25,9 @@ Reads data/processed/all_matches.csv, data/raw/Bets.csv and produces:
                                      tie's progression probability and its
                                      walk-forward Brier score, P6-02), as
                                      {byCompetition: {CL: ...}}
+    web/src/data/cup_history.json  - each cup's past seasons the live model
+                                     trains on: tables, knockout ties and every
+                                     match, with walk-forward model picks
 
 Every competition in competitions.ENABLED is exported, and each
 prediction, bet and rating carries its ``div``. The model behind the
@@ -94,6 +97,9 @@ CUP_ROUND_START = {"KO_PLAYOFF": 9, "R16": 11, "QF": 13, "SF": 15, "FINAL": 17}
 
 # League-phase places: 1-8 go to the round of 16, 9-24 to the play-off
 LEAGUE_PHASE_ZONES = {"direct": 8, "playoff": 24}
+
+# Which group each club was in, 22-23 and 23-24 (Season, Group, Team)
+CUP_GROUPS_PATH = ROOT / "data" / "reference" / "cl_groups.csv"
 
 
 # ============================================================
@@ -1070,14 +1076,11 @@ def build_knockouts(div, cup_matches, fixtures, bets, season, progression=None):
     }
 
 
-def build_cup(div, cup_matches, bets, season, trained, domestic, rows=None):
-    """cups.json's entry for one cup. ``rows``: build_history's feature
-    rows behind ``trained``, for the ties' progression probabilities."""
+def build_cup(div, cup_matches, bets, season, trained, domestic, progression=None):
+    """cups.json's entry for one cup. ``progression``: its TieProgression,
+    for the ties' chances of going through."""
 
     fixtures = cup_fixture_list(div, season)
-    progression = (
-        TieProgression(div, rows, trained, cup_matches) if rows is not None else None
-    )
 
     return {
         "name": competitions.get(div)["name"],
@@ -1085,6 +1088,165 @@ def build_cup(div, cup_matches, bets, season, trained, domestic, rows=None):
         "leaguePhase": build_league_phase(div, cup_matches, fixtures, season, trained, domestic),
         "knockouts": build_knockouts(div, cup_matches, fixtures, bets, season, progression),
     }
+
+
+# ============================================================
+# CUPS: PAST SEASONS
+# ============================================================
+
+def _standings_rows(matches):
+    """{team: row} from played matches, with the away tallies UEFA's tie-breaks use."""
+
+    teams = sorted(set(matches["HomeTeam"]) | set(matches["AwayTeam"]))
+    rows = {team: {**_blank_row(team), "awayGf": 0, "awayWon": 0} for team in teams}
+
+    for match in matches.itertuples():
+        _award(rows, match.HomeTeam, match.AwayTeam, match.FTR, int(match.FTHG), int(match.FTAG))
+        rows[match.AwayTeam]["awayGf"] += int(match.FTAG)
+        rows[match.AwayTeam]["awayWon"] += int(match.FTR == "A")
+
+    return rows
+
+
+def _rank_group(matches):
+    """
+    A four-club group's table in UEFA's order (up to 23-24): points,
+    then the level clubs' matches against each other (points, goal
+    difference, goals; applied again to any still level), then overall.
+    """
+
+    rows = _standings_rows(matches)
+
+    def split(teams, key):
+        """``teams`` in runs of equal ``key``, best first."""
+        values = sorted({key(t) for t in teams}, reverse=True)
+        return [[t for t in teams if key(t) == value] for value in values]
+
+    def order(teams):
+        if len(teams) == 1:
+            return teams
+
+        between = matches[matches["HomeTeam"].isin(teams) & matches["AwayTeam"].isin(teams)]
+        mini = _standings_rows(between)
+        runs = split(teams, lambda t: (
+            mini[t]["points"], mini[t]["gf"] - mini[t]["ga"], mini[t]["gf"],
+        ))
+        if len(runs) > 1:
+            return [team for run in runs for team in order(run)]
+
+        return [row["team"] for row in _rank_league_phase([dict(rows[t]) for t in teams])]
+
+    ranked = [team for run in split(list(rows), lambda t: rows[t]["points"]) for team in order(run)]
+    table = {row["team"]: row for row in _rank_league_phase([dict(r) for r in rows.values()])}
+
+    return [{**table[team], "position": i} for i, team in enumerate(ranked, start=1)]
+
+
+def _walk_forward_picks(cup_rows, model):
+    """
+    ``model``'s pick for each of ``cup_rows`` (build_history rows), in the
+    columns build_knockouts reads bets from.
+    """
+
+    probabilities = leg_probabilities(model, cup_rows) * 100
+
+    return pd.DataFrame({
+        "MatchId": cup_rows["MatchId"].astype(str).to_numpy(),
+        "PredictedResult": np.array(["H", "D", "A"])[probabilities.argmax(axis=1)],
+        **{column: probabilities[:, i].round(1) for i, column in enumerate(PROB_COLS)},
+    })
+
+
+def build_cup_history(div, cup_matches, season, progression, groups_path=CUP_GROUPS_PATH):
+    """
+    cup_history.json's entry for one cup: every season before ``season``
+    the model can be tested on, latest first, with its table(s), knockout
+    ties and matches.
+
+    The picks are walk-forward: what the model would have said trained
+    only on the seasons before each one. The first season on record has
+    none before it to learn from, so it's left out.
+    """
+
+    cup = cup_matches[cup_matches["Div"] == div]
+    groups = pd.read_csv(groups_path)
+    out = []
+
+    for past in sorted((s for s in cup["Season"].unique() if s < season), reverse=True):
+
+        model = progression.model(past)
+        if model is None:
+            continue
+
+        played = cup[cup["Season"] == past].sort_values(["MatchDateTime", "MatchId"])
+        rows = progression.rows
+        picks = _walk_forward_picks(
+            rows[(rows["Div"] == div) & (rows["Season"] == past)], model
+        )
+        by_match = {
+            pick.MatchId: {
+                "pick": pick.PredictedResult,
+                "homeProb": pick.HomeProb, "drawProb": pick.DrawProb, "awayProb": pick.AwayProb,
+            }
+            for pick in picks.itertuples()
+        }
+
+        league_of = {}
+        for side in ("Home", "Away"):
+            league_of.update(zip(played[f"{side}Team"], played[f"{side}League"]))
+
+        def with_league(table):
+            return [{**row, "league": league_of.get(row["team"])} for row in table]
+
+        phase = played[played["Stage"].isin(["GROUP", "LEAGUE_PHASE"])]
+        league_phase, group_tables = None, None
+
+        if (phase["Stage"] == "LEAGUE_PHASE").any():
+            league_phase = {
+                "zones": LEAGUE_PHASE_ZONES,
+                "table": with_league(_rank_league_phase(list(_standings_rows(phase).values()))),
+            }
+        elif len(phase):
+            group_of = groups[groups["Season"] == past].set_index("Team")["Group"].to_dict()
+            letters = phase["HomeTeam"].map(group_of)
+            if letters.isna().any():
+                missing = sorted(phase.loc[letters.isna(), "HomeTeam"].unique())
+                raise ValueError(f"No group for {missing} in {past}; add to {groups_path.name}")
+            group_tables = [
+                {"name": letter, "table": with_league(_rank_group(phase[letters == letter]))}
+                for letter in sorted(letters.unique())
+            ]
+
+        knockouts = build_knockouts(div, played, None, picks, past, progression)
+        rounds = knockouts["rounds"] if knockouts else []
+        final = next((r["ties"][0] for r in rounds if r["stage"] == "FINAL"), None)
+
+        # Every match has a pick (by_match is keyed on the same rows)
+        right = [by_match[str(m.MatchId)]["pick"] == m.FTR for m in played.itertuples()]
+
+        out.append({
+            "season": past,
+            "champion": final["winner"] if final else None,
+            "matches": int(len(played)),
+            "right": int(sum(right)),
+            "homeWins": int((played["FTR"] == "H").sum()),
+            "leaguePhase": league_phase,
+            "groups": group_tables,
+            "rounds": rounds,
+            "phaseMatches": [
+                {
+                    "matchday": int(match.Round[2:]),
+                    "date": match.MatchDateTime.strftime("%Y-%m-%d"),
+                    "home": match.HomeTeam,
+                    "away": match.AwayTeam,
+                    "score": _score(match.FTHG, match.FTAG),
+                    "prediction": by_match[str(match.MatchId)],
+                }
+                for match in phase.itertuples()
+            ],
+        })
+
+    return out
 
 
 class TieProgression:
@@ -1112,10 +1274,13 @@ class TieProgression:
         self.trained = trained
         self.cup_matches = cup_matches
         self._models = {}
+        self._score = None
         cup = rows[rows["Div"] == div]
         self.by_id = cup.set_index(cup["MatchId"].astype(str))
 
-    def _model(self, season):
+    def model(self, season):
+        """The European model trained on the seasons before ``season``; None if there are none."""
+
         if season not in self._models:
             self._models[season] = season_models(self.rows, [season]).get(season)
         return self._models[season]
@@ -1161,7 +1326,7 @@ class TieProgression:
         first = model = None
         if first_played:
             first_row = self.by_id.loc[[legs[0]["matchId"]]]
-            model = self._model(first_row["Season"].iloc[0])
+            model = self.model(first_row["Season"].iloc[0])
             if model is None:
                 return None  # no earlier season to train on
 
@@ -1189,6 +1354,11 @@ class TieProgression:
         }
 
     def score(self):
+        if self._score is None:
+            self._score = self._backtest()
+        return self._score
+
+    def _backtest(self):
         ties = backtest_ties(self.rows, self.div)
         if ties.empty:
             return None
@@ -1395,7 +1565,7 @@ def export_web(status=None):
     shared_by_club = {club: rating for (_, club), rating in shared.items()}
 
     fixtures, bet_records, elo_rows = [], [], []
-    by_competition, tables, cups, all_bets = {}, {}, {}, []
+    by_competition, tables, cups, cup_history, all_bets = {}, {}, {}, {}, []
 
     for div in exported():
 
@@ -1407,8 +1577,12 @@ def export_web(status=None):
             fixtures += build_predictions(bets, shared_by_club, EUROPE_HOME_ADVANTAGE)
             bet_records += build_bets(bets)
             by_competition[div] = {"name": name, **build_stats(bets)}
+            progression = TieProgression(div, rows, trained, cup_matches)
             cups[div] = build_cup(
-                div, cup_matches, bets, competitions.CURRENT_SEASON, trained, history, rows
+                div, cup_matches, bets, competitions.CURRENT_SEASON, trained, history, progression
+            )
+            cup_history[div] = build_cup_history(
+                div, cup_matches, competitions.CURRENT_SEASON, progression
             )
             continue
 
@@ -1496,6 +1670,11 @@ def export_web(status=None):
         "generated": generated,
         "byCompetition": cups,
     })
+
+    _write("cup_history.json", {
+        "generated": generated,
+        "byCompetition": cup_history,
+    }, compact=True)
 
 
 if __name__ == "__main__":

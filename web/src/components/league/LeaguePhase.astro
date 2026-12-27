@@ -10,6 +10,7 @@
  */
 import type { LeagueData } from "../../lib/data";
 import { competitions } from "../../lib/data";
+import { seasonName } from "../../lib/format";
 import { leagueHref, sectionByKey } from "../../lib/routes";
 import CupStandings from "./CupStandings";
 
@@ -28,7 +29,6 @@ const countryOf = (league: string | null) =>
 const current = phase?.current.map((r) => ({ ...r, country: countryOf(r.league) })) ?? [];
 const projected = phase?.projected.map((r) => ({ ...r, country: countryOf(r.league) })) ?? [];
 
-const seasonName = (s: string) => `20${s.slice(0, 2)}/${s.slice(3)}`;
 const total = phase ? phase.playedFixtures + phase.remainingFixtures : 0;
 const clubs = current.length;
 const knockouts = sectionByKey(comp.kind, "knockouts");

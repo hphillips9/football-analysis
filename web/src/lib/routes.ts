@@ -17,6 +17,7 @@
  *   /{c}/league-phase/      League phase
  *   /{c}/knockouts/         Knockouts
  *   /{c}/track-record/      Record
+ *   /{c}/past-seasons/      Past seasons, and one page each: /{c}/past-seasons/2024-25/
  *
  * League sections keep the old Observable site's paths, so old links and
  * bookmarks still work; only the labels are new. Pages are built for every
@@ -24,10 +25,11 @@
  * change here.
  */
 
+import { seasonSlug } from "./format";
 import { href } from "./href";
 
 export interface Section {
-  key: "fixtures" | "results" | "table" | "record" | "ratings" | "league-phase" | "knockouts";
+  key: "fixtures" | "results" | "table" | "record" | "ratings" | "league-phase" | "knockouts" | "past-seasons";
   label: string;
   /** Path under /{c}/ ("" for the league's front page). */
   path: string;
@@ -42,12 +44,13 @@ export const SECTIONS: readonly Section[] = [
   { key: "ratings", label: "Ratings", path: "ratings" },
 ];
 
-/** A cup's sections (plan §4: Fixtures · League phase · Knockouts · Record). */
+/** A cup's sections (plan §4), plus its past seasons. */
 export const CUP_SECTIONS: readonly Section[] = [
   { key: "fixtures", label: "Fixtures", path: "" },
   { key: "league-phase", label: "League phase", path: "league-phase" },
   { key: "knockouts", label: "Knockouts", path: "knockouts" },
   { key: "record", label: "Record", path: "track-record" },
+  { key: "past-seasons", label: "Past seasons", path: "past-seasons" },
 ];
 
 export type SectionKey = Section["key"];
@@ -127,6 +130,11 @@ export function sectionByPath(path: string | undefined, kind: CompetitionKind = 
 /** /{slug}/{section path}/ */
 export function leagueHref(slug: string, section: Section = SECTIONS[0]!): string {
   return href(section.path ? `${slug}/${section.path}` : slug);
+}
+
+/** /{slug}/past-seasons/2024-25/ */
+export function pastSeasonHref(slug: string, season: string): string {
+  return href(`${slug}/past-seasons/${seasonSlug(season)}`);
 }
 
 export function siteHref(link: SiteLink): string {

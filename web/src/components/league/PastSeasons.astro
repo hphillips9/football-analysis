@@ -1,0 +1,137 @@
+---
+/**
+ * /{c}/past-seasons/: a cup's past seasons, latest first, each linking to
+ * its own page (PastSeason.astro).
+ *
+ * Data: cup_history.json (src/export_web.py build_cup_history).
+ */
+import type { LeagueData } from "../../lib/data";
+import { seasonName } from "../../lib/format";
+import { pastSeasonHref } from "../../lib/routes";
+import type { PastSeason } from "../../lib/schema";
+
+interface Props {
+  data: LeagueData;
+}
+
+const { data } = Astro.props;
+const comp = data.competition;
+const seasons = data.pastSeasons;
+
+const share = (n: number, of: number) => `${((100 * n) / of).toFixed(1)}%`;
+
+/** "Beat Inter 5–0 in the final" / "Beat Arsenal on penalties in the final (1–1)" */
+function final(past: PastSeason): string {
+  const tie = past.rounds.find((r) => r.stage === "FINAL")?.ties[0];
+  if (!tie?.aggregate) return "";
+  const first = tie.teams[0] === past.champion;
+  const loser = first ? tie.teams[1] : tie.teams[0];
+  const score = (first ? tie.aggregate : [...tie.aggregate].reverse()).join("–");
+  if (tie.decidedBy === "penalties") return `Beat ${loser} on penalties in the final (${score})`;
+  return `Beat ${loser} ${score} in the final${tie.decidedBy === "extra time" ? ", after extra time" : ""}`;
+}
+---
+
+{
+  !seasons.length ? (
+    <p class="lede">No past {comp.name} seasons on record yet.</p>
+  ) : (
+    <div class="past">
+      <p class="lede">
+        Every season since {seasonName(seasons.at(-1)!.season)}, with what the model would have picked. These weren't live
+        picks: each season is scored afterwards by a model trained only on the seasons before it. Seasons up to 2023/24 used the old group stage; since then
+        there's been one league table.
+      </p>
+      <ul>
+        {seasons.map((past) => (
+          <li>
+            <a href={pastSeasonHref(comp.slug, past.season)}>
+              <span class="season">{seasonName(past.season)}</span>
+              <span class="winner">
+                <b>{past.champion}</b>
+                <small>{final(past)}</small>
+              </span>
+              <span class="record">
+                <b>{share(past.right, past.matches)}</b>
+                <small>
+                  picks right · {share(past.homeWins, past.matches)} if always home
+                </small>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
+
+<style>
+  .past {
+    display: grid;
+    gap: 20px;
+    max-width: 980px;
+  }
+
+  .lede {
+    max-width: 70ch;
+    margin: 0;
+    color: var(--muted);
+  }
+
+  ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    display: grid;
+    grid-template-columns: 6em minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 16px;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  a:hover {
+    background: var(--tint);
+  }
+
+  .season {
+    font-weight: 800;
+    font-stretch: 80%;
+    font-size: 19px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .winner,
+  .record {
+    display: grid;
+  }
+
+  .record {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  small {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  @media (max-width: 760px) {
+    a {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .record {
+      text-align: left;
+    }
+  }
+</style>

@@ -406,6 +406,8 @@ export const Tie = z.strictObject({
   decidedBy: z.enum(["aggregate", "90 minutes", "extra time", "penalties"]).nullable(),
 });
 
+const KnockoutRound = z.strictObject({ stage: KnockoutStage, ties: z.array(Tie) });
+
 export const Knockouts = z.strictObject({
   season: Season,
   /** False when this season's draw isn't made yet and these are last season's ties. */
@@ -423,7 +425,7 @@ export const Knockouts = z.strictObject({
     })
     .nullable(),
   /** In bracket order: tie i of a round is fed by ties 2i and 2i+1 of the one before. */
-  rounds: z.array(z.strictObject({ stage: KnockoutStage, ties: z.array(Tie) })),
+  rounds: z.array(KnockoutRound),
 });
 
 export const CupData = z.strictObject({
@@ -436,6 +438,45 @@ export const CupData = z.strictObject({
 export const CupsFile = z.strictObject({
   generated: Generated,
   byCompetition: z.record(Div, CupData),
+});
+
+// ============================================================
+// cup_history.json
+// ============================================================
+
+/** What the model would have said, trained only on the seasons before the match's. */
+const PastPick = z.strictObject({ pick: Outcome, ...Probabilities });
+
+export const PastMatch = z.strictObject({
+  matchday: z.number().int().positive(),
+  date: IsoDate,
+  home: z.string(),
+  away: z.string(),
+  score: Score,
+  prediction: PastPick,
+});
+
+export const PastSeason = z.strictObject({
+  season: Season,
+  champion: z.string(),
+  matches: z.number().int().positive(),
+  /** Picks that matched the 90-minute result, and matches the home side won. */
+  right: Count,
+  homeWins: Count,
+  /** One of the two: a league phase from 24-25, eight groups before. */
+  leaguePhase: z
+    .strictObject({ zones: z.strictObject({ direct: Count, playoff: Count }), table: z.array(CupStanding) })
+    .nullable(),
+  groups: z.array(z.strictObject({ name: z.string(), table: z.array(CupStanding) })).nullable(),
+  /** Every knockout tie, as in cups.json; no KO_PLAYOFF before 24-25. */
+  rounds: z.array(KnockoutRound),
+  phaseMatches: z.array(PastMatch),
+});
+
+export const CupHistoryFile = z.strictObject({
+  generated: Generated,
+  /** Latest season first. */
+  byCompetition: z.record(Div, z.array(PastSeason)),
 });
 
 // ============================================================
@@ -546,6 +587,8 @@ export type Tie = z.infer<typeof Tie>;
 export type TieLeg = z.infer<typeof TieLeg>;
 export type Knockouts = z.infer<typeof Knockouts>;
 export type CupData = z.infer<typeof CupData>;
+export type PastMatch = z.infer<typeof PastMatch>;
+export type PastSeason = z.infer<typeof PastSeason>;
 
 /**
  * True when the last run couldn't bring a competition up to date: its

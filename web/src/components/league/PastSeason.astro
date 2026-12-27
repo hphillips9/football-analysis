@@ -1,0 +1,358 @@
+---
+/**
+ * /{c}/past-seasons/{season}/: one finished cup season.
+ *
+ *   record     the model's walk-forward picks against always backing home
+ *   knockouts  the bracket and every tie (Bracket.astro)
+ *   table      the league phase's one table, or the eight groups before 24-25
+ *   matches    every group or league-phase match with the model's pick
+ *
+ * Data: cup_history.json (src/export_web.py build_cup_history).
+ */
+import type { LeagueData } from "../../lib/data";
+import { competitions } from "../../lib/data";
+import { formatKickoff, resultName, seasonName, signed } from "../../lib/format";
+import { pastSeasonHref } from "../../lib/routes";
+import type { PastMatch, PastSeason } from "../../lib/schema";
+import Bracket from "./Bracket.astro";
+import CupStandings from "./CupStandings";
+
+interface Props {
+  data: LeagueData;
+  past: PastSeason;
+}
+
+const { data, past } = Astro.props;
+const comp = data.competition;
+const name = seasonName(past.season);
+
+const share = (n: number, of: number) => `${((100 * n) / of).toFixed(1)}%`;
+
+// A club's country: its league's, or the code after "X:" for a club outside the modelled leagues
+const countryOf = (league: string | null) =>
+  league == null ? "" : league.startsWith("X:") ? league.slice(2) : (competitions.find((c) => c.div === league)?.country ?? "");
+
+const phase = past.leaguePhase;
+const phaseTable = phase?.table.map((r) => ({ ...r, country: countryOf(r.league) })) ?? [];
+
+const matchdays = [...new Set(past.phaseMatches.map((m) => m.matchday))]
+  .sort((a, b) => a - b)
+  .map((number) => ({ number, matches: past.phaseMatches.filter((m) => m.matchday === number) }));
+
+const outcome = (m: PastMatch) => (m.score[0] > m.score[1] ? "H" : m.score[0] < m.score[1] ? "A" : "D");
+const isRight = (m: PastMatch) => outcome(m) === m.prediction.pick;
+const pickName = (m: PastMatch) =>
+  m.prediction.pick === "H" ? m.home : m.prediction.pick === "A" ? m.away : "a draw";
+---
+
+<div class="past">
+  <nav class="seasons" aria-label="Past seasons">
+    {
+      data.pastSeasons.map((p) => (
+        <a href={pastSeasonHref(comp.slug, p.season)} aria-current={p.season === past.season ? "page" : undefined}>
+          {seasonName(p.season)}
+        </a>
+      ))
+    }
+  </nav>
+
+  <section aria-labelledby="season">
+    <h2 id="season">{name}: won by {past.champion}</h2>
+    <p class="lede">
+      The model would have picked <b>{past.right} of {past.matches}</b> results ({share(past.right, past.matches)}). Always
+      picking the home side would have got {past.homeWins} ({share(past.homeWins, past.matches)}). These weren't live
+      picks: they're scored afterwards by a model trained only on earlier seasons. Results count after 90 minutes.
+    </p>
+  </section>
+
+  <section aria-labelledby="knockouts" class="wide">
+    <h2 id="knockouts">Knockouts</h2>
+    <Bracket rounds={past.rounds} complete />
+  </section>
+
+  {
+    phase && (
+      <section aria-labelledby="table">
+        <h2 id="table">League phase</h2>
+        <p class="lede">
+          Places 1–{phase.zones.direct} went straight to the round of 16, {phase.zones.direct + 1}–{phase.zones.playoff}{" "}
+          to the play-off, and the rest were out.
+        </p>
+        <CupStandings
+          client:visible
+          kind="current"
+          rows={phaseTable}
+          zones={phase.zones}
+          caption={`${comp.name} ${name}: league phase`}
+        />
+      </section>
+    )
+  }
+
+  {
+    past.groups && (
+      <section aria-labelledby="table">
+        <h2 id="table">Groups</h2>
+        <p class="lede">
+          The old format, used until 2023/24: eight groups of four, playing each other home and away. The top two in each
+          group, marked, went through to the round of 16.
+        </p>
+        <div class="groups">
+          {past.groups.map((group) => (
+            <table>
+              <caption>Group {group.name}</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Team</th>
+                  <th scope="col"><abbr title="Played">P</abbr></th>
+                  <th scope="col"><abbr title="Won">W</abbr></th>
+                  <th scope="col"><abbr title="Drawn">D</abbr></th>
+                  <th scope="col"><abbr title="Lost">L</abbr></th>
+                  <th scope="col"><abbr title="Goal difference">GD</abbr></th>
+                  <th scope="col"><abbr title="Points">Pts</abbr></th>
+                </tr>
+              </thead>
+              <tbody>
+                {group.table.map((row) => (
+                  <tr data-through={row.position <= 2 ? "" : undefined}>
+                    <th scope="row">
+                      {row.position} {row.team}
+                      {row.position <= 2 && <span class="sr-only">, went through</span>}
+                    </th>
+                    <td>{row.played}</td>
+                    <td>{row.won}</td>
+                    <td>{row.drawn}</td>
+                    <td>{row.lost}</td>
+                    <td>{signed(row.gd, 0)}</td>
+                    <td><b>{row.points}</b></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section aria-labelledby="matches">
+    <h2 id="matches">{phase ? "League-phase" : "Group"} matches</h2>
+    {
+      matchdays.map((md) => (
+        <details>
+          <summary>
+            <b>Matchday {md.number}</b>
+            <small>
+              {md.matches.filter(isRight).length} of {md.matches.length} picks right
+            </small>
+          </summary>
+          <ul>
+            {md.matches.map((m) => (
+              <li>
+                <span class="when">{formatKickoff(`${m.date}T00:00:00`, "day")}</span>
+                <span class="score">
+                  {m.home} {m.score[0]}–{m.score[1]} {m.away}
+                </span>
+                <span class="model">
+                  Model: {pickName(m)} ({resultName.H} {m.prediction.homeProb}% · {resultName.D} {m.prediction.drawProb}% ·{" "}
+                  {resultName.A} {m.prediction.awayProb}%){isRight(m) ? ", right" : ", wrong"}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))
+    }
+  </section>
+</div>
+
+<style>
+  .past {
+    display: grid;
+    /* minmax(0, ...) so the bracket scrolls inside its box instead of widening the page */
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+    max-width: 980px;
+  }
+
+  section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .wide {
+    gap: 24px;
+    max-width: 1100px;
+  }
+
+  .seasons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .seasons a {
+    padding: 8px 14px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    color: var(--text);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    text-decoration: none;
+  }
+
+  .seasons a:hover {
+    background: var(--tint);
+  }
+
+  .seasons a[aria-current] {
+    border-color: var(--lg-accent-text);
+    box-shadow: inset 0 -3px 0 var(--lg-accent-text);
+  }
+
+  h2 {
+    margin: 0;
+    font-weight: 800;
+    font-stretch: 80%;
+    font-size: 22px;
+  }
+
+  .lede {
+    max-width: 70ch;
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .lede b {
+    color: var(--text);
+  }
+
+  .groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr));
+    gap: 16px;
+  }
+
+  table {
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-collapse: collapse;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  caption {
+    padding: 0 0 6px;
+    font-weight: 800;
+    font-stretch: 80%;
+    font-size: 17px;
+    text-align: left;
+  }
+
+  th,
+  td {
+    padding: 6px 6px;
+    border-top: 1px solid var(--line);
+    text-align: right;
+  }
+
+  thead th {
+    border-top: 0;
+    color: var(--muted);
+    font-size: 12px;
+  }
+
+  abbr {
+    text-decoration: none;
+  }
+
+  th:first-child {
+    padding-left: 12px;
+    text-align: left;
+  }
+
+  tbody th {
+    font-weight: 500;
+  }
+
+  tr[data-through] th {
+    font-weight: 700;
+    box-shadow: inset 3px 0 0 var(--lg-accent);
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  details {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  }
+
+  summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding: 12px 16px;
+    cursor: pointer;
+  }
+
+  summary:hover {
+    background: var(--tint);
+  }
+
+  summary b {
+    font-weight: 800;
+    font-stretch: 80%;
+    font-size: 17px;
+  }
+
+  small,
+  .when,
+  .model {
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  details ul {
+    margin: 0;
+    padding: 0 16px 8px;
+    list-style: none;
+    font-size: 14px;
+  }
+
+  details li {
+    display: grid;
+    grid-template-columns: 7em minmax(0, 1fr);
+    align-items: baseline;
+    gap: 2px 10px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .model {
+    grid-column: 2;
+  }
+
+  @media (max-width: 560px) {
+    details li {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .model {
+      grid-column: 1;
+    }
+  }
+</style>
