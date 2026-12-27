@@ -1,25 +1,25 @@
 {
-  "generated": "2026-12-27T14:57:29+00:00",
+  "generated": "2026-12-27T16:10:09+00:00",
   "overall": {
     "asOf": "2026-12-22",
-    "totalBets": 1207,
+    "totalBets": 1216,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
-    "settledBets": 1127,
-    "pendingBets": 80,
-    "wins": 612,
-    "losses": 515,
-    "hitRate": 54.3,
-    "baselineHitRate": 43.7,
-    "edge": 10.6,
+    "settledBets": 1137,
+    "pendingBets": 79,
+    "wins": 618,
+    "losses": 519,
+    "hitRate": 54.4,
+    "baselineHitRate": 43.5,
+    "edge": 10.8,
     "logLoss": 0.978,
-    "pricedBets": 1127,
-    "profit": -58.31,
-    "staked": 1127.0,
-    "roi": -5.2,
+    "pricedBets": 1137,
+    "profit": -57.43,
+    "staked": 1137.0,
+    "roi": -5.1,
     "calibration": [
       {
         "label": "0-40%",
@@ -29,43 +29,43 @@
       },
       {
         "label": "40-45%",
-        "bets": 190,
+        "bets": 192,
         "avgProb": 42.5,
-        "hitRate": 44.2
+        "hitRate": 44.3
       },
       {
         "label": "45-50%",
-        "bets": 182,
+        "bets": 185,
         "avgProb": 47.6,
-        "hitRate": 44.0
+        "hitRate": 44.3
       },
       {
         "label": "50-55%",
-        "bets": 180,
+        "bets": 182,
         "avgProb": 52.6,
-        "hitRate": 48.9
+        "hitRate": 48.4
       },
       {
         "label": "55-60%",
-        "bets": 140,
+        "bets": 141,
         "avgProb": 57.4,
-        "hitRate": 63.6
+        "hitRate": 63.8
       },
       {
         "label": "60-100%",
-        "bets": 321,
+        "bets": 323,
         "avgProb": 67.3,
-        "hitRate": 71.3
+        "hitRate": 71.5
       }
     ],
     "byPick": [
       {
         "pick": "H",
         "label": "Home",
-        "bets": 732,
-        "hits": 397,
-        "hitRate": 54.2,
-        "profit": -58.13
+        "bets": 737,
+        "hits": 400,
+        "hitRate": 54.3,
+        "profit": -59.08
       },
       {
         "pick": "D",
@@ -78,10 +78,10 @@
       {
         "pick": "A",
         "label": "Away",
-        "bets": 395,
-        "hits": 215,
-        "hitRate": 54.4,
-        "profit": -0.18
+        "bets": 400,
+        "hits": 218,
+        "hitRate": 54.5,
+        "profit": 1.65
       }
     ],
     "bankroll": [
@@ -8142,10 +8142,10 @@
         "cumulative": -39.63
       },
       {
-        "div": "CL",
-        "kickoff": "2026-12-09T20:00:00",
-        "gameweek": 6,
-        "match": "Arsenal v Real Madrid",
+        "div": "SP1",
+        "kickoff": "2026-12-09T19:00:00",
+        "gameweek": 8,
+        "match": "Rayo Vallecano v Athletic Club",
         "profit": -1.0,
         "cumulative": -40.63
       },
@@ -8153,9 +8153,17 @@
         "div": "CL",
         "kickoff": "2026-12-09T20:00:00",
         "gameweek": 6,
+        "match": "Arsenal v Real Madrid",
+        "profit": -1.0,
+        "cumulative": -41.63
+      },
+      {
+        "div": "CL",
+        "kickoff": "2026-12-09T20:00:00",
+        "gameweek": 6,
         "match": "Borussia Dortmund v Inter",
         "profit": 1.5,
-        "cumulative": -39.13
+        "cumulative": -40.13
       },
       {
         "div": "CL",
@@ -8163,7 +8171,7 @@
         "gameweek": 6,
         "match": "LASK v Fenerbah\u00e7e",
         "profit": -1.0,
-        "cumulative": -40.13
+        "cumulative": -41.13
       },
       {
         "div": "CL",
@@ -8171,7 +8179,7 @@
         "gameweek": 6,
         "match": "Lens v Bod\u00f8/Glimt",
         "profit": 1.15,
-        "cumulative": -38.98
+        "cumulative": -39.98
       },
       {
         "div": "CL",
@@ -8179,7 +8187,7 @@
         "gameweek": 6,
         "match": "Liverpool v FC Porto",
         "profit": -1.0,
-        "cumulative": -39.98
+        "cumulative": -40.98
       },
       {
         "div": "CL",
@@ -8187,7 +8195,7 @@
         "gameweek": 6,
         "match": "PSV Eindhoven v Atl\u00e9tico Madrid",
         "profit": -1.0,
-        "cumulative": -40.98
+        "cumulative": -41.98
       },
       {
         "div": "CL",
@@ -8195,7 +8203,7 @@
         "gameweek": 6,
         "match": "VfB Stuttgart v Lille",
         "profit": -1.0,
-        "cumulative": -41.98
+        "cumulative": -42.98
       },
       {
         "div": "D1",
@@ -8203,7 +8211,7 @@
         "gameweek": 13,
         "match": "Hamburger SV v Schalke 04",
         "profit": -1.0,
-        "cumulative": -42.98
+        "cumulative": -43.98
       },
       {
         "div": "F1",
@@ -8211,7 +8219,7 @@
         "gameweek": 14,
         "match": "Auxerre v Toulouse",
         "profit": -1.0,
-        "cumulative": -43.98
+        "cumulative": -44.98
       },
       {
         "div": "I1",
@@ -8219,7 +8227,7 @@
         "gameweek": 15,
         "match": "Udinese v Frosinone",
         "profit": 1.2,
-        "cumulative": -42.78
+        "cumulative": -43.78
       },
       {
         "div": "SP1",
@@ -8227,7 +8235,7 @@
         "gameweek": 16,
         "match": "Elche v Sevilla",
         "profit": -1.0,
-        "cumulative": -43.78
+        "cumulative": -44.78
       },
       {
         "div": "P1",
@@ -8235,7 +8243,7 @@
         "gameweek": 14,
         "match": "Acad\u00e9mico Viseu v Arouca",
         "profit": -1.0,
-        "cumulative": -44.78
+        "cumulative": -45.78
       },
       {
         "div": "SP1",
@@ -8243,7 +8251,7 @@
         "gameweek": 16,
         "match": "Levante v Deportivo Alav\u00e9s",
         "profit": -1.0,
-        "cumulative": -45.78
+        "cumulative": -46.78
       },
       {
         "div": "I1",
@@ -8251,7 +8259,7 @@
         "gameweek": 15,
         "match": "Cagliari v Venezia",
         "profit": -1.0,
-        "cumulative": -46.78
+        "cumulative": -47.78
       },
       {
         "div": "D1",
@@ -8259,7 +8267,7 @@
         "gameweek": 13,
         "match": "1. FC K\u00f6ln v RB Leipzig",
         "profit": -1.0,
-        "cumulative": -47.78
+        "cumulative": -48.78
       },
       {
         "div": "D1",
@@ -8267,7 +8275,7 @@
         "gameweek": 13,
         "match": "Borussia Dortmund v Augsburg",
         "profit": 0.53,
-        "cumulative": -47.25
+        "cumulative": -48.25
       },
       {
         "div": "D1",
@@ -8275,7 +8283,7 @@
         "gameweek": 13,
         "match": "Paderborn v Elversberg",
         "profit": -1.0,
-        "cumulative": -48.25
+        "cumulative": -49.25
       },
       {
         "div": "D1",
@@ -8283,7 +8291,7 @@
         "gameweek": 13,
         "match": "VfB Stuttgart v Union Berlin",
         "profit": 0.36,
-        "cumulative": -47.89
+        "cumulative": -48.89
       },
       {
         "div": "E0",
@@ -8291,7 +8299,7 @@
         "gameweek": 15,
         "match": "Fulham v Brentford",
         "profit": 1.25,
-        "cumulative": -46.64
+        "cumulative": -47.64
       },
       {
         "div": "E0",
@@ -8299,7 +8307,7 @@
         "gameweek": 15,
         "match": "Ipswich v Newcastle United",
         "profit": 1.0,
-        "cumulative": -45.64
+        "cumulative": -46.64
       },
       {
         "div": "E0",
@@ -8307,7 +8315,7 @@
         "gameweek": 15,
         "match": "Liverpool v Leeds United",
         "profit": -1.0,
-        "cumulative": -46.64
+        "cumulative": -47.64
       },
       {
         "div": "SP1",
@@ -8315,7 +8323,7 @@
         "gameweek": 16,
         "match": "Villarreal v Rayo Vallecano",
         "profit": 0.6,
-        "cumulative": -46.04
+        "cumulative": -47.04
       },
       {
         "div": "N1",
@@ -8323,7 +8331,7 @@
         "gameweek": 16,
         "match": "FC Utrecht v Fortuna Sittard",
         "profit": 0.6,
-        "cumulative": -45.44
+        "cumulative": -46.44
       },
       {
         "div": "P1",
@@ -8331,7 +8339,7 @@
         "gameweek": 14,
         "match": "Estoril v Santa Clara",
         "profit": -1.0,
-        "cumulative": -46.44
+        "cumulative": -47.44
       },
       {
         "div": "F1",
@@ -8339,7 +8347,7 @@
         "gameweek": 14,
         "match": "Paris Saint-Germain v Paris FC",
         "profit": 0.4,
-        "cumulative": -46.04
+        "cumulative": -47.04
       },
       {
         "div": "I1",
@@ -8347,7 +8355,7 @@
         "gameweek": 15,
         "match": "Lecce v Sassuolo",
         "profit": -1.0,
-        "cumulative": -47.04
+        "cumulative": -48.04
       },
       {
         "div": "D1",
@@ -8355,7 +8363,7 @@
         "gameweek": 13,
         "match": "Borussia M\u00f6nchengladbach v Eintracht Frankfurt",
         "profit": -1.0,
-        "cumulative": -48.04
+        "cumulative": -49.04
       },
       {
         "div": "E0",
@@ -8363,7 +8371,7 @@
         "gameweek": 15,
         "match": "Manchester City v Chelsea",
         "profit": -1.0,
-        "cumulative": -49.04
+        "cumulative": -50.04
       },
       {
         "div": "SP1",
@@ -8371,7 +8379,7 @@
         "gameweek": 16,
         "match": "M\u00e1laga v Barcelona",
         "profit": 0.09,
-        "cumulative": -48.95
+        "cumulative": -49.95
       },
       {
         "div": "N1",
@@ -8379,7 +8387,7 @@
         "gameweek": 16,
         "match": "SC Heerenveen v Go Ahead Eagles",
         "profit": 0.6,
-        "cumulative": -48.35
+        "cumulative": -49.35
       },
       {
         "div": "P1",
@@ -8387,7 +8395,7 @@
         "gameweek": 14,
         "match": "Mar\u00edtimo v Rio Ave",
         "profit": -1.0,
-        "cumulative": -49.35
+        "cumulative": -50.35
       },
       {
         "div": "F1",
@@ -8395,7 +8403,7 @@
         "gameweek": 14,
         "match": "Angers v Strasbourg",
         "profit": -1.0,
-        "cumulative": -50.35
+        "cumulative": -51.35
       },
       {
         "div": "F1",
@@ -8403,7 +8411,7 @@
         "gameweek": 14,
         "match": "Brest v Troyes",
         "profit": -1.0,
-        "cumulative": -51.35
+        "cumulative": -52.35
       },
       {
         "div": "F1",
@@ -8411,7 +8419,7 @@
         "gameweek": 14,
         "match": "Le Havre v Le Mans",
         "profit": -1.0,
-        "cumulative": -52.35
+        "cumulative": -53.35
       },
       {
         "div": "F1",
@@ -8419,7 +8427,7 @@
         "gameweek": 14,
         "match": "Nice v Lens",
         "profit": -1.0,
-        "cumulative": -53.35
+        "cumulative": -54.35
       },
       {
         "div": "I1",
@@ -8427,7 +8435,7 @@
         "gameweek": 15,
         "match": "Como v Bologna",
         "profit": 0.6,
-        "cumulative": -52.75
+        "cumulative": -53.75
       },
       {
         "div": "N1",
@@ -8435,7 +8443,7 @@
         "gameweek": 16,
         "match": "PEC Zwolle v Excelsior",
         "profit": -1.0,
-        "cumulative": -53.75
+        "cumulative": -54.75
       },
       {
         "div": "SP1",
@@ -8443,7 +8451,7 @@
         "gameweek": 16,
         "match": "Real Betis v Racing Santander",
         "profit": -1.0,
-        "cumulative": -54.75
+        "cumulative": -55.75
       },
       {
         "div": "P1",
@@ -8451,7 +8459,7 @@
         "gameweek": 14,
         "match": "Gil Vicente v Sporting CP",
         "profit": 0.62,
-        "cumulative": -54.13
+        "cumulative": -55.13
       },
       {
         "div": "N1",
@@ -8459,7 +8467,7 @@
         "gameweek": 16,
         "match": "PSV Eindhoven v Telstar",
         "profit": 0.07,
-        "cumulative": -54.06
+        "cumulative": -55.06
       },
       {
         "div": "I1",
@@ -8467,7 +8475,7 @@
         "gameweek": 15,
         "match": "Lazio v Roma",
         "profit": -1.0,
-        "cumulative": -55.06
+        "cumulative": -56.06
       },
       {
         "div": "SP1",
@@ -8475,7 +8483,7 @@
         "gameweek": 16,
         "match": "Atl\u00e9tico Madrid v Valencia",
         "profit": -1.0,
-        "cumulative": -56.06
+        "cumulative": -57.06
       },
       {
         "div": "N1",
@@ -8483,7 +8491,7 @@
         "gameweek": 16,
         "match": "FC Groningen v Feyenoord",
         "profit": -1.0,
-        "cumulative": -57.06
+        "cumulative": -58.06
       },
       {
         "div": "N1",
@@ -8491,7 +8499,7 @@
         "gameweek": 16,
         "match": "Willem II v ADO Den Haag",
         "profit": -1.0,
-        "cumulative": -58.06
+        "cumulative": -59.06
       },
       {
         "div": "E0",
@@ -8499,7 +8507,7 @@
         "gameweek": 15,
         "match": "Arsenal v Bournemouth",
         "profit": 0.57,
-        "cumulative": -57.49
+        "cumulative": -58.49
       },
       {
         "div": "E0",
@@ -8507,7 +8515,7 @@
         "gameweek": 15,
         "match": "Brighton and Hove Albion v Everton",
         "profit": 0.7,
-        "cumulative": -56.79
+        "cumulative": -57.79
       },
       {
         "div": "E0",
@@ -8515,7 +8523,7 @@
         "gameweek": 15,
         "match": "Sunderland v Nottingham Forest",
         "profit": -1.0,
-        "cumulative": -57.79
+        "cumulative": -58.79
       },
       {
         "div": "F1",
@@ -8523,7 +8531,7 @@
         "gameweek": 14,
         "match": "Lorient v Lille",
         "profit": -1.0,
-        "cumulative": -58.79
+        "cumulative": -59.79
       },
       {
         "div": "I1",
@@ -8531,7 +8539,7 @@
         "gameweek": 15,
         "match": "Inter v Torino",
         "profit": -1.0,
-        "cumulative": -59.79
+        "cumulative": -60.79
       },
       {
         "div": "D1",
@@ -8539,7 +8547,7 @@
         "gameweek": 13,
         "match": "Mainz 05 v Freiburg",
         "profit": 1.8,
-        "cumulative": -57.99
+        "cumulative": -58.99
       },
       {
         "div": "SP1",
@@ -8547,7 +8555,7 @@
         "gameweek": 16,
         "match": "Deportivo A Coru\u00f1a v Athletic Club",
         "profit": -1.0,
-        "cumulative": -58.99
+        "cumulative": -59.99
       },
       {
         "div": "P1",
@@ -8555,7 +8563,7 @@
         "gameweek": 14,
         "match": "Casa Pia AC v Nacional",
         "profit": -1.0,
-        "cumulative": -59.99
+        "cumulative": -60.99
       },
       {
         "div": "P1",
@@ -8563,7 +8571,7 @@
         "gameweek": 14,
         "match": "Moreirense v Famalic\u00e3o",
         "profit": -1.0,
-        "cumulative": -60.99
+        "cumulative": -61.99
       },
       {
         "div": "N1",
@@ -8571,7 +8579,7 @@
         "gameweek": 16,
         "match": "AZ Alkmaar v NEC Nijmegen",
         "profit": -1.0,
-        "cumulative": -61.99
+        "cumulative": -62.99
       },
       {
         "div": "F1",
@@ -8579,7 +8587,7 @@
         "gameweek": 14,
         "match": "Rennes v Monaco",
         "profit": -1.0,
-        "cumulative": -62.99
+        "cumulative": -63.99
       },
       {
         "div": "D1",
@@ -8587,7 +8595,7 @@
         "gameweek": 13,
         "match": "Hoffenheim v Bayern M\u00fcnchen",
         "profit": -1.0,
-        "cumulative": -63.99
+        "cumulative": -64.99
       },
       {
         "div": "E0",
@@ -8595,7 +8603,7 @@
         "gameweek": 15,
         "match": "Coventry v Aston Villa",
         "profit": 0.95,
-        "cumulative": -63.04
+        "cumulative": -64.04
       },
       {
         "div": "I1",
@@ -8603,7 +8611,7 @@
         "gameweek": 15,
         "match": "Parma v Fiorentina",
         "profit": -1.0,
-        "cumulative": -64.04
+        "cumulative": -65.04
       },
       {
         "div": "SP1",
@@ -8611,7 +8619,7 @@
         "gameweek": 16,
         "match": "Real Sociedad v Getafe",
         "profit": 0.53,
-        "cumulative": -63.51
+        "cumulative": -64.51
       },
       {
         "div": "P1",
@@ -8619,7 +8627,7 @@
         "gameweek": 14,
         "match": "Vit\u00f3ria de Guimar\u00e3es v Alverca",
         "profit": 0.91,
-        "cumulative": -62.6
+        "cumulative": -63.6
       },
       {
         "div": "D1",
@@ -8627,7 +8635,7 @@
         "gameweek": 13,
         "match": "Werder Bremen v Bayer Leverkusen",
         "profit": 0.8,
-        "cumulative": -61.8
+        "cumulative": -62.8
       },
       {
         "div": "E0",
@@ -8635,7 +8643,7 @@
         "gameweek": 15,
         "match": "Crystal Palace v Manchester United",
         "profit": -1.0,
-        "cumulative": -62.8
+        "cumulative": -63.8
       },
       {
         "div": "N1",
@@ -8643,7 +8651,7 @@
         "gameweek": 16,
         "match": "Ajax v Cambuur",
         "profit": 0.29,
-        "cumulative": -62.51
+        "cumulative": -63.51
       },
       {
         "div": "F1",
@@ -8651,7 +8659,7 @@
         "gameweek": 14,
         "match": "Lyon v Marseille",
         "profit": -1.0,
-        "cumulative": -63.51
+        "cumulative": -64.51
       },
       {
         "div": "I1",
@@ -8659,7 +8667,7 @@
         "gameweek": 15,
         "match": "Napoli v Milan",
         "profit": -1.0,
-        "cumulative": -64.51
+        "cumulative": -65.51
       },
       {
         "div": "SP1",
@@ -8667,7 +8675,7 @@
         "gameweek": 16,
         "match": "Real Madrid v Osasuna",
         "profit": 0.1,
-        "cumulative": -64.41
+        "cumulative": -65.41
       },
       {
         "div": "P1",
@@ -8675,7 +8683,7 @@
         "gameweek": 14,
         "match": "FC Porto v Estrela da Amadora",
         "profit": 0.11,
-        "cumulative": -64.3
+        "cumulative": -65.3
       },
       {
         "div": "I1",
@@ -8683,7 +8691,7 @@
         "gameweek": 15,
         "match": "Atalanta v Genoa",
         "profit": 0.8,
-        "cumulative": -63.5
+        "cumulative": -64.5
       },
       {
         "div": "I1",
@@ -8691,7 +8699,7 @@
         "gameweek": 15,
         "match": "Juventus v Monza",
         "profit": -1.0,
-        "cumulative": -64.5
+        "cumulative": -65.5
       },
       {
         "div": "E0",
@@ -8699,7 +8707,7 @@
         "gameweek": 15,
         "match": "Hull City v Tottenham Hotspur",
         "profit": 3.33,
-        "cumulative": -61.17
+        "cumulative": -62.17
       },
       {
         "div": "SP1",
@@ -8707,7 +8715,7 @@
         "gameweek": 16,
         "match": "Espanyol v Celta Vigo",
         "profit": -1.0,
-        "cumulative": -62.17
+        "cumulative": -63.17
       },
       {
         "div": "P1",
@@ -8715,7 +8723,7 @@
         "gameweek": 14,
         "match": "Benfica v Braga",
         "profit": 0.4,
-        "cumulative": -61.77
+        "cumulative": -62.77
       },
       {
         "div": "I1",
@@ -8723,7 +8731,15 @@
         "gameweek": 16,
         "match": "Frosinone v Lazio",
         "profit": 1.0,
-        "cumulative": -60.77
+        "cumulative": -61.77
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-18T19:00:00",
+        "gameweek": 17,
+        "match": "Telstar v Willem II",
+        "profit": 0.57,
+        "cumulative": -61.2
       },
       {
         "div": "D1",
@@ -8731,7 +8747,7 @@
         "gameweek": 14,
         "match": "Bayern M\u00fcnchen v Werder Bremen",
         "profit": 0.3,
-        "cumulative": -60.47
+        "cumulative": -60.9
       },
       {
         "div": "I1",
@@ -8739,7 +8755,7 @@
         "gameweek": 16,
         "match": "Lecce v Inter",
         "profit": 0.25,
-        "cumulative": -60.22
+        "cumulative": -60.65
       },
       {
         "div": "E0",
@@ -8747,7 +8763,7 @@
         "gameweek": 16,
         "match": "Brentford v Newcastle United",
         "profit": -1.0,
-        "cumulative": -61.22
+        "cumulative": -61.65
       },
       {
         "div": "SP1",
@@ -8755,7 +8771,7 @@
         "gameweek": 17,
         "match": "Sevilla v Racing Santander",
         "profit": 0.5,
-        "cumulative": -60.72
+        "cumulative": -61.15
       },
       {
         "div": "I1",
@@ -8763,7 +8779,7 @@
         "gameweek": 16,
         "match": "Sassuolo v Parma",
         "profit": 0.85,
-        "cumulative": -59.87
+        "cumulative": -60.3
       },
       {
         "div": "D1",
@@ -8771,7 +8787,7 @@
         "gameweek": 14,
         "match": "Augsburg v Paderborn",
         "profit": 0.6,
-        "cumulative": -59.27
+        "cumulative": -59.7
       },
       {
         "div": "D1",
@@ -8779,7 +8795,7 @@
         "gameweek": 14,
         "match": "Bayer Leverkusen v Eintracht Frankfurt",
         "profit": 0.44,
-        "cumulative": -58.83
+        "cumulative": -59.26
       },
       {
         "div": "D1",
@@ -8787,7 +8803,7 @@
         "gameweek": 14,
         "match": "Elversberg v Hamburger SV",
         "profit": -1.0,
-        "cumulative": -59.83
+        "cumulative": -60.26
       },
       {
         "div": "D1",
@@ -8795,7 +8811,7 @@
         "gameweek": 14,
         "match": "Mainz 05 v 1. FC K\u00f6ln",
         "profit": -1.0,
-        "cumulative": -60.83
+        "cumulative": -61.26
       },
       {
         "div": "E0",
@@ -8803,7 +8819,7 @@
         "gameweek": 16,
         "match": "Bournemouth v Coventry",
         "profit": -1.0,
-        "cumulative": -61.83
+        "cumulative": -62.26
       },
       {
         "div": "E0",
@@ -8811,7 +8827,7 @@
         "gameweek": 16,
         "match": "Leeds United v Fulham",
         "profit": 0.8,
-        "cumulative": -61.03
+        "cumulative": -61.46
       },
       {
         "div": "E0",
@@ -8819,7 +8835,7 @@
         "gameweek": 16,
         "match": "Manchester City v Hull City",
         "profit": 0.22,
-        "cumulative": -60.81
+        "cumulative": -61.24
       },
       {
         "div": "SP1",
@@ -8827,7 +8843,15 @@
         "gameweek": 17,
         "match": "Valencia v Espanyol",
         "profit": -1.0,
-        "cumulative": -61.81
+        "cumulative": -62.24
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-19T15:30:00",
+        "gameweek": 17,
+        "match": "Excelsior v AZ Alkmaar",
+        "profit": 0.73,
+        "cumulative": -61.51
       },
       {
         "div": "I1",
@@ -8835,7 +8859,7 @@
         "gameweek": 16,
         "match": "Milan v Como",
         "profit": -1.0,
-        "cumulative": -62.81
+        "cumulative": -62.51
       },
       {
         "div": "D1",
@@ -8843,7 +8867,7 @@
         "gameweek": 14,
         "match": "RB Leipzig v Borussia Dortmund",
         "profit": -1.0,
-        "cumulative": -63.81
+        "cumulative": -63.51
       },
       {
         "div": "E0",
@@ -8851,7 +8875,7 @@
         "gameweek": 16,
         "match": "Liverpool v Tottenham Hotspur",
         "profit": 0.83,
-        "cumulative": -62.98
+        "cumulative": -62.68
       },
       {
         "div": "SP1",
@@ -8859,7 +8883,15 @@
         "gameweek": 17,
         "match": "Osasuna v Villarreal",
         "profit": 1.15,
-        "cumulative": -61.83
+        "cumulative": -61.53
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-19T17:45:00",
+        "gameweek": 17,
+        "match": "Fortuna Sittard v Sparta Rotterdam",
+        "profit": -1.0,
+        "cumulative": -62.53
       },
       {
         "div": "P1",
@@ -8867,7 +8899,7 @@
         "gameweek": 15,
         "match": "Alverca v Gil Vicente",
         "profit": -1.0,
-        "cumulative": -62.83
+        "cumulative": -63.53
       },
       {
         "div": "I1",
@@ -8875,7 +8907,15 @@
         "gameweek": 16,
         "match": "Roma v Juventus",
         "profit": -1.0,
-        "cumulative": -63.83
+        "cumulative": -64.53
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-19T20:00:00",
+        "gameweek": 17,
+        "match": "FC Utrecht v SC Heerenveen",
+        "profit": -1.0,
+        "cumulative": -65.53
       },
       {
         "div": "SP1",
@@ -8883,7 +8923,7 @@
         "gameweek": 17,
         "match": "Barcelona v Real Sociedad",
         "profit": 0.1,
-        "cumulative": -63.73
+        "cumulative": -65.43
       },
       {
         "div": "P1",
@@ -8891,7 +8931,15 @@
         "gameweek": 15,
         "match": "Arouca v Casa Pia AC",
         "profit": -1.0,
-        "cumulative": -64.73
+        "cumulative": -66.43
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-20T11:15:00",
+        "gameweek": 17,
+        "match": "NEC Nijmegen v ADO Den Haag",
+        "profit": 0.4,
+        "cumulative": -66.03
       },
       {
         "div": "I1",
@@ -8899,7 +8947,7 @@
         "gameweek": 16,
         "match": "Fiorentina v Bologna",
         "profit": 2.25,
-        "cumulative": -62.48
+        "cumulative": -63.78
       },
       {
         "div": "SP1",
@@ -8907,7 +8955,23 @@
         "gameweek": 17,
         "match": "Rayo Vallecano v M\u00e1laga",
         "profit": 0.57,
+        "cumulative": -63.21
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-20T13:30:00",
+        "gameweek": 17,
+        "match": "Cambuur v FC Groningen",
+        "profit": 1.3,
         "cumulative": -61.91
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-20T13:30:00",
+        "gameweek": 17,
+        "match": "Feyenoord v FC Twente",
+        "profit": 1.8,
+        "cumulative": -60.11
       },
       {
         "div": "E0",
@@ -8915,7 +8979,7 @@
         "gameweek": 16,
         "match": "Brighton and Hove Albion v Ipswich",
         "profit": 0.29,
-        "cumulative": -61.62
+        "cumulative": -59.82
       },
       {
         "div": "E0",
@@ -8923,7 +8987,7 @@
         "gameweek": 16,
         "match": "Nottingham Forest v Everton",
         "profit": 1.1,
-        "cumulative": -60.52
+        "cumulative": -58.72
       },
       {
         "div": "E0",
@@ -8931,7 +8995,7 @@
         "gameweek": 16,
         "match": "Sunderland v Crystal Palace",
         "profit": -1.0,
-        "cumulative": -61.52
+        "cumulative": -59.72
       },
       {
         "div": "I1",
@@ -8939,7 +9003,7 @@
         "gameweek": 16,
         "match": "Torino v Cagliari",
         "profit": 0.95,
-        "cumulative": -60.57
+        "cumulative": -58.77
       },
       {
         "div": "I1",
@@ -8947,7 +9011,7 @@
         "gameweek": 16,
         "match": "Venezia v Monza",
         "profit": -1.0,
-        "cumulative": -61.57
+        "cumulative": -59.77
       },
       {
         "div": "D1",
@@ -8955,7 +9019,7 @@
         "gameweek": 14,
         "match": "Freiburg v VfB Stuttgart",
         "profit": 0.85,
-        "cumulative": -60.72
+        "cumulative": -58.92
       },
       {
         "div": "SP1",
@@ -8963,7 +9027,7 @@
         "gameweek": 17,
         "match": "Celta Vigo v Atl\u00e9tico Madrid",
         "profit": 0.91,
-        "cumulative": -59.81
+        "cumulative": -58.01
       },
       {
         "div": "P1",
@@ -8971,7 +9035,15 @@
         "gameweek": 15,
         "match": "Nacional v Moreirense",
         "profit": -1.0,
-        "cumulative": -60.81
+        "cumulative": -59.01
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-20T15:45:00",
+        "gameweek": 17,
+        "match": "Go Ahead Eagles v Ajax",
+        "profit": -1.0,
+        "cumulative": -60.01
       },
       {
         "div": "D1",
@@ -8979,7 +9051,7 @@
         "gameweek": 14,
         "match": "Union Berlin v Hoffenheim",
         "profit": 0.75,
-        "cumulative": -60.06
+        "cumulative": -59.26
       },
       {
         "div": "E0",
@@ -8987,7 +9059,7 @@
         "gameweek": 16,
         "match": "Arsenal v Manchester United",
         "profit": 0.36,
-        "cumulative": -59.7
+        "cumulative": -58.9
       },
       {
         "div": "I1",
@@ -8995,7 +9067,7 @@
         "gameweek": 16,
         "match": "Genoa v Udinese",
         "profit": -1.0,
-        "cumulative": -60.7
+        "cumulative": -59.9
       },
       {
         "div": "SP1",
@@ -9003,7 +9075,7 @@
         "gameweek": 17,
         "match": "Deportivo Alav\u00e9s v Elche",
         "profit": 0.75,
-        "cumulative": -59.95
+        "cumulative": -59.15
       },
       {
         "div": "SP1",
@@ -9011,7 +9083,7 @@
         "gameweek": 17,
         "match": "Getafe v Levante",
         "profit": -1.0,
-        "cumulative": -60.95
+        "cumulative": -60.15
       },
       {
         "div": "P1",
@@ -9019,7 +9091,7 @@
         "gameweek": 15,
         "match": "Estrela da Amadora v Mar\u00edtimo",
         "profit": -1.0,
-        "cumulative": -61.95
+        "cumulative": -61.15
       },
       {
         "div": "D1",
@@ -9027,7 +9099,15 @@
         "gameweek": 14,
         "match": "Schalke 04 v Borussia M\u00f6nchengladbach",
         "profit": 1.1,
-        "cumulative": -60.85
+        "cumulative": -60.05
+      },
+      {
+        "div": "N1",
+        "kickoff": "2026-12-20T19:00:00",
+        "gameweek": 17,
+        "match": "PSV Eindhoven v PEC Zwolle",
+        "profit": 0.08,
+        "cumulative": -59.97
       },
       {
         "div": "I1",
@@ -9035,7 +9115,7 @@
         "gameweek": 16,
         "match": "Atalanta v Napoli",
         "profit": -1.0,
-        "cumulative": -61.85
+        "cumulative": -60.97
       },
       {
         "div": "SP1",
@@ -9043,7 +9123,7 @@
         "gameweek": 17,
         "match": "Deportivo A Coru\u00f1a v Real Madrid",
         "profit": 0.2,
-        "cumulative": -61.65
+        "cumulative": -60.77
       },
       {
         "div": "P1",
@@ -9051,7 +9131,7 @@
         "gameweek": 15,
         "match": "Santa Clara v Vit\u00f3ria de Guimar\u00e3es",
         "profit": -1.0,
-        "cumulative": -62.65
+        "cumulative": -61.77
       },
       {
         "div": "P1",
@@ -9059,7 +9139,7 @@
         "gameweek": 15,
         "match": "Rio Ave v Benfica",
         "profit": 0.09,
-        "cumulative": -62.56
+        "cumulative": -61.68
       },
       {
         "div": "E0",
@@ -9067,7 +9147,7 @@
         "gameweek": 16,
         "match": "Chelsea v Aston Villa",
         "profit": 2.4,
-        "cumulative": -60.16
+        "cumulative": -59.28
       },
       {
         "div": "SP1",
@@ -9075,7 +9155,7 @@
         "gameweek": 17,
         "match": "Athletic Club v Real Betis",
         "profit": 0.91,
-        "cumulative": -59.25
+        "cumulative": -58.37
       },
       {
         "div": "P1",
@@ -9083,7 +9163,7 @@
         "gameweek": 15,
         "match": "Famalic\u00e3o v FC Porto",
         "profit": 0.4,
-        "cumulative": -58.85
+        "cumulative": -57.97
       },
       {
         "div": "P1",
@@ -9091,7 +9171,7 @@
         "gameweek": 15,
         "match": "Braga v Acad\u00e9mico Viseu",
         "profit": 0.4,
-        "cumulative": -58.45
+        "cumulative": -57.57
       },
       {
         "div": "P1",
@@ -9099,7 +9179,7 @@
         "gameweek": 15,
         "match": "Sporting CP v Estoril",
         "profit": 0.14,
-        "cumulative": -58.31
+        "cumulative": -57.43
       }
     ],
     "bestBets": [
@@ -10778,18 +10858,18 @@
         1,
         7
       ],
-      "settledBets": 171,
-      "pendingBets": 11,
+      "settledBets": 172,
+      "pendingBets": 10,
       "wins": 92,
-      "losses": 79,
-      "hitRate": 53.8,
-      "baselineHitRate": 42.1,
-      "edge": 11.7,
-      "logLoss": 0.979,
-      "pricedBets": 171,
-      "profit": -14.83,
-      "staked": 171.0,
-      "roi": -8.7,
+      "losses": 80,
+      "hitRate": 53.5,
+      "baselineHitRate": 41.9,
+      "edge": 11.6,
+      "logLoss": 0.98,
+      "pricedBets": 172,
+      "profit": -15.83,
+      "staked": 172.0,
+      "roi": -9.2,
       "calibration": [
         {
           "label": "0-40%",
@@ -10799,9 +10879,9 @@
         },
         {
           "label": "40-45%",
-          "bets": 27,
-          "avgProb": 42.3,
-          "hitRate": 44.4
+          "bets": 28,
+          "avgProb": 42.2,
+          "hitRate": 42.9
         },
         {
           "label": "45-50%",
@@ -10902,12 +10982,12 @@
         {
           "gameweek": 8,
           "bets": 10,
-          "settled": 9,
+          "settled": 10,
           "hits": 5,
-          "hitRate": 55.6,
-          "profit": -1.73,
-          "cumulativeProfit": -11.7,
-          "status": "partial"
+          "hitRate": 50.0,
+          "profit": -2.73,
+          "cumulativeProfit": -12.7,
+          "status": "complete"
         },
         {
           "gameweek": 9,
@@ -10916,7 +10996,7 @@
           "hits": 6,
           "hitRate": 60.0,
           "profit": 0.45,
-          "cumulativeProfit": -11.25,
+          "cumulativeProfit": -12.25,
           "status": "complete"
         },
         {
@@ -10926,7 +11006,7 @@
           "hits": 6,
           "hitRate": 60.0,
           "profit": 0.79,
-          "cumulativeProfit": -10.46,
+          "cumulativeProfit": -11.46,
           "status": "complete"
         },
         {
@@ -10936,7 +11016,7 @@
           "hits": 8,
           "hitRate": 80.0,
           "profit": 5.02,
-          "cumulativeProfit": -5.44,
+          "cumulativeProfit": -6.44,
           "status": "complete"
         },
         {
@@ -10946,7 +11026,7 @@
           "hits": 5,
           "hitRate": 50.0,
           "profit": -1.8,
-          "cumulativeProfit": -7.24,
+          "cumulativeProfit": -8.24,
           "status": "complete"
         },
         {
@@ -10956,7 +11036,7 @@
           "hits": 5,
           "hitRate": 50.0,
           "profit": -2.21,
-          "cumulativeProfit": -9.45,
+          "cumulativeProfit": -10.45,
           "status": "complete"
         },
         {
@@ -10966,7 +11046,7 @@
           "hits": 3,
           "hitRate": 30.0,
           "profit": -5.69,
-          "cumulativeProfit": -15.14,
+          "cumulativeProfit": -16.14,
           "status": "complete"
         },
         {
@@ -10976,7 +11056,7 @@
           "hits": 8,
           "hitRate": 66.7,
           "profit": 1.9,
-          "cumulativeProfit": -13.24,
+          "cumulativeProfit": -14.24,
           "status": "complete"
         },
         {
@@ -10986,7 +11066,7 @@
           "hits": 4,
           "hitRate": 40.0,
           "profit": -4.68,
-          "cumulativeProfit": -17.92,
+          "cumulativeProfit": -18.92,
           "status": "complete"
         },
         {
@@ -10996,7 +11076,7 @@
           "hits": 8,
           "hitRate": 80.0,
           "profit": 3.09,
-          "cumulativeProfit": -14.83,
+          "cumulativeProfit": -15.83,
           "status": "complete"
         },
         {
@@ -11014,10 +11094,10 @@
         {
           "pick": "H",
           "label": "Home",
-          "bets": 125,
+          "bets": 126,
           "hits": 64,
-          "hitRate": 51.2,
-          "profit": -14.1
+          "hitRate": 50.8,
+          "profit": -15.1
         },
         {
           "pick": "D",
@@ -12247,11 +12327,19 @@
         },
         {
           "div": "SP1",
+          "kickoff": "2026-12-09T19:00:00",
+          "gameweek": 8,
+          "match": "Rayo Vallecano v Athletic Club",
+          "profit": -1.0,
+          "cumulative": -14.24
+        },
+        {
+          "div": "SP1",
           "kickoff": "2026-12-11T20:00:00",
           "gameweek": 16,
           "match": "Elche v Sevilla",
           "profit": -1.0,
-          "cumulative": -14.24
+          "cumulative": -15.24
         },
         {
           "div": "SP1",
@@ -12259,7 +12347,7 @@
           "gameweek": 16,
           "match": "Levante v Deportivo Alav\u00e9s",
           "profit": -1.0,
-          "cumulative": -15.24
+          "cumulative": -16.24
         },
         {
           "div": "SP1",
@@ -12267,7 +12355,7 @@
           "gameweek": 16,
           "match": "Villarreal v Rayo Vallecano",
           "profit": 0.6,
-          "cumulative": -14.64
+          "cumulative": -15.64
         },
         {
           "div": "SP1",
@@ -12275,7 +12363,7 @@
           "gameweek": 16,
           "match": "M\u00e1laga v Barcelona",
           "profit": 0.09,
-          "cumulative": -14.55
+          "cumulative": -15.55
         },
         {
           "div": "SP1",
@@ -12283,7 +12371,7 @@
           "gameweek": 16,
           "match": "Real Betis v Racing Santander",
           "profit": -1.0,
-          "cumulative": -15.55
+          "cumulative": -16.55
         },
         {
           "div": "SP1",
@@ -12291,7 +12379,7 @@
           "gameweek": 16,
           "match": "Atl\u00e9tico Madrid v Valencia",
           "profit": -1.0,
-          "cumulative": -16.55
+          "cumulative": -17.55
         },
         {
           "div": "SP1",
@@ -12299,7 +12387,7 @@
           "gameweek": 16,
           "match": "Deportivo A Coru\u00f1a v Athletic Club",
           "profit": -1.0,
-          "cumulative": -17.55
+          "cumulative": -18.55
         },
         {
           "div": "SP1",
@@ -12307,7 +12395,7 @@
           "gameweek": 16,
           "match": "Real Sociedad v Getafe",
           "profit": 0.53,
-          "cumulative": -17.02
+          "cumulative": -18.02
         },
         {
           "div": "SP1",
@@ -12315,7 +12403,7 @@
           "gameweek": 16,
           "match": "Real Madrid v Osasuna",
           "profit": 0.1,
-          "cumulative": -16.92
+          "cumulative": -17.92
         },
         {
           "div": "SP1",
@@ -12323,7 +12411,7 @@
           "gameweek": 16,
           "match": "Espanyol v Celta Vigo",
           "profit": -1.0,
-          "cumulative": -17.92
+          "cumulative": -18.92
         },
         {
           "div": "SP1",
@@ -12331,7 +12419,7 @@
           "gameweek": 17,
           "match": "Sevilla v Racing Santander",
           "profit": 0.5,
-          "cumulative": -17.42
+          "cumulative": -18.42
         },
         {
           "div": "SP1",
@@ -12339,7 +12427,7 @@
           "gameweek": 17,
           "match": "Valencia v Espanyol",
           "profit": -1.0,
-          "cumulative": -18.42
+          "cumulative": -19.42
         },
         {
           "div": "SP1",
@@ -12347,7 +12435,7 @@
           "gameweek": 17,
           "match": "Osasuna v Villarreal",
           "profit": 1.15,
-          "cumulative": -17.27
+          "cumulative": -18.27
         },
         {
           "div": "SP1",
@@ -12355,7 +12443,7 @@
           "gameweek": 17,
           "match": "Barcelona v Real Sociedad",
           "profit": 0.1,
-          "cumulative": -17.17
+          "cumulative": -18.17
         },
         {
           "div": "SP1",
@@ -12363,7 +12451,7 @@
           "gameweek": 17,
           "match": "Rayo Vallecano v M\u00e1laga",
           "profit": 0.57,
-          "cumulative": -16.6
+          "cumulative": -17.6
         },
         {
           "div": "SP1",
@@ -12371,7 +12459,7 @@
           "gameweek": 17,
           "match": "Celta Vigo v Atl\u00e9tico Madrid",
           "profit": 0.91,
-          "cumulative": -15.69
+          "cumulative": -16.69
         },
         {
           "div": "SP1",
@@ -12379,7 +12467,7 @@
           "gameweek": 17,
           "match": "Deportivo Alav\u00e9s v Elche",
           "profit": 0.75,
-          "cumulative": -14.94
+          "cumulative": -15.94
         },
         {
           "div": "SP1",
@@ -12387,7 +12475,7 @@
           "gameweek": 17,
           "match": "Getafe v Levante",
           "profit": -1.0,
-          "cumulative": -15.94
+          "cumulative": -16.94
         },
         {
           "div": "SP1",
@@ -12395,7 +12483,7 @@
           "gameweek": 17,
           "match": "Deportivo A Coru\u00f1a v Real Madrid",
           "profit": 0.2,
-          "cumulative": -15.74
+          "cumulative": -16.74
         },
         {
           "div": "SP1",
@@ -12403,7 +12491,7 @@
           "gameweek": 17,
           "match": "Athletic Club v Real Betis",
           "profit": 0.91,
-          "cumulative": -14.83
+          "cumulative": -15.83
         }
       ],
       "bestBets": [
@@ -18087,25 +18175,25 @@
     },
     "N1": {
       "name": "Eredivisie",
-      "asOf": "2026-12-13",
-      "totalBets": 144,
+      "asOf": "2026-12-20",
+      "totalBets": 153,
       "backfilledBets": 99,
       "backfilledGameweeks": [
         1,
         11
       ],
-      "settledBets": 142,
+      "settledBets": 151,
       "pendingBets": 2,
-      "wins": 72,
-      "losses": 70,
-      "hitRate": 50.7,
-      "baselineHitRate": 35.2,
-      "edge": 15.5,
-      "logLoss": 1.027,
-      "pricedBets": 142,
-      "profit": -25.96,
-      "staked": 142.0,
-      "roi": -18.3,
+      "wins": 78,
+      "losses": 73,
+      "hitRate": 51.7,
+      "baselineHitRate": 35.1,
+      "edge": 16.6,
+      "logLoss": 1.019,
+      "pricedBets": 151,
+      "profit": -24.08,
+      "staked": 151.0,
+      "roi": -15.9,
       "calibration": [
         {
           "label": "0-40%",
@@ -18115,33 +18203,33 @@
         },
         {
           "label": "40-45%",
-          "bets": 18,
+          "bets": 19,
           "avgProb": 42.7,
-          "hitRate": 33.3
+          "hitRate": 36.8
         },
         {
           "label": "45-50%",
-          "bets": 27,
+          "bets": 30,
           "avgProb": 47.6,
-          "hitRate": 40.7
+          "hitRate": 43.3
         },
         {
           "label": "50-55%",
-          "bets": 25,
-          "avgProb": 53.1,
-          "hitRate": 48.0
+          "bets": 27,
+          "avgProb": 53.2,
+          "hitRate": 44.4
         },
         {
           "label": "55-60%",
-          "bets": 15,
+          "bets": 16,
           "avgProb": 57.6,
-          "hitRate": 73.3
+          "hitRate": 75.0
         },
         {
           "label": "60-100%",
-          "bets": 49,
+          "bets": 51,
           "avgProb": 67.1,
-          "hitRate": 57.1
+          "hitRate": 58.8
         }
       ],
       "byGameweek": [
@@ -18304,16 +18392,26 @@
           "profit": -2.44,
           "cumulativeProfit": -25.96,
           "status": "partial"
+        },
+        {
+          "gameweek": 17,
+          "bets": 9,
+          "settled": 9,
+          "hits": 6,
+          "hitRate": 66.7,
+          "profit": 1.88,
+          "cumulativeProfit": -24.08,
+          "status": "complete"
         }
       ],
       "byPick": [
         {
           "pick": "H",
           "label": "Home",
-          "bets": 86,
-          "hits": 37,
-          "hitRate": 43.0,
-          "profit": -32.2
+          "bets": 90,
+          "hits": 40,
+          "hitRate": 44.4,
+          "profit": -32.15
         },
         {
           "pick": "D",
@@ -18326,10 +18424,10 @@
         {
           "pick": "A",
           "label": "Away",
-          "bets": 56,
-          "hits": 35,
-          "hitRate": 62.5,
-          "profit": 6.24
+          "bets": 61,
+          "hits": 38,
+          "hitRate": 62.3,
+          "profit": 8.07
         }
       ],
       "bankroll": [
@@ -19468,9 +19566,91 @@
           "match": "Ajax v Cambuur",
           "profit": 0.29,
           "cumulative": -25.96
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-18T19:00:00",
+          "gameweek": 17,
+          "match": "Telstar v Willem II",
+          "profit": 0.57,
+          "cumulative": -25.39
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-19T15:30:00",
+          "gameweek": 17,
+          "match": "Excelsior v AZ Alkmaar",
+          "profit": 0.73,
+          "cumulative": -24.66
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-19T17:45:00",
+          "gameweek": 17,
+          "match": "Fortuna Sittard v Sparta Rotterdam",
+          "profit": -1.0,
+          "cumulative": -25.66
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-19T20:00:00",
+          "gameweek": 17,
+          "match": "FC Utrecht v SC Heerenveen",
+          "profit": -1.0,
+          "cumulative": -26.66
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-20T11:15:00",
+          "gameweek": 17,
+          "match": "NEC Nijmegen v ADO Den Haag",
+          "profit": 0.4,
+          "cumulative": -26.26
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-20T13:30:00",
+          "gameweek": 17,
+          "match": "Cambuur v FC Groningen",
+          "profit": 1.3,
+          "cumulative": -24.96
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-20T13:30:00",
+          "gameweek": 17,
+          "match": "Feyenoord v FC Twente",
+          "profit": 1.8,
+          "cumulative": -23.16
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-20T15:45:00",
+          "gameweek": 17,
+          "match": "Go Ahead Eagles v Ajax",
+          "profit": -1.0,
+          "cumulative": -24.16
+        },
+        {
+          "div": "N1",
+          "kickoff": "2026-12-20T19:00:00",
+          "gameweek": 17,
+          "match": "PSV Eindhoven v PEC Zwolle",
+          "profit": 0.08,
+          "cumulative": -24.08
         }
       ],
       "bestBets": [
+        {
+          "div": "N1",
+          "gameweek": 17,
+          "date": "20/12/2026",
+          "match": "Feyenoord v FC Twente",
+          "pick": "A",
+          "result": "A",
+          "pickProb": 47.0,
+          "profit": 1.8
+        },
         {
           "div": "N1",
           "gameweek": 1,
@@ -19490,16 +19670,6 @@
           "result": "A",
           "pickProb": 40.3,
           "profit": 1.45
-        },
-        {
-          "div": "N1",
-          "gameweek": 7,
-          "date": "19/09/2026",
-          "match": "Willem II v Fortuna Sittard",
-          "pick": "A",
-          "result": "A",
-          "pickProb": 47.2,
-          "profit": 1.38
         }
       ],
       "worstBets": [

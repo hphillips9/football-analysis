@@ -10,7 +10,8 @@ model.py. Their public names are re-exported here so existing imports
 
 import pandas as pd
 
-from bet_schema import BET_KEY, round_for, season_for
+import competitions
+from bet_schema import BET_KEY, add_missing_columns, round_for, season_for, write_bets
 from elo import is_cup
 from european import results_for_elo
 from load_data import read_matches
@@ -43,6 +44,9 @@ from model import (  # noqa: F401 - re-exported
 
 
 BETS_PATH = "data/raw/Bets.csv"
+
+# A postponed game is predicted again once it's this close to its new date
+REPREDICT_WINDOW = pd.Timedelta(days=7)
 
 
 # ============================================================
@@ -253,6 +257,66 @@ def add_bets(predictions, bets_path=BETS_PATH):
     )
 
     return len(new_bets)
+
+
+def postponed_bets(divs=None, bets_path=BETS_PATH, now=None):
+    """
+    Unsettled league bets on postponed games that are now due: from an
+    earlier gameweek than their competition's latest, and kicking off
+    within REPREDICT_WINDOW of ``now`` (UK time). Their dates are already
+    the new ones (fetch_fixtures.reschedule_bets), but the prediction was
+    made for the original round, maybe months ago.
+    """
+
+    if now is None:
+        now = pd.Timestamp.now(tz="Europe/London").tz_localize(None)
+
+    bets = pd.read_csv(bets_path)
+    bets = bets[
+        (bets["Season"] == competitions.CURRENT_SEASON)
+        & bets["Div"].isin(competitions.leagues(divs))
+    ]
+    latest = bets.groupby("Div")["Gameweek"].transform("max")
+    kickoff = pd.to_datetime(bets["Date"] + " " + bets["Time"], dayfirst=True)
+
+    return bets[
+        bets["ActualResult"].isna()
+        & (bets["Gameweek"] < latest)
+        & (kickoff > now)
+        & (kickoff <= now + REPREDICT_WINDOW)
+    ]
+
+
+def repredict(due, trained, bets_path=BETS_PATH):
+    """
+    Score the ``due`` bets (postponed_bets) again on today's ratings and
+    form, replacing their pick and probabilities. Runs every day until
+    kick-off, so the last one counts. Returns how many were scored.
+    """
+
+    results = predict_round(
+        due[["Div", "Gameweek", "Date", "Time", "HomeTeam", "AwayTeam"]],
+        trained, source_name="Bets.csv",
+    )
+
+    bets = add_missing_columns(pd.read_csv(bets_path))
+    probs = list(PROB_COLUMNS.values())
+
+    for i, (_, new) in zip(due.index, results.iterrows()):
+        old = bets.loc[i]
+        print(
+            f"{old['Div']}: {old['HomeTeam']} v {old['AwayTeam']} (GW{old['Gameweek']:g}, now "
+            f"{old['Date']}) predicted again: {old['PredictedResult']} "
+            f"{'/'.join(f'{old[c]:.1f}' for c in probs)} -> {new['Prediction']} "
+            f"{'/'.join(f'{new[c]:.1f}' for c in probs)}"
+        )
+        bets.loc[i, "PredictedResult"] = new["Prediction"]
+        for column in probs:
+            bets.loc[i, column] = round(float(new[column]), 1)
+
+    write_bets(bets, bets_path)
+
+    return len(due)
 
 
 def print_predictions(results):

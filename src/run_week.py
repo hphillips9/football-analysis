@@ -11,12 +11,15 @@ Always:
        Europa League and Conference League results from FotMob (they
        move the Elo ratings - see elo.py's shared scale)
     2. Settle any pending bets in data/raw/Bets.csv
-    3. Rebuild data/processed/all_matches.csv (results + FotMob xG, Understat backup),
+    3. Rebuild data/processed/all_matches.csv (results + xG: football-data.co.uk
+       this season, FotMob caches for past ones, Understat backup),
        plus the Champions League rows (Div "CL", 90-minute results) from
        the FotMob caches
     4. Backfill gameweek / probabilities on any Bets.csv rows missing them
     5. Pull each competition's next round from football-data.org, predict
        them and append the new bets to Bets.csv (skipped by --no-predict).
+       A postponed league game is predicted again, on current form, in
+       the week before its new date.
        The Champions League is predicted by its own European model and its
        bets carry Round + MatchId; they settle on the 90-minute result from
        the FotMob cache. Then any upcoming CL bet without odds is priced
@@ -51,7 +54,9 @@ from future_games_parser import build_future_fixtures
 from load_data import build_dataset
 from predict_next_matches import (
     load_model,
+    postponed_bets,
     predict_round,
+    repredict,
     add_bets,
     print_predictions,
     PROB_COLUMNS,
@@ -155,10 +160,28 @@ def _predict_next_round(divs, status):
         print(f"Skipping predictions - {exc}")
         return
 
-    if future is None:
+    trained = None
+
+    if future is not None:
+        trained = load_model()
+        _add_next_round(future, trained, status)
+
+    # After the new round is in, so a game postponed from the last one counts as earlier
+    due = postponed_bets(divs)
+
+    if due.empty:
         return
 
-    trained = load_model()
+    trained = trained or load_model()
+
+    for div, bets in due.groupby("Div", sort=False):
+        try:
+            repredict(bets, trained)
+        except Exception as exc:
+            status.fail(div, exc)
+
+
+def _add_next_round(future, trained, status):
 
     # One round per competition, each on its own (D14)
     for div, fixtures in future.groupby("Div", sort=False):

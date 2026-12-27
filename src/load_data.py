@@ -76,11 +76,10 @@ SEASON_FILE_RE = re.compile(r"results_(\d{2})-(\d{2})\.csv$", re.IGNORECASE)
 XG_COLUMNS = ["Div", "Season", "HomeTeam", "AwayTeam", "HomeXG", "AwayXG"]
 
 # Where each match's xG comes from, first choice first (XGSource).
-# football-data.co.uk's HxG/AxG (2026-27 on) is the same Opta data as
-# FotMob's but frozen when first published, while FotMob is re-fetched
-# until Opta's revisions settle (FOTMOB_REFETCH_DAYS) - so FotMob wins
-# where it has the match and football-data fills the gaps.
-XG_PRIORITY = ["FotMob", "football-data", "Understat"]
+# football-data.co.uk's HxG/AxG columns start in 2026-27. Earlier seasons
+# use the FotMob caches already on file; league xG is no longer fetched
+# from FotMob, whose terms don't allow bulk collection (Dec 2026).
+XG_PRIORITY = ["football-data", "FotMob", "Understat"]
 
 
 def competition_dir(div, raw_dir=RAW_DIR):
@@ -341,7 +340,7 @@ def _load_xg_seasons(
 
 
 # ============================================================
-# FOTMOB (OPTA) XG - PRIMARY SOURCE
+# FOTMOB (OPTA) XG - PAST SEASONS, FROM THE CACHES
 # ============================================================
 
 def parse_page_props(html, endpoint, params):
@@ -489,30 +488,26 @@ def _fetch_fotmob_season(season, cache_path, league_id):
     )[FOTMOB_CACHE_COLUMNS]
 
 
-def fetch_fotmob_xg(
-    div,
-    seasons,
-    raw_dir=RAW_DIR,
-    refresh_current=True,
-    verbose=False
-):
+def load_fotmob_xg(div, seasons, raw_dir=RAW_DIR, verbose=False):
     """
     Return combined FotMob (Opta) xG for every season in ``seasons`` of
-    competition ``div`` (empty if FotMob has no id for it).
+    competition ``div`` that has a cache file. Never uses the network: a
+    season without a cache is left out.
     """
 
-    league_id = competitions.get(div)["fotmob"]
-
-    if league_id is None:
-        return pd.DataFrame(columns=XG_COLUMNS)
+    cache_dir = competition_dir(div, raw_dir)
+    cached = {
+        label: season for label, season in seasons.items()
+        if (cache_dir / f"fotmob_{label}.csv").exists()
+    }
 
     return _load_xg_seasons(
         "FotMob",
-        lambda season, cache_path: _fetch_fotmob_season(season, cache_path, league_id),
+        None,  # every season left has a cache, so nothing is fetched
         div,
-        seasons,
-        competition_dir(div, raw_dir),
-        refresh_current=refresh_current,
+        cached,
+        cache_dir,
+        refresh_current=False,
         verbose=verbose
     )
 
@@ -589,8 +584,8 @@ def merge_xg(matches, fotmob, understat, alias_map):
     """
     Left-join xG onto the match history by competition, season and
     teams. Each row takes its xG from the first source in XG_PRIORITY
-    that has both sides of it: FotMob, then football-data.co.uk's own
-    HxG/AxG columns (where the results file has them), then Understat.
+    that has both sides of it: football-data.co.uk's own HxG/AxG columns
+    (where the results file has them), then FotMob, then Understat.
     XGSource records which one was used.
     """
 
@@ -870,13 +865,7 @@ def _build_competition(div, alias_map, raw_dir, refresh_current, verbose):
 
     seasons = discover_seasons(div, raw_dir)
 
-    fotmob = fetch_fotmob_xg(
-        div,
-        seasons,
-        raw_dir=raw_dir,
-        refresh_current=refresh_current,
-        verbose=verbose
-    )
+    fotmob = load_fotmob_xg(div, seasons, raw_dir=raw_dir, verbose=verbose)
 
     understat = fetch_understat_xg(
         div,
@@ -901,7 +890,7 @@ def build_dataset(
     """
     Rebuild ``data/processed/all_matches.csv`` from the raw result
     files of each competition in ``divs`` (default: the enabled ones)
-    plus xG from FotMob (Opta), football-data.co.uk or Understat, in
+    plus xG from football-data.co.uk, the FotMob caches or Understat, in
     that order of preference. Returns the resulting DataFrame.
 
     With ``cups`` the European rows follow - CL, EL and ECL
@@ -953,11 +942,11 @@ def build_dataset(
         report(matches)
     else:
         covered = (~(matches["HomeXG"].isna() | matches["AwayXG"].isna())).mean()
-        backup = (matches["XGSource"] != "FotMob").sum()
+        sources = matches["XGSource"].value_counts()
         print(
             f"Built {len(matches)} matches "
-            f"({covered * 100:.1f}% xG coverage, "
-            f"{backup} from football-data/Understat backup)"
+            f"({covered * 100:.1f}% xG coverage: "
+            f"{', '.join(f'{n} {name}' for name, n in sources.items())})"
         )
 
     matches = add_match_info(
@@ -984,8 +973,8 @@ def main():
     parser = argparse.ArgumentParser(
         description=(
             "Build data/processed/all_matches.csv from the enabled "
-            "competitions' results and xG (FotMob, then football-data.co.uk, "
-            "then Understat)."
+            "competitions' results and xG (football-data.co.uk, then the "
+            "FotMob caches, then Understat)."
         )
     )
     parser.add_argument(
@@ -997,7 +986,7 @@ def main():
         "--no-refresh",
         action="store_true",
         help=(
-            "Use cached FotMob/Understat data for every season, including "
+            "Use cached Understat data for every season, including "
             "the current one (no network calls if the caches are populated)."
         )
     )

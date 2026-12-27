@@ -5,6 +5,7 @@ Tests for load_data's xG cascade and FotMob rate-limit handling.
 """
 
 import sys
+import tempfile
 from pathlib import Path
 
 import pandas as pd
@@ -36,21 +37,24 @@ def _xg(rows):
     )
 
 
-def test_cascade_prefers_fotmob_then_football_data_then_understat():
-    fotmob = _xg([("Arsenal", "Chelsea", 1.1, 0.15)])
+def test_cascade_prefers_football_data_then_fotmob_then_understat():
+    matches = _matches()
+    matches.loc[1, ["HxG", "AxG"]] = None  # Chelsea v Tottenham
+    fotmob = _xg([("Arsenal", "Chelsea", 9.0, 9.0), ("Chelsea", "Spurs", 1.1, 0.15)])
     understat = _xg([
         ("Arsenal", "Chelsea", 9.0, 9.0),
         ("Chelsea", "Spurs", 9.0, 9.0),
         ("Arsenal", "Spurs", 1.4, 0.4),
     ])
 
-    merged = merge_xg(_matches(), fotmob, understat, ALIASES)
+    merged = merge_xg(matches, fotmob, understat, ALIASES)
 
-    assert merged["XGSource"].tolist() == ["FotMob", "football-data", "football-data", "Understat"]
-    assert merged["HomeXG"].tolist() == [1.1, 2.0, 3.0, 1.4]
-    assert merged["AwayXG"].tolist() == [0.15, 0.2, 0.3, 0.4]
+    assert merged["XGSource"].tolist() == ["football-data", "FotMob", "football-data", "Understat"]
+    assert merged["HomeXG"].tolist() == [1.0, 1.1, 3.0, 1.4]
+    assert merged["AwayXG"].tolist() == [0.1, 0.15, 0.3, 0.4]
     # The raw football-data columns are kept as they were
-    assert merged["HxG"].tolist()[:3] == [1.0, 2.0, 3.0]
+    assert merged["HxG"].tolist()[::2] == [1.0, 3.0]
+    assert pd.isna(merged.at[1, "HxG"])
 
 
 def test_cascade_without_football_data_columns_or_any_source():
@@ -61,6 +65,31 @@ def test_cascade_without_football_data_columns_or_any_source():
 
     assert merged["XGSource"].tolist() == [None, "FotMob", None, None]
     assert merged["HomeXG"].isna().tolist() == [True, False, True, True]
+
+
+def test_fotmob_xg_comes_from_the_caches_only():
+    # A season with no cache (a new one) is left out, never fetched
+    def no_network(*args, **kwargs):
+        raise AssertionError("league xG must not be fetched from FotMob")
+
+    get, load_data._fotmob_get = load_data._fotmob_get, no_network
+
+    try:
+        with tempfile.TemporaryDirectory() as raw_dir:
+            folder = load_data.competition_dir("E0", Path(raw_dir))
+            folder.mkdir(parents=True, exist_ok=True)
+            pd.DataFrame({
+                "HomeTeam": ["Arsenal"], "AwayTeam": ["Chelsea"], "HomeXG": [1.1], "AwayXG": [0.2],
+            }).to_csv(folder / "fotmob_25-26.csv", index=False)
+
+            seasons = {"25-26": "2025-2026", "26-27": "2026-2027"}
+            xg = load_data.load_fotmob_xg("E0", seasons, raw_dir=Path(raw_dir))
+            none = load_data.load_fotmob_xg("D1", seasons, raw_dir=Path(raw_dir))
+    finally:
+        load_data._fotmob_get = get
+
+    assert xg["Season"].tolist() == ["25-26"]
+    assert none.empty and list(none.columns) == XG_COLUMNS
 
 
 class _Response:

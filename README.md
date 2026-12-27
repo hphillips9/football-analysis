@@ -118,7 +118,7 @@ One command, [`src/run_week.py`](src/run_week.py), runs the whole cycle:
 | --- | --- |
 | 1 | Fetch new results from football-data.co.uk into `data/raw/<Div>/results_<season>.csv` for each enabled league (`CURRENT_SEASON` in `src/competitions.py`), and this season's CL / EL / ECL results from FotMob |
 | 2 | Settle any pending bets in `data/raw/Bets.csv` (result, the odds used, profit; no odds = unpriced, counted for accuracy only) |
-| 3 | Rebuild `data/processed/all_matches.csv` (results + FotMob/Opta xG, with football-data.co.uk's xG then Understat as backup, cached per season) |
+| 3 | Rebuild `data/processed/all_matches.csv` (results + xG: football-data.co.uk's own columns from 2026-27, the saved FotMob caches for earlier seasons, Understat as backup) |
 | 4 | Backfill gameweek / probabilities on any `Bets.csv` rows missing them |
 | 5 | Pull each competition's next round from football-data.org, predict them, append the bets; then capture Champions League odds onto upcoming CL bets from The Odds API |
 | 6 | Export `web/src/data/*.json` for the website |
@@ -236,7 +236,7 @@ src/
   competitions.py         registry of competitions (codes, ids, model) and which are enabled
   run_status.py           per-competition outcome of a run -> run_status.json
   fetch_results.py        pull new results, settle bets
-  load_data.py            build all_matches.csv (results + FotMob xG; football-data, Understat backup)
+  load_data.py            build all_matches.csv (results + football-data xG; FotMob caches for past seasons, Understat backup)
   fetch_fixtures.py       football-data.org → Future_Fixtures.csv
   future_games_parser.py  Next_Matchweek.txt → Future_Fixtures.csv (fallback)
   predict_next_matches.py  predict the next round, record bets (re-exports the three below)
@@ -286,18 +286,19 @@ pip install -r requirements.txt
 ```
 
 Data sources: match results and odds from
-[football-data.co.uk](https://www.football-data.co.uk/), expected goals from
-[FotMob](https://www.fotmob.com/) (Opta's xG, as shown on BBC and Sky). Any
-match FotMob is missing takes football-data.co.uk's own xG columns (2026-27 on;
-also Opta, but not updated after Opta's revisions), then
-[Understat](https://understat.com/) (via `penaltyblog`).
+[football-data.co.uk](https://www.football-data.co.uk/), league expected goals
+from football-data.co.uk's own xG columns (2026-27 on). Earlier seasons use the
+saved [FotMob](https://www.fotmob.com/) caches (Opta's xG); league xG is no longer
+fetched from FotMob. Any gap takes [Understat](https://understat.com/) (via
+`penaltyblog`). The European cups' results and xG still come from FotMob.
 
 ## Credits and disclaimer
 
 - Results and odds: [football-data.co.uk](https://www.football-data.co.uk/)
 - Fixtures: [football-data.org](https://www.football-data.org/)
-- Expected goals: [FotMob](https://www.fotmob.com/) (Opta), with
-  [Understat](https://understat.com/) as a backup
+- Expected goals: [football-data.co.uk](https://www.football-data.co.uk/) (leagues,
+  2026-27 on) and [FotMob](https://www.fotmob.com/) (earlier seasons and the European
+  cups), with [Understat](https://understat.com/) as a backup
 - UEFA country coefficients: [kassiesa.net](https://kassiesa.net/uefa/)
 
 Independent fan-made statistics project. Not affiliated with, endorsed by or

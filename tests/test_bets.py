@@ -87,17 +87,44 @@ def test_settles_within_a_day_on_the_same_div_and_season():
     assert out.at[0, "OddsSource"] == "SKB"
 
 
-def test_ignores_other_div_other_season_and_far_dates():
+def test_ignores_other_div_and_other_season():
     common = {"HomeTeam": "Everton", "AwayTeam": "Fulham", "FTR": "A", "AvgA": 3.0}
     results = _results([
         {**common, "Div": "SP1", "Date": "22/08/2026"},
         {**common, "Div": "E0", "Date": "22/08/2026", "Season": "25-26"},
-        {**common, "Div": "E0", "Date": "24/08/2026"},  # 2 days out
     ])
 
     out = _settle([_bet()], results)
 
     assert out["ActualResult"].isna().all()
+
+
+def test_cup_bet_ignores_far_dates():
+    # A cup pairing can come round twice in a season
+    results = _results([
+        {"Div": "CL", "Date": "24/08/2026", "HomeTeam": "Everton",
+         "AwayTeam": "Fulham", "FTR": "A", "AvgA": 3.0},  # 2 days out
+    ])
+
+    out = _settle([_bet(Div="CL")], results)
+
+    assert out["ActualResult"].isna().all()
+
+
+def test_rearranged_league_bet_settles_on_a_result_under_its_old_date():
+    # La Liga, Dec 2026: Rayo v Athletic (GW8) was played on 9 December but
+    # the results file has it on 10 October
+    results = _results([
+        {"Div": "SP1", "Date": "10/10/2026", "HomeTeam": "Rayo Vallecano",
+         "AwayTeam": "Athletic Club", "FTR": "A", "AvgH": 2.7, "AvgD": 3.34, "AvgA": 2.55},
+    ])
+
+    out = _settle([_bet(Div="SP1", Date="09/12/2026", HomeTeam="Rayo Vallecano",
+                        AwayTeam="Athletic Club")], results)
+
+    assert out.at[0, "ActualResult"] == "A"
+    assert out.at[0, "Profit"] == -1
+    assert out.at[0, "Date"] == "09/12/2026"
 
 
 def test_nearest_date_wins():

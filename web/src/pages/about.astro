@@ -91,9 +91,9 @@ function pick(s: typeof stats.overall) {
 
       <p>
         <b>The data.</b> Match results and bookmaker odds come from{" "}
-        <a href="https://www.football-data.co.uk/">football-data.co.uk</a>; expected-goals (xG) figures for every match
-        come from <a href="https://www.fotmob.com/">FotMob</a>, which uses Opta's model (the xG shown on BBC and Sky),
-        with <a href="https://understat.com/">Understat</a> as a backup. Upcoming fixtures come from{" "}
+        <a href="https://www.football-data.co.uk/">football-data.co.uk</a>, and so do this season's league expected-goals
+        (xG) figures. Earlier seasons' xG comes from <a href="https://www.fotmob.com/">FotMob</a>, which uses Opta's
+        model, with <a href="https://understat.com/">Understat</a> as a backup. Upcoming fixtures come from{" "}
         <a href="https://www.football-data.org/">football-data.org</a>. Five past seasons plus the current one, over{" "}
         {matchesFloor.toLocaleString("en-GB")} matches across the {listOf(domesticLeagues.map((c) => c.name))}.
       </p>
@@ -207,8 +207,9 @@ function pick(s: typeof stats.overall) {
       <h2 id="credits">Credits and disclaimer</h2>
       <p>
         Results and odds come from <a href="https://www.football-data.co.uk/">football-data.co.uk</a>, fixtures from{" "}
-        <a href="https://www.football-data.org/">football-data.org</a>, expected goals from{" "}
-        <a href="https://www.fotmob.com/">FotMob</a> (Opta) with <a href="https://understat.com/">Understat</a> as a
+        <a href="https://www.football-data.org/">football-data.org</a>, expected goals from
+        football-data.co.uk (leagues, 2026-27 on) and <a href="https://www.fotmob.com/">FotMob</a> (earlier seasons and
+        the European cups) with <a href="https://understat.com/">Understat</a> as a
         backup, and UEFA country coefficients from <a href="https://kassiesa.net/uefa/">kassiesa.net</a>.
       </p>
       <p>

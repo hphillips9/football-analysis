@@ -28,6 +28,7 @@ class _Fakes:
     def __init__(self):
         self.calls = []
         self.bets_added = {}
+        self.repredicted = []
 
     def fetch_all_new_results(self, divs, status):
         for div in divs:
@@ -85,6 +86,16 @@ class _Fakes:
             raise ValueError("Unknown team name(s) from Future_Fixtures.csv: ['Real Mardid']")
         return fixtures.assign(Prediction="H", HomeProb=50.0, DrawProb=25.0, AwayProb=25.0)
 
+    def postponed_bets(self, divs):
+        return pd.DataFrame({"Div": ["E0", "SP1"]})
+
+    def repredict(self, due, trained):
+        assert trained == "trained"
+        div = due["Div"].iloc[0]
+        if div == "SP1":
+            raise ValueError("Unknown team name(s) from Bets.csv: ['Real Mardid']")
+        self.repredicted.append(div)
+
     def add_bets(self, predictions):
         div = predictions["Div"].iloc[0]
         self.bets_added[div] = len(predictions)
@@ -106,6 +117,7 @@ def _run(fakes, **kwargs):
     names = [
         "fetch_all_new_results", "fetch_european_results", "complete_bets", "build_dataset", "backfill",
         "api_key", "fetch_next_fixtures", "load_model", "predict_round",
+        "postponed_bets", "repredict",
         "add_bets", "print_predictions", "export_web",
     ]
     saved = {name: getattr(run_week, name) for name in names}
@@ -144,14 +156,26 @@ def test_one_league_failing_leaves_the_others_completing():
     assert status["SP1"]["xg"] == "failed"
     assert status["SP1"]["predicted"] == 0
     # Every step's error is kept, not just the last
-    assert status["SP1"]["error"].count("Real Mardid") == 3
+    assert status["SP1"]["error"].count("Real Mardid") == 4
 
     assert fakes.bets_added == {"E0": 2}
+    assert fakes.repredicted == ["E0"]
     assert fakes.calls == ["complete_bets", "backfill", "export_web"]
 
     # A European outage is recorded, not fatal
     assert status["CL"]["results"] == "stale" and "unreachable" in status["CL"]["error"]
     assert status["EL"]["results"] == "ok"
+
+
+def test_postponed_games_are_predicted_again_with_no_new_round():
+    fakes = _Fakes()
+    fakes.fetch_next_fixtures = lambda divs, status: None
+
+    _, error = _run(fakes)
+
+    assert error is None
+    assert fakes.bets_added == {}
+    assert fakes.repredicted == ["E0"]
 
 
 def test_status_is_written_even_when_a_shared_step_fails():

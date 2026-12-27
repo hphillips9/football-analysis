@@ -167,8 +167,9 @@ def reschedule_bets(fixtures, bets_path=BETS_PATH):
     Move each unsettled bet whose fixture has been rearranged (postponed,
     then given a new date or kick-off time) to the fixture's current
     date and time, so it settles on the day it's played - settling
-    matches on the date (fetch_results) - and isn't predicted a second
-    time. In a league each pairing happens once a season, so a bet is
+    matches on the date (fetch_results) - and doesn't get a second bet.
+    Its prediction is refreshed nearer the new date
+    (predict_next_matches.repredict). In a league each pairing happens once a season, so a bet is
     found by (HomeTeam, AwayTeam). Returns how many bets moved.
 
     ``fixtures`` is the whole season for one league Div, with normalised

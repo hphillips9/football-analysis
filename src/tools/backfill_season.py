@@ -6,11 +6,13 @@ record from gameweek 1.
     python src/tools/backfill_season.py               # every enabled competition
     python src/tools/backfill_season.py --div SP1 D1
     python src/tools/backfill_season.py --redo        # replace earlier backfills
+    python src/tools/backfill_season.py --div N1 --gameweeks 17   # a missed round
 
 Gameweeks are the official matchdays from football-data.org (one API
 request per competition, so FOOTBALL_DATA_API_KEY must be set), the same
 numbers live bets carry. Only matchdays before a competition's first
-live bet are filled.
+live bet are filled, unless --gameweeks names the ones to fill (a round
+the live run missed). --redo leaves those missed rounds alone.
 
 Each match is scored point-in-time, as the live pipeline would have
 scored it: on matches that kicked off before the start of the round it
@@ -33,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import competitions
 from backfill_bet_probs import BETS_PATH, MATCHES_PATH, format_bets, load_matches
 from bet_schema import BET_KEY, round_for
+from european import results_for_elo
 from fetch_fixtures import REQUEST_GAP, _get_matches, _to_frame, api_key
 from fetch_results import complete_bets
 from predict_next_matches import (
@@ -66,10 +69,10 @@ def official_matchdays(div, key, alias_map):
     }
 
 
-def missing_matches(bets, matches, div, matchdays, alias_map):
+def missing_matches(bets, matches, div, matchdays, alias_map, gameweeks=None):
     """This season's played matches in ``div`` that have no bet yet and
-    whose official matchday is before its first live bet's, with
-    Gameweek set to that matchday."""
+    whose official matchday is before its first live bet's - or is one of
+    ``gameweeks``, when given - with Gameweek set to that matchday."""
 
     season = matches[
         (matches["Div"] == div)
@@ -87,7 +90,9 @@ def missing_matches(bets, matches, div, matchdays, alias_map):
     season["Gameweek"] = official
 
     live = bets[(bets["Div"] == div) & (bets["Backfilled"] != 1)]
-    if len(live):
+    if gameweeks:
+        season = season[season["Gameweek"].isin(gameweeks)]
+    elif len(live):
         season = season[season["Gameweek"] < live["Gameweek"].min()]
 
     keyed = bets.loc[bets["Div"] == div, BET_KEY].copy()
@@ -130,11 +135,17 @@ def score(todo, matches):
     """Point-in-time predictions for ``todo``, one model per cutoff."""
 
     scored = []
+    european = results_for_elo(matches)
 
     for (div, cutoff), group in todo.groupby(["Div", "_cutoff"]):
 
+        # European results move the Elo too, cut off at the same kick-off
+        prior_european = (
+            None if european is None
+            else european[european["Date"] < cutoff.normalize()]
+        )
         history, elos, team_history = build_history(
-            matches[matches["MatchDateTime"] < cutoff]
+            matches[matches["MatchDateTime"] < cutoff], european=prior_european
         )
         models = train_models(history)
 
@@ -153,7 +164,8 @@ def score(todo, matches):
     return pd.concat(scored, ignore_index=True)
 
 
-def backfill_season(divs=None, redo=False, bets_path=BETS_PATH, matches_path=MATCHES_PATH):
+def backfill_season(divs=None, redo=False, bets_path=BETS_PATH, matches_path=MATCHES_PATH,
+                    gameweeks=None):
 
     # Leagues only: the CL has src/tools/backfill_cl.py
     divs = competitions.leagues(divs)
@@ -167,7 +179,14 @@ def backfill_season(divs=None, redo=False, bets_path=BETS_PATH, matches_path=MAT
         bets["Backfilled"] = pd.NA
 
     if redo:
-        drop = bets["Div"].isin(divs) & (bets["Backfilled"] == 1)
+        # Only what this run fills again (see missing_matches)
+        if gameweeks:
+            refilled = bets["Gameweek"].isin(gameweeks)
+        else:
+            first_live = bets[bets["Backfilled"] != 1].groupby("Div")["Gameweek"].min()
+            cutoff = bets["Div"].map(first_live)
+            refilled = cutoff.isna() | (bets["Gameweek"] < cutoff)
+        drop = bets["Div"].isin(divs) & (bets["Backfilled"] == 1) & refilled
         print(f"Removing {int(drop.sum())} earlier backfilled prediction(s).")
         bets = bets[~drop].reset_index(drop=True)
 
@@ -179,7 +198,7 @@ def backfill_season(divs=None, redo=False, bets_path=BETS_PATH, matches_path=MAT
         if i:
             time.sleep(REQUEST_GAP)  # football-data.org: 10 requests a minute
         matchdays = official_matchdays(div, key, alias_map)
-        missing = missing_matches(bets, matches, div, matchdays, alias_map)
+        missing = missing_matches(bets, matches, div, matchdays, alias_map, gameweeks)
         if len(missing):
             season = matches[
                 (matches["Div"] == div) & (matches["Season"] == competitions.CURRENT_SEASON)
@@ -235,9 +254,19 @@ def main():
         action="store_true",
         help="Remove earlier backfilled predictions first and redo them.",
     )
+    parser.add_argument(
+        "--gameweeks",
+        nargs="+",
+        type=int,
+        help="Fill these matchdays, wherever they fall in the season (needs --div).",
+    )
     args = parser.parse_args()
 
-    backfill_season(args.div, redo=args.redo)
+    # Gameweek numbers differ by league
+    if args.gameweeks and not args.div:
+        parser.error("--gameweeks needs --div")
+
+    backfill_season(args.div, redo=args.redo, gameweeks=args.gameweeks)
 
 
 if __name__ == "__main__":

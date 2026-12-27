@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import competitions
 import fetch_fixtures
+import predict_next_matches
 from export_web import build_predictions
 
 SEASON = competitions.CURRENT_SEASON
@@ -210,6 +211,51 @@ def test_a_full_later_round_in_the_window_is_not_brought_forward():
 
     assert set(upcoming["Gameweek"]) == {15}
     assert len(upcoming) == 6
+
+
+def test_postponed_bet_is_due_only_in_the_week_before_its_new_date():
+
+    bets = [
+        _bet(11, "2027-01-04 20:15", "Estoril", "Maritimo"),            # postponed
+        _bet(11, "2026-11-08 15:00", "Nacional", "Braga"),              # no new date yet
+        _bet(12, "2027-01-04 19:00", "Rio Ave", "Arouca", result="H"),  # settled
+        _bet(16, "2027-01-03 15:00", "Moreirense", "Porto"),            # the current round
+    ]
+
+    def due(now):
+        return _with_bets(bets, lambda p: predict_next_matches.postponed_bets(
+            ["P1"], p, now=pd.Timestamp(now)))[0]["HomeTeam"].tolist()
+
+    assert due("2026-12-20 08:00") == []
+    assert due("2027-01-02 08:00") == ["Estoril"]
+    assert due("2027-01-04 21:00") == []  # kicked off
+
+
+def test_repredict_replaces_only_the_due_bets_prediction():
+
+    bets = [
+        _bet(16, "2027-01-03 15:00", "Moreirense", "Porto"),
+        _bet(11, "2027-01-04 20:15", "Estoril", "Maritimo"),
+    ]
+    original = predict_next_matches.predict_round
+    predict_next_matches.predict_round = lambda due, trained, source_name: due.assign(
+        Prediction="A", HomeProb=20.04, DrawProb=25.0, AwayProb=54.96
+    )
+
+    def action(path):
+        due = predict_next_matches.postponed_bets(["P1"], path, now=pd.Timestamp("2027-01-02"))
+        return predict_next_matches.repredict(due, None, path)
+
+    try:
+        count, after = _with_bets(bets, action)
+    finally:
+        predict_next_matches.predict_round = original
+
+    columns = ["PredictedResult", "HomeProb", "DrawProb", "AwayProb"]
+    assert count == 1
+    assert after.loc[0, columns].tolist() == ["H", 50.0, 25.0, 25.0]
+    assert after.loc[1, columns].tolist() == ["A", 20.0, 25.0, 55.0]
+    assert after["Gameweek"].tolist() == [16, 11]
 
 
 def _site_bets(rows):

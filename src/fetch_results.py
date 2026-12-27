@@ -235,6 +235,11 @@ def find_result(bet, results, alias_map):
     The result row for one bet, or None. Matched on MatchId when both
     sides have one, else on (Div, Season, HomeTeam, AwayTeam) with the
     date within a day - the nearest date wins.
+
+    In a league the pairing is only played once a season, so a lone
+    result counts whatever its date: football-data.co.uk can keep a
+    rearranged game under its original date, while the bet has moved to
+    the new one (fetch_fixtures.reschedule_bets).
     """
 
     if pd.notna(bet.get("MatchId")) and "MatchId" in results.columns:
@@ -253,6 +258,9 @@ def find_result(bet, results, alias_map):
         & (results["_home"] == home)
         & (results["_away"] == away)
     ]
+
+    if len(found) == 1 and competitions.is_league(bet["Div"]):
+        return found.iloc[0]
 
     gap = (found["_day"] - day).abs()
     found = found[gap <= SETTLE_DATE_TOLERANCE]
