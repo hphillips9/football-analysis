@@ -7,7 +7,7 @@ data/processed/run_status.json for the website's "data stale" badge:
     results    ok (fetched) | stale (couldn't update - the results already
                on file were used) | failed (needs fixing, e.g. an unknown
                team name)
-    xg         ok (every match has xG) | partial | failed
+    xg         ok (every match has xG) | partial | failed | none (a cup)
     predicted  new bets added this run
     error      what went wrong, or null
 """

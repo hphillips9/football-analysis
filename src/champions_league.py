@@ -3,29 +3,27 @@ Champions League specifics (plan §4B.1-4B.4): stages and legs,
 football-data.org's fixtures matched to FotMob's clubs, and predicting a
 match at a neutral venue (the final).
 
-Results come from FotMob (european.py: 90-minute score and xG, stage,
-leg, neutral flag) and sit in all_matches.csv as Div "CL" rows
-(load_data.build_cup_rows). Fixtures come from football-data.org, whose
-CL feed is on the free tier:
+Results and fixtures come from football-data.org, whose CL feed is on the
+free tier (cup_results.py; FotMob's caches up to 25-26), and results sit
+in all_matches.csv as Div "CL" rows (load_data.build_cup_rows):
 
     stage      LEAGUE_STAGE (GROUP_STAGE before 24-25), PLAYOFFS, LAST_16,
                QUARTER_FINALS, SEMI_FINALS, FINAL
     matchday   the league-phase matchday, or the leg (1/2) of a knockout
                tie; empty for the final
     score      regularTime is the 90-minute score on a match that went to
-               extra time (fullTime includes it); not used, as results
-               come from FotMob
+               extra time (fullTime includes it, and any shoot-out)
 
-football-data.org only knows the modelled leagues' clubs by id
-(team_names.csv), so each fixture is paired with the same match in
-FotMob's fixture list (same day, a known club on the same side) to get
-FotMob's ids - the identity every CL row uses - and its match id.
+Every CL row identifies clubs by their FotMob id, so each fixture is
+paired with the same match in the season's fixture list
+(cup_results.update writes it with those ids: same day, a known club on
+the same side) to get both clubs' ids and the match id.
 """
 
 import pandas as pd
 
 import competitions
-from european import TEAMS_PATH, _club_names, read_teams
+from european import KNOCKOUT_STAGES, TEAMS_PATH, _club_names, read_teams
 from load_data import OUTPUT_PATH, RAW_DIR, competition_dir
 from team_names import REFERENCE_PATH, load_country_map, load_id_map
 
@@ -44,8 +42,8 @@ STAGE_ORDER = ["GROUP", "LEAGUE_PHASE", "KO_PLAYOFF", "R16", "QF", "SF", "FINAL"
 TWO_LEGGED = {"KO_PLAYOFF", "R16", "QF", "SF"}
 KNOCKOUT = TWO_LEGGED | {"FINAL"}
 
-# FotMob's whole-season fixture list (played or not), saved by
-# european.fetch_season next to the results cache
+# The whole season's fixture list (played or not), saved by
+# cup_results.update next to the results
 FIXTURE_LIST_COLUMNS = [
     "MatchId", "Kickoff", "Round", "HomeId", "AwayId", "HomeTeam", "AwayTeam",
 ]
@@ -55,6 +53,15 @@ def fixture_list_path(div, season, raw_dir=RAW_DIR):
     """data/raw/<Div>/fixtures_<season>.csv."""
 
     return competition_dir(div, raw_dir) / f"fixtures_{season}.csv"
+
+
+def list_stage(round_):
+    """A fixture-list Round's Stage: "7" -> LEAGUE_PHASE; "R16", or FotMob's "1/8" -> R16."""
+
+    if str(round_).isdigit():
+        return "LEAGUE_PHASE"
+
+    return round_ if round_ in STAGE_ORDER else KNOCKOUT_STAGES.get(round_)
 
 
 def is_knockout(stage):
@@ -168,8 +175,8 @@ def read_fixture_list(div, season, raw_dir=RAW_DIR):
 
     if not path.exists():
         raise FileNotFoundError(
-            f"No FotMob fixture list at {path} - run_week's step 1 "
-            f"(european.fetch_season) writes it."
+            f"No fixture list at {path} - run_week's step 1 "
+            f"(cup_results.update) writes it."
         )
 
     return pd.read_csv(path, dtype={"MatchId": str})
@@ -326,8 +333,8 @@ def resolve_fixtures(fd, fotmob, season, known=None, domestic=None,
     if len(unpaired):
         sample = fd.loc[unpaired[:5], ["Day", "FdHomeTeam", "FdAwayTeam"]]
         raise ValueError(
-            f"{len(unpaired)} football-data.org fixture(s) not found in FotMob's "
-            f"fixture list:\n{sample.to_string(index=False)}"
+            f"{len(unpaired)} football-data.org fixture(s) not found in the "
+            f"season's fixture list:\n{sample.to_string(index=False)}"
         )
 
     matched = fotmob.loc[[pairs[i] for i in fd.index]].reset_index(drop=True)

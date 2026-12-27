@@ -58,8 +58,9 @@ from predict_next_matches import (
 )
 from dixon_coles import fit_dixon_coles, expected_goals
 from elo import EUROPE_HOME_ADVANTAGE, is_cup, shared_scale
-from european import KNOCKOUT_STAGES, _club_names, read_teams, results_for_elo
+from european import _club_names, read_teams, results_for_elo
 from champions_league import (
+    list_stage,
     KNOCKOUT, STAGE_ORDER, TWO_LEGGED, club_leagues, fixture_list_path,
 )
 from load_data import read_matches
@@ -728,7 +729,7 @@ KNOCKOUT_ROUNDS = [stage for stage in STAGE_ORDER if stage in KNOCKOUT]
 
 def cup_fixture_list(div, season):
     """
-    FotMob's whole-season fixture list for a cup (played or not), with
+    The whole-season fixture list for a cup (played or not), with
     canonical club names, UTC kick-offs and each match's Stage; None if
     there's no list on file.
     """
@@ -747,9 +748,7 @@ def cup_fixture_list(div, season):
         fixtures[f"{side}Team"] = fixtures[f"{side}Id"].map(names)
 
     fixtures["KickoffUTC"] = pd.to_datetime(fixtures["Kickoff"], utc=True, format="ISO8601")
-    fixtures["Stage"] = [
-        "LEAGUE_PHASE" if r.isdigit() else KNOCKOUT_STAGES.get(r) for r in fixtures["Round"]
-    ]
+    fixtures["Stage"] = fixtures["Round"].map(list_stage)
 
     return fixtures
 

@@ -132,7 +132,7 @@ function pick(s: typeof stats.overall) {
       <p>
         <b>The model.</b> A logistic regression maps those three features to Home / Draw / Away probabilities, wrapped in
         probability calibration so a stated 60% really means 60%. It is retrained on all available history each run, in
-        two versions:
+        three versions:
       </p>
       <ul>
         <li>
@@ -144,6 +144,10 @@ function pick(s: typeof stats.overall) {
           0/1 indicator for each league so it can learn each one's own home/draw/away balance. Learning from
           {` ${numberWord(Object.keys(backtest.competitions).length)}`} leagues at once made their predictions measurably
           better than one model per league.
+        </li>
+        <li>
+          The <b>Champions League</b> has its own model, trained on past European matches. It uses the Elo gap and goals
+          per game but no xG, plus an indicator for knockout ties.
         </li>
       </ul>
 
@@ -206,10 +210,10 @@ function pick(s: typeof stats.overall) {
     <section class="prose" aria-labelledby="credits">
       <h2 id="credits">Credits and disclaimer</h2>
       <p>
-        Results and odds come from <a href="https://www.football-data.co.uk/">football-data.co.uk</a>, fixtures from{" "}
-        <a href="https://www.football-data.org/">football-data.org</a>, expected goals from
-        football-data.co.uk (leagues, 2026-27 on) and <a href="https://www.fotmob.com/">FotMob</a> (earlier seasons and
-        the European cups) with <a href="https://understat.com/">Understat</a> as a
+        Results and odds come from <a href="https://www.football-data.co.uk/">football-data.co.uk</a>, fixtures and
+        Champions League results from <a href="https://www.football-data.org/">football-data.org</a>, expected goals from
+        football-data.co.uk (leagues, 2026-27 on) and <a href="https://www.fotmob.com/">FotMob</a> (earlier
+        seasons) with <a href="https://understat.com/">Understat</a> as a
         backup, and UEFA country coefficients from <a href="https://kassiesa.net/uefa/">kassiesa.net</a>.
       </p>
       <p>
