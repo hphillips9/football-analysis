@@ -7,14 +7,14 @@ Run the weekly update in one command.
 Always:
 
     1. Fetch last week's results into data/raw/<Div>/results_<season>.csv
-       for each enabled competition, and this season's Champions League,
-       Europa League and Conference League results from FotMob (they
-       move the Elo ratings - see elo.py's shared scale)
+       for each enabled competition, and this season's Champions League
+       results from football-data.org (they move the Elo ratings - see
+       elo.py's shared scale)
     2. Settle any pending bets in data/raw/Bets.csv
     3. Rebuild data/processed/all_matches.csv (results + xG: football-data.co.uk
        this season, FotMob caches for past ones, Understat backup),
        plus the Champions League rows (Div "CL", 90-minute results) from
-       the FotMob caches
+       the cup caches
     4. Backfill gameweek / probabilities on any Bets.csv rows missing them
     5. Pull each competition's next round from football-data.org, predict
        them and append the new bets to Bets.csv (skipped by --no-predict).
@@ -22,7 +22,7 @@ Always:
        the week before its new date.
        The Champions League is predicted by its own European model and its
        bets carry Round + MatchId; they settle on the 90-minute result from
-       the FotMob cache. Then any upcoming CL bet without odds is priced
+       the same results. Then any upcoming CL bet without odds is priced
        from The Odds API (odds_api.py; needs ODDS_API_KEY) - without a
        price it settles unpriced (Bet = 0)
     6. Export web/src/data/*.json for the website
@@ -47,9 +47,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 import competitions
-import european
+import cup_results
 from fetch_results import fetch_all_new_results, complete_bets
-from fetch_fixtures import api_key, fetch_next_fixtures
+from fetch_fixtures import _get_matches, api_key, fetch_next_fixtures
 from future_games_parser import build_future_fixtures
 from load_data import build_dataset
 from predict_next_matches import (
@@ -83,12 +83,12 @@ def run_week(refresh_current=True, verbose=False, predict=True, divs=None):
     os.chdir(ROOT)
 
     divs = divs or competitions.enabled()
-    status = RunStatus(list(dict.fromkeys(divs + european.EUROPEAN)))
+    status = RunStatus(divs)
 
     try:
         step(1, "Fetch new results")
         fetch_all_new_results(divs, status=status)
-        fetch_european_results(status)
+        fetch_cup_results(divs, status)
 
         step(2, "Settle pending bets")
         complete_bets(divs=divs)
@@ -116,31 +116,32 @@ def run_week(refresh_current=True, verbose=False, predict=True, divs=None):
             print(f"Competitions with errors this run: {', '.join(status.failed())}")
 
 
-def fetch_european_results(status):
+def fetch_cup_results(divs, status):
     """
-    Bring this season's European caches up to date. One that fails is
-    marked stale and its cached results are used - the ratings catch up
-    on the next run that gets through.
+    Bring each enabled cup's results and fixture list up to date from
+    football-data.org. One that fails is marked stale and the results on
+    file are used - the ratings catch up on the next run that gets through.
     """
 
-    session = european._session()
+    key = api_key()
 
-    for div in european.EUROPEAN:
+    for div in divs:
+
+        if competitions.is_league(div):
+            continue
+
         try:
-            cache, listed = european.fetch_season(div, competitions.CURRENT_SEASON, session=session)
-            status.set(div, results="ok" if len(cache) >= listed else "stale")
-            print(f"{div}: {len(cache)} of {listed} finished matches cached")
+            if key is None:
+                raise RuntimeError("FOOTBALL_DATA_API_KEY is not set (environment or .env)")
+
+            results = cup_results.update(
+                div, competitions.CURRENT_SEASON, _get_matches(key, div),
+                load_teams=lambda: cup_results.fetch_teams(key, div),
+            )
+            status.set(div, results="ok")
+            print(f"{div}: {len(results)} finished matches on file")
         except Exception as exc:
             status.fail(div, exc, results="stale")
-
-    # Country and ground for any club new to Europe (load_european needs them)
-    try:
-        raw = european.load_cache()
-        european.fetch_teams(
-            set(raw["HomeId"].astype(int)) | set(raw["AwayId"].astype(int)), session=session
-        )
-    except Exception as exc:
-        print(f"WARNING: couldn't update European club details ({exc})")
 
 
 def _predict_next_round(divs, status):

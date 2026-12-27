@@ -16,8 +16,10 @@ the other leagues share the pooled model.
 
     "european" the Champions League's: trained on European matches only
               (CL + EL + ECL) with Comp_EL / Comp_ECL / Knockout columns
-              - notebook 22's setup (c), chosen 2026-11-05. The league
-              models never see European matches.
+              - notebook 22's setup (c), chosen 2026-11-05. No xG: there
+              is none for the cups since Dec 2026 and leaving it out cost
+              nothing in the backtest. The league models never see
+              European matches.
 """
 
 import pandas as pd
@@ -62,7 +64,7 @@ EUROPEAN = "european"
 CUPS = [div for div, entry in competitions.COMPETITIONS.items() if entry["kind"] == "cup"]
 KNOCKOUT_STAGES = {"KO_PLAYOFF", "R16", "QF", "SF", "FINAL"}
 # The CL is the baseline competition
-EUROPEAN_FEATURES = FEATURES + ["Comp_EL", "Comp_ECL", "Knockout"]
+EUROPEAN_FEATURES = [f for f in FEATURES if f != "XGDDiffLast5"] + ["Comp_EL", "Comp_ECL", "Knockout"]
 
 
 # ============================================================

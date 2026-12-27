@@ -116,7 +116,7 @@ One command, [`src/run_week.py`](src/run_week.py), runs the whole cycle:
 
 | Step | What it does |
 | --- | --- |
-| 1 | Fetch new results from football-data.co.uk into `data/raw/<Div>/results_<season>.csv` for each enabled league (`CURRENT_SEASON` in `src/competitions.py`), and this season's CL / EL / ECL results from FotMob |
+| 1 | Fetch new results from football-data.co.uk into `data/raw/<Div>/results_<season>.csv` for each enabled league (`CURRENT_SEASON` in `src/competitions.py`), and this season's Champions League results and fixture list from football-data.org |
 | 2 | Settle any pending bets in `data/raw/Bets.csv` (result, the odds used, profit; no odds = unpriced, counted for accuracy only) |
 | 3 | Rebuild `data/processed/all_matches.csv` (results + xG: football-data.co.uk's own columns from 2026-27, the saved FotMob caches for earlier seasons, Understat as backup) |
 | 4 | Backfill gameweek / probabilities on any `Bets.csv` rows missing them |
@@ -243,8 +243,9 @@ src/
   elo.py                  Elo ratings: update rule, pre-match Elo, fixture Elo; the shared scale across leagues
   features.py             goals per game, last-5 xG difference, build_history (per competition)
   model.py                FEATURES, calibrated logistic regression; E0's own, the pooled and the European model (train_models)
-  european.py             CL / EL / ECL results and xG from FotMob (90-minute scores, stage, leg, neutral venue)
-  champions_league.py     CL stages and legs, football-data.org fixtures matched to FotMob clubs, neutral-venue finals
+  european.py             CL / EL / ECL rows from the saved results (90-minute scores, stage, leg, neutral venue)
+  cup_results.py          this season's CL results and fixture list from football-data.org
+  champions_league.py     CL stages and legs, upcoming fixtures with each club's id and league, neutral-venue finals
   tie_progression.py      each side's chance of winning a knockout tie (display only)
   odds_api.py             CL odds from The Odds API onto upcoming bets
   dixon_coles.py          Dixon-Coles expected goals for the projected tables (not used for predictions)
@@ -265,7 +266,7 @@ src/
   tools/migrate_bets.py   one-off Bets.csv migration to the multi-competition schema
   tools/suggest_aliases.py  offline: suggest team_names.csv rows by date+score voting (run when clubs are promoted)
 data/
-  raw/<Div>/              per competition: results_<yy-yy>.csv, fotmob_ + understat_ xG caches; cups: FotMob results + fixtures_<yy-yy>.csv
+  raw/<Div>/              per competition: results_<yy-yy>.csv, fotmob_ + understat_ xG caches; cups: fdorg_ results (CL, 26-27 on), saved fotmob_ results, fixtures_<yy-yy>.csv
   raw/                    Bets.csv, fixtures
   processed/              all_matches.csv, run_status.json, feature snapshots
   reference/team_names.csv  one row per club: canonical name, country, FotMob + football-data.org ids, each source's name
@@ -290,15 +291,19 @@ Data sources: match results and odds from
 from football-data.co.uk's own xG columns (2026-27 on). Earlier seasons use the
 saved [FotMob](https://www.fotmob.com/) caches (Opta's xG); league xG is no longer
 fetched from FotMob. Any gap takes [Understat](https://understat.com/) (via
-`penaltyblog`). The European cups' results and xG still come from FotMob.
+`penaltyblog`).
+
+Champions League results come from football-data.org from 2026-27; earlier
+European seasons are saved FotMob results. The Europa and Conference League
+aren't on football-data.org's free tier, so they stop at December 2026. The
+Champions League model uses no xG. Nothing in the daily run fetches from FotMob.
 
 ## Credits and disclaimer
 
 - Results and odds: [football-data.co.uk](https://www.football-data.co.uk/)
 - Fixtures: [football-data.org](https://www.football-data.org/)
 - Expected goals: [football-data.co.uk](https://www.football-data.co.uk/) (leagues,
-  2026-27 on) and [FotMob](https://www.fotmob.com/) (earlier seasons and the European
-  cups), with [Understat](https://understat.com/) as a backup
+  2026-27 on) and [FotMob](https://www.fotmob.com/) (earlier seasons), with [Understat](https://understat.com/) as a backup
 - UEFA country coefficients: [kassiesa.net](https://kassiesa.net/uefa/)
 
 Independent fan-made statistics project. Not affiliated with, endorsed by or

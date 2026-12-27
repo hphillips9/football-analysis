@@ -824,9 +824,8 @@ def _with_cups(matches, raw_dir, status):
 
     for div in divs:
         rows = cup_rows[cup_rows["Div"] == div]
-        complete = bool(len(rows)) and (rows["HomeXG"].notna() & rows["AwayXG"].notna()).all()
         if status is not None:
-            status.set(div, xg="ok" if complete else "partial")
+            status.set(div, xg="none")  # the cups' model doesn't use xG
         print(f"{div}: {len(rows)} matches added ({rows['Season'].nunique()} seasons)")
 
     columns = list(matches.columns) + [c for c in CUP_COLUMNS if c not in matches.columns]

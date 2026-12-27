@@ -165,7 +165,7 @@ def settle_profit(predicted, actual, odds):
 
 def _cup_results(div):
     """
-    This season's results of cup ``div`` from the FotMob cache: MatchId
+    This season's results of cup ``div`` from its cache: MatchId
     and the 90-minute result (what CL bets settle on), with no odds.
     """
 
@@ -188,7 +188,7 @@ def _cup_results(div):
 def _load_current_results(divs=None):
     """
     This season's results for every enabled competition: a league's
-    results file (with its odds), a cup's FotMob cache (by MatchId).
+    results file (with its odds), a cup's cache (by MatchId).
     """
 
     frames = []

@@ -194,7 +194,7 @@ def test_match_id_beats_names_and_dates():
 
 
 def test_cl_bet_settles_on_match_id_at_90_minutes_unpriced():
-    # The CL's results come from the FotMob cache: MatchId + 90-minute FTR, no odds.
+    # The CL's results come from its cache: MatchId + 90-minute FTR, no odds.
     # A league result that happens to share the id must not be used.
     results = _results([
         {"MatchId": "6106339", "Div": "CL", "Date": "24/11/2026", "HomeTeam": "Galatasaray",
@@ -212,7 +212,7 @@ def test_cl_bet_settles_on_match_id_at_90_minutes_unpriced():
     assert out.at[0, "Round"] == "MD5"
 
 
-def test_cup_results_come_from_the_fotmob_cache():
+def test_cup_results_come_from_the_cup_cache():
     import european
 
     rows = pd.DataFrame({

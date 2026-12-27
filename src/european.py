@@ -1,6 +1,11 @@
 """
-European club competitions (CL, EL, ECL) from FotMob: results, 90-minute
-scores, stage/leg and xG, 21-22 onwards.
+European club competitions (CL, EL, ECL): results, 90-minute scores and
+stage/leg, 21-22 onwards.
+
+The CL's results since 26-27 come from football-data.org (cup_results.py,
+data/raw/CL/fdorg_<s>.csv). Everything else is in the FotMob caches below,
+which the pipeline no longer updates: FotMob's terms don't allow bulk
+collection (Dec 2026). The parsing and fetching code here built them.
 
 Each competition and season is cached in data/raw/<Div>/fotmob_<s>.csv,
 one row per finished match, in FotMob's own team names and ids (the
@@ -87,7 +92,21 @@ COLUMNS = [
     "AggHome", "AggAway", "HomeXG", "AwayXG", "XGSource",
 ]
 
-CACHE_FILE_RE = re.compile(r"fotmob_(\d{2}-\d{2})\.csv$")
+CACHE_FILE_RE = re.compile(r"(?:fotmob|fdorg)_(\d{2}-\d{2})\.csv$")
+
+
+def fdorg_path(div, season, raw_dir=RAW_DIR):
+    """data/raw/<Div>/fdorg_<season>.csv, football-data.org's results (cup_results.py)."""
+
+    return competition_dir(div, raw_dir) / f"fdorg_{season}.csv"
+
+
+def results_cache_path(div, season, raw_dir=RAW_DIR):
+    """The file a season's results are read from: football-data.org's if there is one."""
+
+    path = fdorg_path(div, season, raw_dir)
+
+    return path if path.exists() else path.with_name(f"fotmob_{season}.csv")
 
 
 def fotmob_season(season):
@@ -454,13 +473,15 @@ def load_cache(divs=EUROPEAN, raw_dir=RAW_DIR):
     frames = []
 
     for div in divs:
-        for path in sorted(competition_dir(div, raw_dir).glob("fotmob_*.csv")):
+        seasons = {
+            found.group(1)
+            for path in competition_dir(div, raw_dir).glob("*.csv")
+            if (found := CACHE_FILE_RE.search(path.name))
+        }
 
-            found = CACHE_FILE_RE.search(path.name)
-            if not found or found.group(1) < FIRST_SEASON:
-                continue
-
-            frames.append(read_cache(path).assign(Div=div, Season=found.group(1)))
+        for season in sorted(s for s in seasons if s >= FIRST_SEASON):
+            path = results_cache_path(div, season, raw_dir)
+            frames.append(read_cache(path).assign(Div=div, Season=season))
 
     if not frames:
         return pd.DataFrame(columns=["Div", "Season", *CACHE_COLUMNS])
@@ -610,6 +631,9 @@ def load_european(
     def neutral(match):
         if match.Stage == "FINAL":
             return 1
+        # football-data.org rows come with the flag (cup_results.HOME_ABROAD)
+        if pd.notna(getattr(match, "Neutral", None)):
+            return int(match.Neutral)
         if not grounds or pd.isna(match.StadiumLat) or pd.isna(match.StadiumLon):
             return 0
 

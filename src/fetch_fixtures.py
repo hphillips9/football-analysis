@@ -28,9 +28,10 @@ import pandas as pd
 import champions_league
 import competitions
 import european
+from cup_results import known_clubs
 from bet_schema import add_missing_columns, write_bets
 from fetch_results import results_path
-from load_data import RAW_DIR, competition_dir
+from load_data import RAW_DIR
 from team_names import load_alias_map, normalize_team_names
 
 API_URL = "https://api.football-data.org/v4/competitions/{fd_org}/matches"
@@ -353,7 +354,7 @@ def _cup_round(key, div, bets_path, raw_dir=RAW_DIR):
     """
     A cup's next round (see next_round), or None. Its rounds are the
     league-phase matchdays and each knockout leg, however few matches
-    (one final); results are counted in the FotMob cache.
+    (one final); results are counted in its results file.
     """
 
     season = competitions.CURRENT_SEASON
@@ -367,6 +368,7 @@ def _cup_round(key, div, bets_path, raw_dir=RAW_DIR):
         fd,
         champions_league.read_fixture_list(div, season, raw_dir),
         season,
+        known=known_clubs(),
         european_rows=european.load_european([div], raw_dir=raw_dir),
     )
 
@@ -379,7 +381,7 @@ def _cup_round(key, div, bets_path, raw_dir=RAW_DIR):
         Gameweek=fixtures["RoundOrder"],
     )
 
-    cache = competition_dir(div, raw_dir) / f"fotmob_{season}.csv"
+    cache = european.results_cache_path(div, season, raw_dir)
     upcoming = next_round(
         fixtures, bets_path, on_file=len(european.read_cache(cache)), source=cache,
         min_round_size=1,

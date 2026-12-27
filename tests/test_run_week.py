@@ -40,14 +40,12 @@ class _Fakes:
             else:
                 status.set(div, results="ok")
 
-    def fetch_european_results(self, status):
-        # FotMob down for the CL: its cache is used, the run carries on
+    def fetch_cup_results(self, divs, status):
+        # football-data.org down for the CL: the results on file are used, the run carries on
         try:
-            raise ConnectionError("fotmob.com unreachable")
+            raise ConnectionError("football-data.org unreachable")
         except ConnectionError as exc:
             status.fail("CL", exc, results="stale")
-        status.set("EL", results="ok")
-        status.set("ECL", results="ok")
 
     def complete_bets(self, divs):
         self.calls.append("complete_bets")
@@ -115,7 +113,7 @@ def _run(fakes, **kwargs):
     """
 
     names = [
-        "fetch_all_new_results", "fetch_european_results", "complete_bets", "build_dataset", "backfill",
+        "fetch_all_new_results", "fetch_cup_results", "complete_bets", "build_dataset", "backfill",
         "api_key", "fetch_next_fixtures", "load_model", "predict_round",
         "postponed_bets", "repredict",
         "add_bets", "print_predictions", "export_web",
@@ -164,7 +162,7 @@ def test_one_league_failing_leaves_the_others_completing():
 
     # A European outage is recorded, not fatal
     assert status["CL"]["results"] == "stale" and "unreachable" in status["CL"]["error"]
-    assert status["EL"]["results"] == "ok"
+    assert "EL" not in status  # not fetched any more
 
 
 def test_postponed_games_are_predicted_again_with_no_new_round():
