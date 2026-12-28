@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:10:09+00:00",
+  "generated": "2026-12-28T18:18:10+00:00",
   "competitions": {
     "E0": {
       "results": "ok",
@@ -40,24 +40,24 @@
     "N1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 0,
+      "predicted": 9,
       "error": null
     },
     "CL": {
       "results": "ok",
-      "xg": "partial",
+      "xg": "none",
       "predicted": 0,
       "error": null
     },
     "EL": {
-      "results": "ok",
-      "xg": "partial",
+      "results": null,
+      "xg": "none",
       "predicted": 0,
       "error": null
     },
     "ECL": {
-      "results": "ok",
-      "xg": "partial",
+      "results": null,
+      "xg": "none",
       "predicted": 0,
       "error": null
     }

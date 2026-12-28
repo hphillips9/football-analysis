@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-27T16:10:09+00:00",
+  "generated": "2026-12-28T18:18:10+00:00",
   "overall": {
     "asOf": "2026-12-22",
-    "totalBets": 1216,
+    "totalBets": 1225,
     "backfilledBets": 584,
     "backfilledGameweeks": [
       1,
       11
     ],
     "settledBets": 1137,
-    "pendingBets": 79,
+    "pendingBets": 88,
     "wins": 618,
     "losses": 519,
     "hitRate": 54.4,
@@ -18176,14 +18176,14 @@
     "N1": {
       "name": "Eredivisie",
       "asOf": "2026-12-20",
-      "totalBets": 153,
+      "totalBets": 162,
       "backfilledBets": 99,
       "backfilledGameweeks": [
         1,
         11
       ],
       "settledBets": 151,
-      "pendingBets": 2,
+      "pendingBets": 11,
       "wins": 78,
       "losses": 73,
       "hitRate": 51.7,
@@ -18402,6 +18402,16 @@
           "profit": 1.88,
           "cumulativeProfit": -24.08,
           "status": "complete"
+        },
+        {
+          "gameweek": 18,
+          "bets": 9,
+          "settled": 0,
+          "hits": 0,
+          "hitRate": null,
+          "profit": null,
+          "cumulativeProfit": null,
+          "status": "pending"
         }
       ],
       "byPick": [

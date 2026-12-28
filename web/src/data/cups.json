@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T16:10:09+00:00",
+  "generated": "2026-12-28T18:18:10+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -545,18 +545,6 @@
             "movement": 4
           },
           {
-            "team": "Como",
-            "league": "I1",
-            "played": 8,
-            "won": 5,
-            "drawn": 1,
-            "lost": 2,
-            "points": 15,
-            "position": 6,
-            "currentPosition": 4,
-            "movement": -2
-          },
-          {
             "team": "Liverpool",
             "league": "E0",
             "played": 8,
@@ -564,9 +552,21 @@
             "drawn": 0,
             "lost": 3,
             "points": 15,
-            "position": 7,
+            "position": 6,
             "currentPosition": 7,
-            "movement": 0
+            "movement": 1
+          },
+          {
+            "team": "Como",
+            "league": "I1",
+            "played": 8,
+            "won": 4,
+            "drawn": 1,
+            "lost": 2,
+            "points": 15,
+            "position": 7,
+            "currentPosition": 4,
+            "movement": -3
           },
           {
             "team": "Real Betis",
@@ -611,7 +611,7 @@
             "won": 4,
             "drawn": 0,
             "lost": 3,
-            "points": 13,
+            "points": 14,
             "position": 11,
             "currentPosition": 14,
             "movement": 3
@@ -665,18 +665,6 @@
             "movement": 1
           },
           {
-            "team": "Bayern M\u00fcnchen",
-            "league": "D1",
-            "played": 8,
-            "won": 3,
-            "drawn": 2,
-            "lost": 2,
-            "points": 12,
-            "position": 16,
-            "currentPosition": 18,
-            "movement": 2
-          },
-          {
             "team": "Club Brugge",
             "league": "X:BEL",
             "played": 8,
@@ -684,9 +672,21 @@
             "drawn": 0,
             "lost": 4,
             "points": 12,
-            "position": 17,
+            "position": 16,
             "currentPosition": 15,
-            "movement": -2
+            "movement": -1
+          },
+          {
+            "team": "Bayern M\u00fcnchen",
+            "league": "D1",
+            "played": 8,
+            "won": 3,
+            "drawn": 2,
+            "lost": 2,
+            "points": 12,
+            "position": 17,
+            "currentPosition": 18,
+            "movement": 1
           },
           {
             "team": "Atl\u00e9tico Madrid",
@@ -752,7 +752,7 @@
             "team": "Manchester United",
             "league": "E0",
             "played": 8,
-            "won": 2,
+            "won": 3,
             "drawn": 2,
             "lost": 3,
             "points": 10,
@@ -779,7 +779,7 @@
             "won": 3,
             "drawn": 1,
             "lost": 4,
-            "points": 10,
+            "points": 9,
             "position": 25,
             "currentPosition": 23,
             "movement": -2
@@ -814,7 +814,7 @@
             "played": 8,
             "won": 2,
             "drawn": 2,
-            "lost": 4,
+            "lost": 3,
             "points": 9,
             "position": 28,
             "currentPosition": 31,
@@ -857,18 +857,6 @@
             "movement": -1
           },
           {
-            "team": "Slavia Prague",
-            "league": "X:CZE",
-            "played": 8,
-            "won": 1,
-            "drawn": 1,
-            "lost": 5,
-            "points": 5,
-            "position": 32,
-            "currentPosition": 32,
-            "movement": 0
-          },
-          {
             "team": "AEK Athens",
             "league": "X:GRE",
             "played": 8,
@@ -876,9 +864,21 @@
             "drawn": 1,
             "lost": 5,
             "points": 5,
-            "position": 33,
+            "position": 32,
             "currentPosition": 33,
-            "movement": 0
+            "movement": 1
+          },
+          {
+            "team": "Slavia Prague",
+            "league": "X:CZE",
+            "played": 8,
+            "won": 1,
+            "drawn": 1,
+            "lost": 5,
+            "points": 5,
+            "position": 33,
+            "currentPosition": 32,
+            "movement": -1
           },
           {
             "team": "Feyenoord",
@@ -931,7 +931,7 @@
             0.251
           ],
           "tiesAfterFirstLeg": 72,
-          "brierAfterFirstLeg": 0.134
+          "brierAfterFirstLeg": 0.136
         },
         "rounds": [
           {
@@ -943,8 +943,8 @@
                   "Paris Saint-Germain"
                 ],
                 "progression": {
-                  "before": 0.162,
-                  "afterFirstLeg": 0.045
+                  "before": 0.135,
+                  "afterFirstLeg": 0.046
                 },
                 "legs": [
                   {
@@ -987,8 +987,8 @@
                   "Juventus"
                 ],
                 "progression": {
-                  "before": 0.153,
-                  "afterFirstLeg": 0.842
+                  "before": 0.18,
+                  "afterFirstLeg": 0.846
                 },
                 "legs": [
                   {
@@ -1034,8 +1034,8 @@
                   "Real Madrid"
                 ],
                 "progression": {
-                  "before": 0.499,
-                  "afterFirstLeg": 0.171
+                  "before": 0.321,
+                  "afterFirstLeg": 0.118
                 },
                 "legs": [
                   {
@@ -1078,8 +1078,8 @@
                   "Atalanta"
                 ],
                 "progression": {
-                  "before": 0.585,
-                  "afterFirstLeg": 0.877
+                  "before": 0.643,
+                  "afterFirstLeg": 0.868
                 },
                 "legs": [
                   {
@@ -1122,7 +1122,7 @@
                   "Newcastle United"
                 ],
                 "progression": {
-                  "before": 0.104,
+                  "before": 0.139,
                   "afterFirstLeg": 0.0
                 },
                 "legs": [
@@ -1166,8 +1166,8 @@
                   "Atl\u00e9tico Madrid"
                 ],
                 "progression": {
-                  "before": 0.331,
-                  "afterFirstLeg": 0.302
+                  "before": 0.336,
+                  "afterFirstLeg": 0.292
                 },
                 "legs": [
                   {
@@ -1210,8 +1210,8 @@
                   "Inter"
                 ],
                 "progression": {
-                  "before": 0.119,
-                  "afterFirstLeg": 0.633
+                  "before": 0.114,
+                  "afterFirstLeg": 0.628
                 },
                 "legs": [
                   {
@@ -1254,8 +1254,8 @@
                   "Bayer Leverkusen"
                 ],
                 "progression": {
-                  "before": 0.29,
-                  "afterFirstLeg": 0.023
+                  "before": 0.253,
+                  "afterFirstLeg": 0.026
                 },
                 "legs": [
                   {
@@ -1303,8 +1303,8 @@
                   "Chelsea"
                 ],
                 "progression": {
-                  "before": 0.622,
-                  "afterFirstLeg": 0.939
+                  "before": 0.59,
+                  "afterFirstLeg": 0.949
                 },
                 "legs": [
                   {
@@ -1347,8 +1347,8 @@
                   "Liverpool"
                 ],
                 "progression": {
-                  "before": 0.088,
-                  "afterFirstLeg": 0.378
+                  "before": 0.17,
+                  "afterFirstLeg": 0.441
                 },
                 "legs": [
                   {
@@ -1391,7 +1391,7 @@
                   "Manchester City"
                 ],
                 "progression": {
-                  "before": 0.388,
+                  "before": 0.491,
                   "afterFirstLeg": 0.921
                 },
                 "legs": [
@@ -1435,7 +1435,7 @@
                   "Bayern M\u00fcnchen"
                 ],
                 "progression": {
-                  "before": 0.195,
+                  "before": 0.155,
                   "afterFirstLeg": 0.0
                 },
                 "legs": [
@@ -1479,8 +1479,8 @@
                   "Barcelona"
                 ],
                 "progression": {
-                  "before": 0.368,
-                  "afterFirstLeg": 0.331
+                  "before": 0.243,
+                  "afterFirstLeg": 0.256
                 },
                 "legs": [
                   {
@@ -1523,8 +1523,8 @@
                   "Tottenham Hotspur"
                 ],
                 "progression": {
-                  "before": 0.612,
-                  "afterFirstLeg": 0.958
+                  "before": 0.747,
+                  "afterFirstLeg": 0.971
                 },
                 "legs": [
                   {
@@ -1567,8 +1567,8 @@
                   "Sporting CP"
                 ],
                 "progression": {
-                  "before": 0.22,
-                  "afterFirstLeg": 0.866
+                  "before": 0.194,
+                  "afterFirstLeg": 0.842
                 },
                 "legs": [
                   {
@@ -1614,7 +1614,7 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.176,
+                  "before": 0.175,
                   "afterFirstLeg": 0.193
                 },
                 "legs": [
@@ -1663,8 +1663,8 @@
                   "Liverpool"
                 ],
                 "progression": {
-                  "before": 0.505,
-                  "afterFirstLeg": 0.837
+                  "before": 0.699,
+                  "afterFirstLeg": 0.894
                 },
                 "legs": [
                   {
@@ -1707,8 +1707,8 @@
                   "Bayern M\u00fcnchen"
                 ],
                 "progression": {
-                  "before": 0.217,
-                  "afterFirstLeg": 0.065
+                  "before": 0.294,
+                  "afterFirstLeg": 0.081
                 },
                 "legs": [
                   {
@@ -1751,8 +1751,8 @@
                   "Atl\u00e9tico Madrid"
                 ],
                 "progression": {
-                  "before": 0.806,
-                  "afterFirstLeg": 0.251
+                  "before": 0.77,
+                  "afterFirstLeg": 0.215
                 },
                 "legs": [
                   {
@@ -1795,8 +1795,8 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.231,
-                  "afterFirstLeg": 0.097
+                  "before": 0.306,
+                  "afterFirstLeg": 0.119
                 },
                 "legs": [
                   {
@@ -1844,8 +1844,8 @@
                   "Bayern M\u00fcnchen"
                 ],
                 "progression": {
-                  "before": 0.241,
-                  "afterFirstLeg": 0.459
+                  "before": 0.278,
+                  "afterFirstLeg": 0.514
                 },
                 "legs": [
                   {
@@ -1888,8 +1888,8 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.155,
-                  "afterFirstLeg": 0.212
+                  "before": 0.201,
+                  "afterFirstLeg": 0.223
                 },
                 "legs": [
                   {
@@ -1937,7 +1937,7 @@
                   "Arsenal"
                 ],
                 "progression": {
-                  "before": 0.415,
+                  "before": 0.453,
                   "afterFirstLeg": null
                 },
                 "legs": [

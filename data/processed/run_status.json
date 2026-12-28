@@ -38,24 +38,24 @@
   "N1": {
     "results": "ok",
     "xg": "ok",
-    "predicted": 0,
+    "predicted": 9,
     "error": null
   },
   "CL": {
     "results": "ok",
-    "xg": "partial",
+    "xg": "none",
     "predicted": 0,
     "error": null
   },
   "EL": {
-    "results": "ok",
-    "xg": "partial",
+    "results": null,
+    "xg": "none",
     "predicted": 0,
     "error": null
   },
   "ECL": {
-    "results": "ok",
-    "xg": "partial",
+    "results": null,
+    "xg": "none",
     "predicted": 0,
     "error": null
   }
