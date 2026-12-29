@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T18:18:10+00:00",
+  "generated": "2026-12-29T11:33:40+00:00",
   "competitions": {
     "E0": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 0,
+      "predicted": 10,
       "error": null
     },
     "SP1": {
@@ -40,7 +40,7 @@
     "N1": {
       "results": "ok",
       "xg": "ok",
-      "predicted": 9,
+      "predicted": 0,
       "error": null
     },
     "CL": {

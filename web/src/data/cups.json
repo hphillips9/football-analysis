@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T18:18:10+00:00",
+  "generated": "2026-12-29T11:33:40+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -527,7 +527,7 @@
             "won": 5,
             "drawn": 1,
             "lost": 2,
-            "points": 17,
+            "points": 16,
             "position": 4,
             "currentPosition": 6,
             "movement": 2
@@ -586,7 +586,7 @@
             "played": 8,
             "won": 4,
             "drawn": 1,
-            "lost": 3,
+            "lost": 2,
             "points": 14,
             "position": 9,
             "currentPosition": 11,
@@ -632,7 +632,7 @@
             "team": "Sporting CP",
             "league": "P1",
             "played": 8,
-            "won": 4,
+            "won": 3,
             "drawn": 2,
             "lost": 2,
             "points": 13,
