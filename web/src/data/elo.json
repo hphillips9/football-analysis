@@ -1,145 +1,137 @@
 {
-  "generated": "2026-12-30T15:45:22+00:00",
+  "generated": "2026-12-31T15:53:03+00:00",
   "teams": [
     {
       "div": "E0",
       "team": "Arsenal",
-      "elo": 1837,
-      "rating": 1763,
+      "elo": 1846,
+      "rating": 1772,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Manchester City",
-      "elo": 1760,
-      "rating": 1686,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Aston Villa",
-      "elo": 1707,
-      "rating": 1633,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Brighton and Hove Albion",
-      "elo": 1683,
-      "rating": 1609,
+      "elo": 1754,
+      "rating": 1681,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Liverpool",
-      "elo": 1672,
-      "rating": 1598,
+      "elo": 1697,
+      "rating": 1624,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Brighton and Hove Albion",
+      "elo": 1684,
+      "rating": 1611,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Aston Villa",
+      "elo": 1682,
+      "rating": 1608,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Brentford",
-      "elo": 1638,
-      "rating": 1564,
+      "elo": 1653,
+      "rating": 1579,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Bournemouth",
-      "elo": 1634,
-      "rating": 1560,
+      "elo": 1652,
+      "rating": 1578,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Leeds United",
-      "elo": 1628,
-      "rating": 1554,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Newcastle United",
-      "elo": 1614,
-      "rating": 1540,
+      "elo": 1650,
+      "rating": 1576,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Chelsea",
-      "elo": 1595,
-      "rating": 1521,
+      "elo": 1608,
+      "rating": 1535,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Newcastle United",
+      "elo": 1606,
+      "rating": 1533,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Manchester United",
-      "elo": 1587,
-      "rating": 1513,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Hull City",
-      "elo": 1582,
-      "rating": 1509,
+      "elo": 1596,
+      "rating": 1523,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Nottingham Forest",
-      "elo": 1581,
-      "rating": 1507,
+      "elo": 1589,
+      "rating": 1515,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Tottenham Hotspur",
-      "elo": 1577,
-      "rating": 1503,
+      "elo": 1576,
+      "rating": 1502,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
+      "team": "Hull City",
+      "elo": 1561,
+      "rating": 1487,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Sunderland",
-      "elo": 1542,
-      "rating": 1469,
+      "elo": 1533,
+      "rating": 1459,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Everton",
-      "elo": 1525,
-      "rating": 1452,
+      "elo": 1530,
+      "rating": 1457,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Fulham",
-      "elo": 1519,
-      "rating": 1445,
-      "country": "ENG",
-      "modelled": true
-    },
-    {
-      "div": "E0",
-      "team": "Crystal Palace",
       "elo": 1510,
       "rating": 1436,
       "country": "ENG",
@@ -147,17 +139,25 @@
     },
     {
       "div": "E0",
+      "team": "Crystal Palace",
+      "elo": 1492,
+      "rating": 1418,
+      "country": "ENG",
+      "modelled": true
+    },
+    {
+      "div": "E0",
       "team": "Coventry",
-      "elo": 1461,
-      "rating": 1388,
+      "elo": 1446,
+      "rating": 1372,
       "country": "ENG",
       "modelled": true
     },
     {
       "div": "E0",
       "team": "Ipswich",
-      "elo": 1381,
-      "rating": 1307,
+      "elo": 1368,
+      "rating": 1294,
       "country": "ENG",
       "modelled": true
     },
@@ -771,6 +771,14 @@
     },
     {
       "div": "P1",
+      "team": "Benfica",
+      "elo": 1860,
+      "rating": 1688,
+      "country": "POR",
+      "modelled": true
+    },
+    {
+      "div": "P1",
       "team": "FC Porto",
       "elo": 1860,
       "rating": 1688,
@@ -779,17 +787,9 @@
     },
     {
       "div": "P1",
-      "team": "Benfica",
-      "elo": 1851,
-      "rating": 1679,
-      "country": "POR",
-      "modelled": true
-    },
-    {
-      "div": "P1",
       "team": "Sporting CP",
-      "elo": 1794,
-      "rating": 1622,
+      "elo": 1785,
+      "rating": 1613,
       "country": "POR",
       "modelled": true
     },
@@ -804,8 +804,8 @@
     {
       "div": "P1",
       "team": "Famalic\u00e3o",
-      "elo": 1565,
-      "rating": 1393,
+      "elo": 1564,
+      "rating": 1392,
       "country": "POR",
       "modelled": true
     },
@@ -844,8 +844,8 @@
     {
       "div": "P1",
       "team": "Alverca",
-      "elo": 1473,
-      "rating": 1301,
+      "elo": 1475,
+      "rating": 1304,
       "country": "POR",
       "modelled": true
     },
@@ -884,8 +884,8 @@
     {
       "div": "P1",
       "team": "Casa Pia AC",
-      "elo": 1408,
-      "rating": 1236,
+      "elo": 1409,
+      "rating": 1238,
       "country": "POR",
       "modelled": true
     },
@@ -900,8 +900,8 @@
     {
       "div": "P1",
       "team": "Estoril",
-      "elo": 1385,
-      "rating": 1214,
+      "elo": 1383,
+      "rating": 1212,
       "country": "POR",
       "modelled": true
     },
