@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T16:12:59+00:00",
+  "generated": "2027-01-02T14:56:49+00:00",
   "byCompetition": {
     "CL": {
       "name": "Champions League",
@@ -1034,7 +1034,7 @@
                   "Real Madrid"
                 ],
                 "progression": {
-                  "before": 0.321,
+                  "before": 0.322,
                   "afterFirstLeg": 0.118
                 },
                 "legs": [
@@ -1211,7 +1211,7 @@
                 ],
                 "progression": {
                   "before": 0.114,
-                  "afterFirstLeg": 0.628
+                  "afterFirstLeg": 0.629
                 },
                 "legs": [
                   {
@@ -1348,7 +1348,7 @@
                 ],
                 "progression": {
                   "before": 0.17,
-                  "afterFirstLeg": 0.441
+                  "afterFirstLeg": 0.442
                 },
                 "legs": [
                   {
